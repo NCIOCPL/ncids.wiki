@@ -2,7 +2,7 @@
 
 [[/assets/diagrams/NCI_DS_Deped-Design System Repos.png|Design System Organization Diagram]]
 
-## ncids
+## Repository: ncids
 This is the main NCI Design System repository and contains the CSS, React Components and documentation web site. This is a monorepo using Lerna to manage the sub-packages. This is being setup as a Lerna monorepo in order to help with dependency management, easier issue tracking, allowing cross package updates in a single commit and easier versioning.
 
 ### ncids
@@ -14,5 +14,5 @@ This is the React component repository. The npm package will be published to the
 ### docs
 This is a Gatsby generated site containing the guidance, background, and technical information for the elements of the design system. Documentation should cover overall CSS, VanillaJS and React components. Documentation pages will be written in MDX (Markdown + JSX Components) format. The web site will be published to the future designsystem.cancer.gov.
 
-## ncids-drupal-theme-base
+## Repository: ncids-drupal-theme-base
 This is a Drupal 8 base theme that uses the css/vanilla js package and provides common field templates and blocks. This is not contained in the monorepo. This will parallel the USWDS Drupal base theme in its setup. 
