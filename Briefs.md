@@ -1,1 +1,0 @@
-A repository for briefs from discovery to production
