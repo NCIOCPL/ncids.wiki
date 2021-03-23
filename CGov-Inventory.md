@@ -8,7 +8,6 @@
 - [Inline Features](#inline-features)
 - [Content Features - Article](#content-features---article)
 - [Paragraph Features](#paragraph-features)
-- [BY CONTENT TYPE](#by-content-type)
 - [Navigation Page Features](#navigation-page-features)
 - [Limited Use Page Features](#limited-use-page-features)
   * [Annual Plan](#annual-plan)
@@ -118,8 +117,6 @@
     - Home & Landing Feature
     - Borderless Feature Card
     - Two-Up Feature Cards
-
-# BY CONTENT TYPE
 
 # Navigation Page Features
 
