@@ -29,6 +29,17 @@ The following are the testing tools used across many of the packages.
 | Istanbul | nyc / istanbul-lib-coverage | Code coverage tool | 
 | Pa11y | pa11y-ci | Accessibility Testing |
 
+### Storybook
+Storybook([storybook.js.org](https://storybook.js.org/)) is being used as a demonstration tool for components and other UI pieces for the design system.  We will be using Storybook v6(allowing composition of stories from various repos) and a few add-ons.
+
+|   Name   |    NPM    |   Description   |
+| -------- | --------- | --------------- |
+| addon-a11y | @storybook/addon-a11y | Show possible accessibility violations with components |
+| addon-jest | @storybook/addon-jest | Show unit testing results for components |
+| addon-controls | @storybook/addon-controls | Adds graphical UI to interact with a component's arguments dynamically, allowing live edit of components |
+
+### Lerna
+The design system is set up as a monorepo and Lerna([lerna.js.org](https://lerna.js.org/)) is a tool that optimizes the workflow around managing multi-package repositories with git and yarn.  We will be managing the repo as a fixed/locked repository, meaning that all of the versions of the design system subpackages are all tied together under the overall design system version.
 
 
 ## Documentation Site (docs)
