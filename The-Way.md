@@ -9,9 +9,10 @@ This page is going to cover our naming conventions and processes. Basically, it 
 ### CSS
 We will follow the [USWDS naming conventions](https://designsystem.digital.gov/documentation/developers/#css-architecture) for CSS with some modifications.
 * USWDS follows [BEM](http://getbem.com/naming/), and so do we. (Just pointing it out as it is important to know)
-* USWDS prefixes classes with `usa'. We will use `nci` for any new BEM blocks we create such as `.nci-newcoolblock`
+* USWDS prefixes classes with `usa`. We will use `nci` for any new BEM blocks we create such as `.nci-newcoolblock`
   * We would NOT prefix any classes that would need to be `.usa-*` in order to follow BEM naming. (Such as Blocks and Modifications) 
 * BEM Modifications should start with `nci` as part of the modifier name. (e.g. `.usa-footer--nci-superfantasic`) This will allow us to differentiate our Modifications from the USWDS modifications.
 * When we are making our own spin on a USWDS variant, we should include the variant in the name. For example the NCI version of the Big Footer variant should be `.usa-footer--nci-big`.
  
+## Process
 
