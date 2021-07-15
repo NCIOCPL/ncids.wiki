@@ -9,10 +9,17 @@ This page is going to cover our naming conventions and processes. Basically, it 
 ### CSS
 We will follow the [USWDS naming conventions](https://designsystem.digital.gov/documentation/developers/#css-architecture) for CSS with some modifications.
 * USWDS follows [BEM](http://getbem.com/naming/), and so do we. (Just pointing it out as it is important to know)
-* USWDS prefixes classes with `usa`. We will use `nci` for any new BEM blocks we create such as `.nci-newcoolblock`
-  * We would NOT prefix any classes that would need to be `.usa-*` in order to follow BEM naming. (Such as Blocks and Modifications) 
-* BEM Modifications should start with `nci` as part of the modifier name. (e.g. `.usa-footer--nci-superfantasic`) This will allow us to differentiate our Modifications from the USWDS modifications.
-* When we are making our own spin on a USWDS variant, we should include the variant in the name. For example the NCI version of the Big Footer variant should be `.usa-footer--nci-big`.
+* In order to differentiate NCI created items from USWDS the BEM Naming rules will be:
+  * BEM Block - something descriptive and prefixed with `nci`. For example, `.nci-citations-list`.
+  * BEM Element - this defines something that is used inside of a block and only that block. There are two rules:
+    * NCIDS BEM Block (`.nci-citations-list`): then the element name should be `<block>__<element-name>`. For example, `.nci-citations-list__heading`.
+    * USWDS BEM Block (`.usa-footer`): then the element name should be `<block>__nci-<element-name>`. For example, `.usa-footer__nci-special-area`
+  * BEM Modifier - this is going to modify some existing block, but still use the core styles. There are two rules:
+    * NCIDS BEM Block (`.nci-citations-list`): then the modifier name should be `<block>--<modifier-name>`. For example, `.nci-citations--small`.
+    * USWDS BEM Block (`.usa-footer`): then the modifier name should be `<block>--nci-<element-name>`. For example, `.usa-footer--nci-superfantastic`
+      * If our modifier is based on the USWDS modifier, then the name should be `<block>--nci-<USWDS-modifier-name>`. For example, `usa-footer-nci-big`. This way we can tell where it came from originally.
+* Naming of Things:
+  * @arcepaul to add here.
  
 ## Component/Variant Implementation Process
 We are iteratively working through all the components & variants of the USWDS, determining what tweaks may be needed for NCI web sites. Additionally, we have other frequently used patterns across NCI sites that we will need to build components for.
@@ -21,10 +28,13 @@ We are iteratively working through all the components & variants of the USWDS, d
 The USWDS is not granular about how it handles SASS partials for components and variants. For example, the cards package exports ALL the card types. If you want just a flag card, you get all the other CSS for the other cards. Same with headers and footers. Hopefully in future version this will change. However, we are going to approach it from the desired state so that we do not have to do a lot of reword when it is modularized.
 
 So there are some rules:
-* Each Variant will be exported as its own SASS partial. This way a site owner can import only the variants they need.
+* Each BEM Block should be defined in its own SASS partial, and never in the partial for another block or variant.
+  * If your argument is that the subscribe block will only ever be used by the footer block, then you should be making an element.
   * Two partials will be created:
-    1. An internal partial that contains all the SASS for the component without any imports (or uses)
-       * This is placed in XXXXX
-    2. An external partial that imports the internal partial and imports all the required things for the variant. This is what others will import.
-       * This is placed in XXXXX
+    1. Internal Core Partial - This should contain all the markup that all the variants would use. The partial will be placed in `ncids-css/sass/components/<type>/internal/_core.scss`
+    2. External Partial - This is the partial that others will import. This basically imports all the dependencies and the internal partial. This is placed in `ncids-css/sass/components/<type>/_default.scss`.
+* Each BEM Variant should be exported as its own SASS partial. This way a site owner can import only the variants they need.
+  * Two partials will be created:
+    1. Internal Partial - This that contains all the SASS code for the component without referencing any other files. This is placed in `ncids-css/sass/components/<type>/internal/_<variant>.scss`.
+    2. External Partial - This is the partial that others will import. This basically imports all the dependencies and the internal partial. This is placed in `ncids-css/sass/components/<type>/_<variant>.scss`.
  
