@@ -1,7 +1,8 @@
 This page is going to cover our naming conventions and processes. Basically, it is the central place to hold information that is vital to working on the NCI Design System.
 
 ## Definitions
-* Variant - a different visual display of a component, such as a big, medium and slim footer. A more technical description is that this is a BEM Block class, as well as the BEM Modifications of that BEM Block class.
+This is for any words we are going to use that are loaded, or things that allow us to discuss items using less words.
+* **Variant** - a different visual display of a component, such as a big, medium and slim footer. A more technical description is that this is a BEM Block class, as well as the BEM Modifications of that BEM Block class.
   * For example, the footer (`.usa-footer`) has 3 variants: Big (modification) (`.usa-footer--big`), Medium (block) (`.usa-footer`) and Slim (modification) (`.usa-footer--slim`) footers.
 
 ## CSS
