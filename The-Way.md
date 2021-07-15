@@ -27,7 +27,7 @@ We will follow the [USWDS naming conventions](https://designsystem.digital.gov/d
 The USWDS is not granular about how it handles SASS partials for components and variants. For example, the cards package exports ALL the card types. If you want just a flag card, you get all the other CSS for the other cards. Same with headers and footers. Hopefully in future version this will change. However, we are going to approach it from the desired state so that we do not have to do a lot of reword when it is modularized.
 
 So there are some rules to make sure that we allow site owners to import only what is needed in their own SASS files:
-* **BEM Block** - each block should be defined in its own importable item. A block should never be defined in the partial of another block or variant.
+* **BEM Block** - each block should be defined in its own importable item. A block should never be defined in the partial of another block or variant. These rules only apply to NCIDS specific items.
   * If your argument is that the subscribe block will only ever be used by the footer block, then you should be making a BEM element.
   * Two partials will be created:
     1. Internal Core Partial - This should contain all the markup that all the variants would use. The partial will be placed in `ncids-css/sass/components/<type>/internal/_core.scss`
