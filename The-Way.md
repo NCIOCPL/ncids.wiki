@@ -28,7 +28,7 @@ The USWDS is not granular about how it handles SASS partials for components and 
 
 So there are some rules to make sure that we allow site owners to import only what is needed in their own SASS files:
 * **BEM Block** - each block should be defined in its own importable item. A block should never be defined in the partial of another block or variant.
-  * If your argument is that the subscribe block will only ever be used by the footer block, then you should be making an element.
+  * If your argument is that the subscribe block will only ever be used by the footer block, then you should be making a BEM element.
   * Two partials will be created:
     1. Internal Core Partial - This should contain all the markup that all the variants would use. The partial will be placed in `ncids-css/sass/components/<type>/internal/_core.scss`
     2. External Partial - This is the partial that others will import. This basically imports all the dependencies and the internal partial. This is placed in `ncids-css/sass/components/<type>/_default.scss`.
