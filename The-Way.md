@@ -31,7 +31,7 @@ So there are some rules to make sure that we allow site owners to import only wh
   * If your argument is that the subscribe block will only ever be used by the footer block, then you should be making a BEM element.
   * Two partials will be created:
     1. Internal Core Partial - This should contain all the markup that all the variants would use. The partial will be placed in `ncids-css/sass/components/<type>/internal/_core.scss`
-    2. External Partial - This is the partial that others will import. This basically imports all the dependencies and the internal partial. This is placed in `ncids-css/sass/components/<type>/_default.scss`.
+    2. External Partial - This is the partial that others will import. This basically imports all the dependencies and the internal partial. This is placed in `ncids-css/sass/components/<type>/_<type>.scss`.
 * **BEM Variant** - each variant should be defined as its own importable item.
   * Two partials will be created:
     1. Internal Partial - This that contains all the SASS code for the component without referencing any other files. This is placed in `ncids-css/sass/components/<type>/internal/_<variant>.scss`.
