@@ -10,11 +10,11 @@ This page is going to cover our naming conventions and processes. Basically, it 
 We will follow the [USWDS naming conventions](https://designsystem.digital.gov/documentation/developers/#css-architecture) for CSS with some modifications.
 * USWDS follows [BEM](http://getbem.com/naming/), and so do we. (Just pointing it out as it is important to know)
 * In order to differentiate NCI created items from USWDS the BEM Naming rules will be:
-  * BEM Block - something descriptive and prefixed with `nci`. For example, `.nci-citations-list`.
-  * BEM Element - this defines something that is used inside of a block and only that block. There are two rules:
+  * **BEM Block** - something descriptive and prefixed with `nci`. For example, `.nci-citations-list`.
+  * **BEM Element** - this defines something that is used inside of a block and only that block. There are two rules:
     * NCIDS BEM Block (`.nci-citations-list`): then the element name should be `<block>__<element-name>`. For example, `.nci-citations-list__heading`.
     * USWDS BEM Block (`.usa-footer`): then the element name should be `<block>__nci-<element-name>`. For example, `.usa-footer__nci-special-area`
-  * BEM Modifier - this is going to modify some existing block, but still use the core styles. There are two rules:
+  * **BEM Modifier** - this is going to modify some existing block, but still use the core styles. There are two rules:
     * NCIDS BEM Block (`.nci-citations-list`): then the modifier name should be `<block>--<modifier-name>`. For example, `.nci-citations--small`.
     * USWDS BEM Block (`.usa-footer`): then the modifier name should be `<block>--nci-<element-name>`. For example, `.usa-footer--nci-superfantastic`
       * If our modifier is based on the USWDS modifier, then the name should be `<block>--nci-<USWDS-modifier-name>`. For example, `usa-footer-nci-big`. This way we can tell where it came from originally.
@@ -26,12 +26,12 @@ We will follow the [USWDS naming conventions](https://designsystem.digital.gov/d
 The USWDS is not granular about how it handles SASS partials for components and variants. For example, the cards package exports ALL the card types. If you want just a flag card, you get all the other CSS for the other cards. Same with headers and footers. Hopefully in future version this will change. However, we are going to approach it from the desired state so that we do not have to do a lot of reword when it is modularized.
 
 So there are some rules to make sure that we allow site owners to import only what is needed in their own SASS files:
-* BEM Block - each block should be defined in its own importable item. It should never be in the partial for another block or variant.
+* **BEM Block** - each block should be defined in its own importable item. It should never be in the partial for another block or variant.
   * If your argument is that the subscribe block will only ever be used by the footer block, then you should be making an element.
   * Two partials will be created:
     1. Internal Core Partial - This should contain all the markup that all the variants would use. The partial will be placed in `ncids-css/sass/components/<type>/internal/_core.scss`
     2. External Partial - This is the partial that others will import. This basically imports all the dependencies and the internal partial. This is placed in `ncids-css/sass/components/<type>/_default.scss`.
-* BEM Variant - each variant should be defined as its own importable item.
+* **BEM Variant** - each variant should be defined as its own importable item.
   * Two partials will be created:
     1. Internal Partial - This that contains all the SASS code for the component without referencing any other files. This is placed in `ncids-css/sass/components/<type>/internal/_<variant>.scss`.
     2. External Partial - This is the partial that others will import. This basically imports all the dependencies and the internal partial. This is placed in `ncids-css/sass/components/<type>/_<variant>.scss`.
