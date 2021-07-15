@@ -4,9 +4,9 @@ This page is going to cover our naming conventions and processes. Basically, it 
 * Variant - a different visual display of a component, such as a big, medium and slim footer. A more technical description is that this is a BEM Block class, as well as the BEM Modifications of that BEM Block class.
   * For example, the footer (`.usa-footer`) has 3 variants: Big (modification) (`.usa-footer--big`), Medium (block) (`.usa-footer`) and Slim (modification) (`.usa-footer--slim`) footers.
 
-## Naming Conventions
+## CSS
 
-### CSS
+### Naming Conventions
 We will follow the [USWDS naming conventions](https://designsystem.digital.gov/documentation/developers/#css-architecture) for CSS with some modifications.
 * USWDS follows [BEM](http://getbem.com/naming/), and so do we. (Just pointing it out as it is important to know)
 * In order to differentiate NCI created items from USWDS the BEM Naming rules will be:
@@ -20,11 +20,9 @@ We will follow the [USWDS naming conventions](https://designsystem.digital.gov/d
       * If our modifier is based on the USWDS modifier, then the name should be `<block>--nci-<USWDS-modifier-name>`. For example, `usa-footer-nci-big`. This way we can tell where it came from originally.
 * Naming of Things:
   * @arcepaul to add here.
- 
-## Component/Variant Implementation Process
-We are iteratively working through all the components & variants of the USWDS, determining what tweaks may be needed for NCI web sites. Additionally, we have other frequently used patterns across NCI sites that we will need to build components for.
 
-### SASS Partials
+### NCIDS-CSS Coding Rules
+#### Component SASS Partials
 The USWDS is not granular about how it handles SASS partials for components and variants. For example, the cards package exports ALL the card types. If you want just a flag card, you get all the other CSS for the other cards. Same with headers and footers. Hopefully in future version this will change. However, we are going to approach it from the desired state so that we do not have to do a lot of reword when it is modularized.
 
 So there are some rules to make sure that we allow site owners to import only what is needed in their own SASS files:
@@ -37,4 +35,9 @@ So there are some rules to make sure that we allow site owners to import only wh
   * Two partials will be created:
     1. Internal Partial - This that contains all the SASS code for the component without referencing any other files. This is placed in `ncids-css/sass/components/<type>/internal/_<variant>.scss`.
     2. External Partial - This is the partial that others will import. This basically imports all the dependencies and the internal partial. This is placed in `ncids-css/sass/components/<type>/_<variant>.scss`.
+
+ 
+## Component/Variant Implementation Process
+We are iteratively working through all the components & variants of the USWDS, determining what tweaks may be needed for NCI web sites. Additionally, we have other frequently used patterns across NCI sites that we will need to build components for.
+<TODO>
 
