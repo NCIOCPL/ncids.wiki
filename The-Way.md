@@ -27,14 +27,14 @@ We are iteratively working through all the components & variants of the USWDS, d
 ### SASS Partials
 The USWDS is not granular about how it handles SASS partials for components and variants. For example, the cards package exports ALL the card types. If you want just a flag card, you get all the other CSS for the other cards. Same with headers and footers. Hopefully in future version this will change. However, we are going to approach it from the desired state so that we do not have to do a lot of reword when it is modularized.
 
-So there are some rules:
-* Each BEM Block should be defined in its own SASS partial, and never in the partial for another block or variant.
+So there are some rules to make sure that we allow site owners to import only what is needed in their own SASS files:
+* BEM Block - each block should be defined in its own importable item. It should never be in the partial for another block or variant.
   * If your argument is that the subscribe block will only ever be used by the footer block, then you should be making an element.
   * Two partials will be created:
     1. Internal Core Partial - This should contain all the markup that all the variants would use. The partial will be placed in `ncids-css/sass/components/<type>/internal/_core.scss`
     2. External Partial - This is the partial that others will import. This basically imports all the dependencies and the internal partial. This is placed in `ncids-css/sass/components/<type>/_default.scss`.
-* Each BEM Variant should be exported as its own SASS partial. This way a site owner can import only the variants they need.
+* BEM Variant - each variant should be defined as its own importable item.
   * Two partials will be created:
     1. Internal Partial - This that contains all the SASS code for the component without referencing any other files. This is placed in `ncids-css/sass/components/<type>/internal/_<variant>.scss`.
     2. External Partial - This is the partial that others will import. This basically imports all the dependencies and the internal partial. This is placed in `ncids-css/sass/components/<type>/_<variant>.scss`.
- 
+
