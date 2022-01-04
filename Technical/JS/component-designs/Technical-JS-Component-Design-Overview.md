@@ -17,6 +17,40 @@ Given the current state of USWDS Javascript and our current sprints it is eviden
 6. **Componeents should be designed for extendability** Components should be built to allow others to extend.
 7. **Components should have proper and complete documentation** Given that others will most likely use these components, we should be able to generate documentation from our code.
 
-### Component Classes
+### Component Class Rules
+In the future these should hopefully be turned into linter rules, typescript decorators, or a combination of the two. For now, we just need a set of checks.
 
-[[/Technical/JS/component-designs/diagrams/base-component.png|Component Class Diagram]]
+* A component class file should be named <thing>.component.ts
+  * this is so we can have future flexibility in defining linter rules and reducing boilerplating
+* A component class file should export the component class itself (e.g. `YourComponent`), and the interface/type for the component classes options (from here on out called `YourComponentOptions`, but you need a better name such as `NCIFooterOptions`).
+* All class member variables should protected or private, not public
+* You should have a static variable to define the default options named `optionDefaults` of type.
+* Each class should have a static `create` method. (AKA a static factory) 
+  * This is how users can get previously initialized instances of your components without reinitializing new instances.
+  * This should look like
+    ```
+    public static create(element: HTMLElement, options: YourComponentOptions): YourComponent {
+      return (this._components.get(element) || new this(element, options));
+    }
+    ```
+* You must have a protected constructor that accepts `element: HTMLElement, options: YourComponentOptions`
+  * the constructor must ensure that it replaces any existing instances that have been registered on `_components`
+    * while typescript code will check the protection level, any vanillajs will not care and see it as a regular constructor. (which means it acts just like public)
+      * we cannot check that the caller to the constructor is our static create method
+    * We want it public because:
+      * we do not want duplicate event handlers.
+      * if we do not undo our attachments and only replace it in components we will have messy stuff in the dom too
+    * So you should do the following BEFORE initializing the new instance to clean up the mess. If we find a better way to enforce the protected status in vanillaJS, then this will not be needed.
+      ```
+      if (YourComponent._components.has(element)) {
+        element.unregister();
+        YourComponent._components.delete(element);
+      }
+      ```
+  * the constructor must end with `YourComponent._components.set(element, this)`. This registers the newly created and initialized class with the previously initialized components for the static `create` method
+* Each class should have an public `unregister` method
+  * remove the instance from _components
+  * remove event handlers listeners
+  * remove any DOM modifications (e.g. added html elements, aria tags, classes, etc)
+* All events should be bubbled up. No caller should know what DOM manipulations should be happening.
+
