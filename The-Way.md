@@ -49,7 +49,8 @@ We are iteratively working through all the components & variants of the USWDS, d
 <TODO>
 
 ## Writing Storybook tests for your Components
-Each test should only include the following:
+Each test should only include the below sass. Any dependencies should be included in the component's external partial. Additionally, your external partial should NOT include any uswds partials imported in required, normalize or global.
+
 ```
 @import '@nciocpl/ncids-css/scss/base/required';
 @import '@nciocpl/ncids-css/scss/base/normalize';
