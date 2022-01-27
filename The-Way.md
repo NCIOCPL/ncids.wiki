@@ -39,9 +39,11 @@ So there are some rules to make sure that we allow site owners to import only wh
     1. Internal Partial - This that contains all the SASS code for the component without referencing any other files. This is placed in `ncids-css/sass/components/<Design-system-prefix>-<type>/internal/_<variant>.scss`.
     2. External Partial - This is the partial that others will import. This basically imports all the dependencies and the internal partial. This is placed in `ncids-css/sass/components/<Design-system-prefix>-<type>/_<variant>.scss`.
   * In the above example, the `.usa-footer--big` variant name would be `_big.scss`.
+  * NOTE: The external partial should never contain the following:
+    * `@import '@nciocpl/ncids-css/scss/base/required';`
+    * `@import '@nciocpl/ncids-css/scss/base/normalize';`
+    * `@import '@nciocpl/ncids-css/scss/base/global';`
 
-
- 
 ## Component/Variant Implementation Process
 We are iteratively working through all the components & variants of the USWDS, determining what tweaks may be needed for NCI web sites. Additionally, we have other frequently used patterns across NCI sites that we will need to build components for.
 <TODO>
