@@ -48,3 +48,11 @@ So there are some rules to make sure that we allow site owners to import only wh
 We are iteratively working through all the components & variants of the USWDS, determining what tweaks may be needed for NCI web sites. Additionally, we have other frequently used patterns across NCI sites that we will need to build components for.
 <TODO>
 
+## Writing Storybook tests for your Components
+Each test should only include the following:
+```
+@import '@nciocpl/ncids-css/scss/base/required';
+@import '@nciocpl/ncids-css/scss/base/normalize';
+@import '@nciocpl/ncids-css/scss/base/global';
+@import '@nciocpl/ncids-css/scss/components/<YOUR_EXTERNAL_PARTIAL>';
+```
