@@ -24,7 +24,7 @@ We will follow the [USWDS naming conventions](https://designsystem.digital.gov/d
 
 ### NCIDS-CSS Coding Rules
 #### Rules for Overriding USWDS
-This is a loose decision tree based on some recent experiences. This will dictate how much CSS you need to write and test. Our goal is to create the smallest amount of css that we have to create.
+This is a loose decision tree based on some recent experiences. This will dictate how much CSS you need to write and test. Our goal is to use the OOB features of USWDS as much as possible and minimize the amount of code we will have to `diff` when there are updates to USWDS. Additionally a lot of these utilities were created to make the system as usable as possible. (e.g. static css, sass with node-sass, sass with webpack, etc) Our NCIDS must work with a multitude of build tools and systems as well without breaking.
 
 1. Will a setting from `uswds/dist/scss/settings` make the change you desire? If so, just add it to our settings override.
    * This is usually used for colors, fonts and some spacing.
@@ -37,8 +37,10 @@ This is a loose decision tree based on some recent experiences. This will dictat
 5. Do you need to recreate the entire block?
    * This should always be a last resort
 
-Additional questions to ask when creating CSS
+Additional things to keep in mind
 1. When using `family()` what is the best type/role for this font. `sans`, `mono` and `serif` are usually NOT the best choice.
+2. use `place-icon` to add icons in CSS
+3. Use other utility functions that we have not figured out yet.
 
 #### File Rules for Component SASS Partials
 The USWDS is not granular about how it handles SASS partials for components and variants. For example, the cards package exports ALL the card types. If you want just a flag card, you get all the other CSS for the other cards. Same with headers and footers. Hopefully in future version this will change. However, we are going to approach it from the desired state so that we do not have to do a lot of reword when it is modularized.
