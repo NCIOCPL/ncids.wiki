@@ -23,7 +23,24 @@ We will follow the [USWDS naming conventions](https://designsystem.digital.gov/d
   * @arcepaul to add here.
 
 ### NCIDS-CSS Coding Rules
-#### Component SASS Partials
+#### Rules for Overriding USWDS
+This is a loose decision tree based on some recent experiences. This will dictate how much CSS you need to write and test. Our goal is to create the smallest amount of css that we have to create.
+
+1. Will a setting from `uswds/dist/scss/settings` make the change you desire? If so, just add it to our settings override.
+   * This is usually used for colors, fonts and some spacing.
+2. Can you take the basic USWDS and just add a couple of css overrides to the base in order to get what we want?
+   * Limit this to no more than 2 or 3. If there is a lot of nesting and mixins, then do not use this approach.
+3. Can you just create some new BEM elements to go in the USA block? 
+   * IDK if I have a good example yet.
+4. Do you need to create a variant? Is this very different from the base, or does it behave totally differently?
+   * For example our Header has mobile bits that open to the left, instead of right. The search bar is in a different place. It really is a variant.
+5. Do you need to recreate the entire block?
+   * This should always be a last resort
+
+Additional questions to ask when creating CSS
+1. When using `family()` what is the best type/role for this font. `sans`, `mono` and `serif` are usually NOT the best choice.
+
+#### File Rules for Component SASS Partials
 The USWDS is not granular about how it handles SASS partials for components and variants. For example, the cards package exports ALL the card types. If you want just a flag card, you get all the other CSS for the other cards. Same with headers and footers. Hopefully in future version this will change. However, we are going to approach it from the desired state so that we do not have to do a lot of reword when it is modularized.
 
 So there are some rules to make sure that we allow site owners to import only what is needed in their own SASS files:
