@@ -41,6 +41,7 @@ Additional things to keep in mind
 1. When using `family()` what is the best type/role for this font. `sans`, `mono` and `serif` are usually NOT the best choice.
 2. use `place-icon` to add icons in CSS
 3. Use other utility functions that we have not figured out yet.
+4. **If your CSS or JS adds English text to the dom, you need to support Spanish text as well.**
 
 #### File Rules for Component SASS Partials
 The USWDS is not granular about how it handles SASS partials for components and variants. For example, the cards package exports ALL the card types. If you want just a flag card, you get all the other CSS for the other cards. Same with headers and footers. Hopefully in future version this will change. However, we are going to approach it from the desired state so that we do not have to do a lot of reword when it is modularized.
