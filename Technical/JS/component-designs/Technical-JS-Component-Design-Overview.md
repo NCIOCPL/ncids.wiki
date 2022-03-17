@@ -14,7 +14,7 @@ Given the current state of USWDS Javascript and our current sprints it is eviden
    * Component code CAN add additional child elements or manipulate other DOM properties (classes/styles/aria attributes) for the purpose of displaying controls of the component or accessibility.
 4. **Each component should provide a static mechanism to access previously initialized instances of an element** There may be times where we have access to an HTMLElement that had previously be initialized. For example, a hash change event listener may need to find accordions on the page in order to expand a specific section. The listener should be able to find the HTMLElement in the DOM following standard mechanisms for finding elements. Then it should be able to pass this to a component's initialization code to get an instance of the Component without resetting the state. 
 5. **Components will be defined as Classes** This should allow for others to inherit, and extend our components.
-6. **Componeents should be designed for extendability** Components should be built to allow others to extend.
+6. **Components should be designed for extendability** Components should be built to allow others to extend.
 7. **Components should have proper and complete documentation** Given that others will most likely use these components, we should be able to generate documentation from our code.
 
 ### Component Class Rules
@@ -28,8 +28,8 @@ In the future these should hopefully be turned into linter rules, typescript dec
 * Each class should have a static `create` method. (AKA a static factory) 
   * This is how users can get previously initialized instances of your components without reinitializing new instances.
   * This should look like
-    ```
-    public static create(element: HTMLElement, options: YourComponentOptions): YourComponent {
+    ```ts
+    public static create(element: HTMLElement, options: Partial<YourComponentOptions>): YourComponent {
       return (this._components.get(element) || new this(element, options));
     }
     ```
@@ -41,7 +41,7 @@ In the future these should hopefully be turned into linter rules, typescript dec
       * we do not want duplicate event handlers.
       * if we do not undo our attachments and only replace it in components we will have messy stuff in the dom too
     * So you should do the following BEFORE initializing the new instance to clean up the mess. If we find a better way to enforce the protected status in vanillaJS, then this will not be needed.
-      ```
+      ```ts
       if (YourComponent._components.has(element)) {
         element.unregister();
         YourComponent._components.delete(element);
@@ -54,3 +54,31 @@ In the future these should hopefully be turned into linter rules, typescript dec
   * remove any DOM modifications (e.g. added html elements, aria tags, classes, etc)
 * All events should be bubbled up. No caller should know what DOM manipulations should be happening.
 
+### Component options
+
+Most components should expect options passed in the `create` method. These properties will be required by the component, but optionally set by the user.
+
+Define options with a [type alias](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#type-aliases). Do not set properties as optional.
+
+```ts
+export type NCIComponentOptions {
+  a: string;
+  b: UtilComponentOptions;
+};
+
+type UtilComponentOptions {
+  c: boolean;
+};
+```
+
+Use the [Partial utility type](https://www.typescriptlang.org/docs/handbook/utility-types.html#partialtype) to set all of `NCIComponentOptions` properties to optional in the `create` method and constructor.
+
+```ts
+protected constructor(element: HTMLElement, options?: Partial<NCIComponentOptions>) {
+ // ...		
+}
+
+public static create(element: HTMLElement, options?: Partial<NCIComponentOptions>): NCIComponent {
+  // ...		
+}
+```
