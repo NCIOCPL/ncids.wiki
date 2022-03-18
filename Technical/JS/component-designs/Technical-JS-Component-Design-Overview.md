@@ -71,7 +71,7 @@ type UtilComponentOptions {
 };
 ```
 
-Use the [Partial utility type](https://www.typescriptlang.org/docs/handbook/utility-types.html#partialtype) to set all of `NCIComponentOptions` properties to optional in the `create` method and constructor.
+Use the [Partial utility type](https://www.typescriptlang.org/docs/handbook/utility-types.html#partialtype) to set all of `NCIComponentOptions` properties to optional in the `create` method, constructor, and/or any other times the type should be constructed as optional.
 
 ```ts
 protected constructor(element: HTMLElement, options?: Partial<NCIComponentOptions>) {
