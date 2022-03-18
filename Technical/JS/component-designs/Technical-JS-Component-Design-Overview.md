@@ -20,10 +20,10 @@ Given the current state of USWDS Javascript and our current sprints it is eviden
 ### Component Class Rules
 In the future these should hopefully be turned into linter rules, typescript decorators, or a combination of the two. For now, we just need a set of checks.
 
-* A component class file should be named <thing>.component.ts
+* A component class file should be named `<thing>.component.ts`
   * this is so we can have future flexibility in defining linter rules and reducing boilerplating
-* A component class file should export the component class itself (e.g. `YourComponent`), and the interface/type for the component classes options (from here on out called `YourComponentOptions`, but you need a better name such as `NCIFooterOptions`).
-* All class member variables should protected or private, not public
+* A component class file should only export the component class itself (e.g. `YourComponent`).  The type for the component classes options (from here on out called YourComponentOptions, but you need a better name such as NCIFooterOptions), should be exported in its own file. See  [Component options](#component-options) below.
+* All class member variables should protected or private, not public.
 * You should have a static variable to define the default options named `optionDefaults` of type.
 * Each class should have a static `create` method. (AKA a static factory) 
   * This is how users can get previously initialized instances of your components without reinitializing new instances.
