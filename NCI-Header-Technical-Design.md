@@ -1,8 +1,8 @@
 
 ```mermaid
 class Duck{
-          +String beakColor
-          +swim()
-          +quack()
-      }
+  +String beakColor
+  +swim()
+  +quack()
+}
 ```
