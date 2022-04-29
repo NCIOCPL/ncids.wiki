@@ -1,7 +1,7 @@
 # Technical: Javascript: NCI Header Design Overview
 
 ## NCI Header Class Diagram
-![High Level Header Diagram](diagrams/header-design.svg)
+![High Level Header Diagram](/Technical/JS/component-designs/diagrams/header-design.svg)
 
 ### NCIExtendedHeaderWithMegaMenu
 This is the component class for the Extended Header with Mega Menu variant of a NCI Header. The component can be instantiated by selecting the header dom element, and providing a set of options.
@@ -57,7 +57,7 @@ A mobile menu adapter is a class that implements the MobileMenuAdapter interface
 A mega menu adapter is a class that implements the MegaMenuAdapter interface. The design system does not force you to have to build your backend systems in any specific way. You can build a mega menu adapter that fetches the data for your menus however your site needs it to be fetched. The only thing we require is that you return the HTML for the mega menu contents prebuilt using the correct design system elements.
 
 ### Sequence
-![Sequence Diagram for Megamenu Fetching](diagrams/megamenu-sequence.svg)
+![Sequence Diagram for Megamenu Fetching](/Technical/JS/component-designs/diagrams/megamenu-sequence.svg)
 
 ### Original Mermaid
 ```mermaid
