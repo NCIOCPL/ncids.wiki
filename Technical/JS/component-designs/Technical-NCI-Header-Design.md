@@ -35,7 +35,6 @@ A MobileMenuItem type represents a single menu item in the mobile menu.
 | **id** | the identifier for this section |
 | **label** | The display label for this menu item |
 | **path** | The URL for this menu item |
-| **path** | The URL for this menu item |
 | **langcode** | The 2 character language code. **NOTE:** This may not be needed. |
 | **hasChildren** | Indicator noting this menu item has children and therefore should open a new level of navigation. |
 
