@@ -38,6 +38,16 @@ A MobileMenuItem type represents a single menu item in the mobile menu.
 | **langcode** | The 2 character language code. **NOTE:** This may not be needed. |
 | **hasChildren** | Indicator noting this menu item has children and therefore should open a new level of navigation. |
 
+#### MobileMenuParentItem
+A MobileMenuParentItem type represents the parent item of a mobile menu. 
+| Property | Description |
+| -------- | ----------- |
+| **id** | the identifier for this section |
+| **label** | The display label for this menu item |
+| **path** | The URL for this menu item |
+| **langcode** | The 2 character language code. **NOTE:** This may not be needed. |
+| **isRoot** | Indicator noting this parent item IS the root of the entire nav. |
+
 #### MobileMenuData
 The MobileMenuData type represents a "pane" or "level" of the navigation. This is used to represent 3 primary areas:
 1. The Back Navigation (property: parent)
@@ -82,7 +92,7 @@ A mega menu adapter is a class that implements the MegaMenuAdapter interface. Th
     MobileMenuAdapter ..> MobileMenuData : produces
     MobileMenuItem <|-- MobileMenuData
     MobileMenuData "1" o--> "0..*" MobileMenuItem : items
-    MobileMenuData "1" o--> "1" MobileMenuItem : parent
+    MobileMenuData "1" o--> "1" MobileMenuParentItem : parent
 
     class NCIExtendedHeaderWithMegaMenu {
       #new(element: HTMLElement, options: Partial~NCIExtendedHeaderWithMegaMenuOptions~)
@@ -122,6 +132,15 @@ A mega menu adapter is a class that implements the MegaMenuAdapter interface. Th
       path: string;
       langcode: string;
       hasChildren: boolean;
+    }
+
+    class MobileMenuParentItem {
+      <<type>>
+      id: number;
+      label: string;
+      path: string;
+      langcode: string;
+      isRoot: boolean;
     }
 
 ```
