@@ -1,7 +1,7 @@
 # Technical: Javascript: NCI Header Design Overview
 
 ## NCI Header Class Diagram
-[[/Technical/JS/component-designs/diagrams/header-design.svg|High Level Header Diagram]]
+[[/Technical/JS/component-designs/diagrams/header-design.v2.svg|High Level Header Diagram]]
 
 ### NCIExtendedHeaderWithMegaMenu
 This is the component class for the Extended Header with Mega Menu variant of a NCI Header. The component can be instantiated by selecting the header dom element, and providing a set of options.
