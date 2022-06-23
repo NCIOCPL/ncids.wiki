@@ -110,14 +110,18 @@ A mega menu adapter is a class that implements the MegaMenuAdapter interface. Th
 
     class MobileMenuData {
       <<type>>
-      ...properties from MobileMenuItem...
+      id: number | string;
+      label: string;
+      path: string;
+      langcode: string;
+      hasChildren: boolean;
       items: MobileMenuItem[]
       parent: MobileMenuItem
     }
 
     class MobileMenuItem {
       <<type>>
-      id: number;
+      id: number | string;
       label: string;
       path: string;
       langcode: string;
