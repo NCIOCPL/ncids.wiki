@@ -35,6 +35,7 @@ This is a Drupal 8 base theme that uses the css & vanilla js packages and provid
 
 ## Publishing 
 
+### Publishing a Beta Version
 You must be added to the [NCIOCPL](https://github.com/NCIOCPL) organization and be logged in in order to publish a new package.
 
 `npm login`:
