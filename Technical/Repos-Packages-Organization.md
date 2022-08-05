@@ -32,3 +32,43 @@ This is a Gatsby generated site containing the guidance, background, and technic
 
 ## Repository: ncids-drupal-theme-base
 This is a Drupal 8 base theme that uses the css & vanilla js packages and provides common field templates and blocks. This is not contained in the monorepo. This will parallel the USWDS Drupal base theme in its setup. 
+
+## Publishing 
+
+You must be added to the [NCIOCPL](https://github.com/NCIOCPL) organization and be logged in in order to publish a new package.
+
+`npm login`:
+
+- Log in with
+    ```console
+    npm login --scope=@NCIOCPL --registry=https://npm.pkg.github.com
+    ``` 
+- You can test if you are already logged in with
+    ```console
+    npm whoami --scope=@NCIOCPL --registry=https://npm.pkg.github.com
+    ``` 
+
+Creating a new version
+
+From ncids root:
+
+1. Make sure branch is up to date with remote 
+    ```console
+    git pull --rebase
+    ```
+
+2. Version release
+    ```console
+    lerna version --force-publish=*
+    ```
+
+    - Select Custom Version
+    - Type the new version, bump current version via semantic versioning
+    
+
+3. Publish package
+    ```console
+    lerna publish from-git
+    ```
+
+4. When publishing is complete, updated packages will be available at https://github.com/orgs/NCIOCPL/packages?tab=packages&q=ncids
