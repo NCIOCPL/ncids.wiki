@@ -58,9 +58,9 @@ From ncids root:
     git pull --rebase
     ```
 
-2. Version release
+2. Version release,  where X, Y, Z and DD are numbers. Whatever this is, it must be unique.
     ```console
-    lerna version --force-publish=*
+    lerna version --no-git-tag-version X.Y.Z-alpha-DD
     ```
 
     - Select Custom Version
@@ -69,7 +69,8 @@ From ncids root:
 
 3. Publish package
     ```console
-    lerna publish from-git
+    lerna publish --force-publish --no-push --yes from-package
     ```
+    > NOTE: This will update the package.json files everywhere. Try not to commit those changes - we don't want a bunch of commits littering our history just for beta version bumps.
 
 4. When publishing is complete, updated packages will be available at https://github.com/orgs/NCIOCPL/packages?tab=packages&q=ncids
