@@ -1,1 +1,10 @@
-Welcome to the ncids wiki!
+** Browser Support
+Browser support for the web site is is driven by [browserlist](https://github.com/browserslist/browserslist), which is a "service" that collects up global browser usage. This is then used by the build process to determine which newer CSS and JS features can be used. (which usually results in a smaller set of assets) 
+
+The NCIDS Browser Support:
+* Greater than 1% usage
+* Only the last 2 versions of a given browser
+* Not considered a dead browser
+* Not IE 11. (Which as of this writing, might be a dead browser now)
+
+This is inline with the USWDS browser checking. Except they still have IE 11, and they are stricter with > 2% usage.
