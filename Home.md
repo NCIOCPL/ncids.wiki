@@ -1,4 +1,4 @@
-** Browser Support
+## Browser Support
 Browser support for the web site is is driven by [browserlist](https://github.com/browserslist/browserslist), which is a "service" that collects up global browser usage. This is then used by the build process to determine which newer CSS and JS features can be used. (which usually results in a smaller set of assets) 
 
 The NCIDS Browser Support:
