@@ -23,6 +23,10 @@ We will follow the [USWDS naming conventions](https://designsystem.digital.gov/d
   * @arcepaul to add here.
 
 ### NCIDS-CSS Coding Rules
+
+#### Using the USWDS Utilities
+The USWDS is not just a collection of components, but also the tools to create components. Many of these utilities actually perform calculations to ensure items look proportionally correct. Whenever provided, we *must* use the USWDS utility mixins, functions, and tokens. These are documented between [Design tokens](https://designsystem.digital.gov/design-tokens/) and [Utilities](https://designsystem.digital.gov/utilities/). NOTE: For Cgov-Digital-Platform we will not be using the utility classes (200k) except for the grid-* classes.
+
 #### Rules for Overriding USWDS
 This is a loose decision tree based on some recent experiences. This will dictate how much CSS you need to write and test. Our goal is to use the OOB features of USWDS as much as possible and minimize the amount of code we will have to `diff` when there are updates to USWDS. Additionally a lot of these utilities were created to make the system as usable as possible. (e.g. static css, sass with node-sass, sass with webpack, etc) Our NCIDS must work with a multitude of build tools and systems as well without breaking.
 
