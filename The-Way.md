@@ -61,6 +61,12 @@ So there are some rules to make sure that we allow site owners to import only wh
 * **BEM Variant** - each variant should be defined as its own importable item.
   * Two partials will be created:
     1. Internal Partial - This that contains all the SASS code for the component without referencing any other files. This is placed in `ncids-css/sass/components/<Design-system-prefix>-<type>/internal/_<variant>.scss`.
+       * The all styles should be contained within the variant selector. E.g.
+         ```
+         .usa-someblock--my-variant {
+           ... styles and nested selectors ...
+         }
+         ```
     2. External Partial - This is the partial that others will import. This basically imports all the dependencies and the internal partial. This is placed in `ncids-css/sass/components/<Design-system-prefix>-<type>/_<variant>.scss`.
   * In the above example, the `.usa-footer--big` variant name would be `_big.scss`.
   * NOTE: The external partial should never contain the following:
