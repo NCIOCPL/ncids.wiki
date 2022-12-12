@@ -1,7 +1,7 @@
 Add notes here for lessons learned, why we made decisions, etc.
 
 
-# For laying out new pages / adding components to a page
+## For laying out new pages / adding components to a page
 - Utilize `<section class="usa-section">...</section>` to give the "row" of your page vertical padding
 - Section should have a label unless the component(s) within adequately describe their own functions
 
