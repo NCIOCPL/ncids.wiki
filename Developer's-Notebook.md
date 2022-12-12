@@ -14,6 +14,7 @@ Add notes here for lessons learned, why we made decisions, etc.
 
 ### For Components with Standard Page Margins
 - As the class `usa-section` will be full width, a `grid-container` class must be applied to its child element.
-- By utilizing `grid-container`, auto margins will be applied and a max-width will be given to the element based on our standard `grid-container` width (essentially centering the contents on the page). This will also apply a small amount of padding-left/right to the element. Components that would normally fall into the standard content container would utilize the following structure.
+- By utilizing `grid-container`, auto margins will be applied and a max-width will be given to the element based on our standard `grid-container` width (essentially centering the contents on the page). This will also apply a small amount of padding-left/right to the element.
+- Components that would normally fall into the standard content container would utilize the following structure.
 
 ---> `<section class="usa-section><div class="grid-container">[The Component HTML]</div></section>`
