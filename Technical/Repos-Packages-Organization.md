@@ -60,7 +60,7 @@ From ncids root:
 
 2. Version release,  where X, Y, Z and DD are numbers. Whatever this is, it must be unique.
     ```console
-    lerna version --no-git-tag-version X.Y.Z-alpha-DD
+    lerna version --no-git-tag-version X.Y.Z-alpha.DD
     ```
 
     - Select Custom Version
