@@ -1,0 +1,1 @@
+This is the Call to Action Strip component of the NCIDS.
