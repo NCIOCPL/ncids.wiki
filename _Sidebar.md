@@ -6,3 +6,6 @@
   * [Call to Action Strip](call-to-action-strip)
   * [Hero](hero)
   * [Video](video)
+  * [Content Grid](content-grid)
+  * [Factoid](factoid)
+  * [Quote](quote)
