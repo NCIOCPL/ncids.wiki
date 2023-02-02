@@ -1,2 +1,2 @@
-Components
+[Components](components)
 [Feature Cards](feature-cards)
