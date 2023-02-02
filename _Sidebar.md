@@ -5,3 +5,4 @@
   * [Promo Blocks](promo-blocks)
   * [Call to Action Strip](call-to-action-strip)
   * [Hero](hero)
+  * [Video](video)
