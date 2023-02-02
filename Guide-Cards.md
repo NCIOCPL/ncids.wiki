@@ -1,7 +1,9 @@
-https://github.com/NCIOCPL/ncids/wiki/Guide-Cards#default-card
+https://github.com/NCIOCPL/ncids/wiki/Guide-Cards#guide-card
 
-# Default Guide Card
+# Guide Card
 This is the default variant of the Guide Card.
 
+# Guide Card with Image and Description
+
 # Guide Card with Background Image
-This is the multiple-link variant of the Guide Card.
+
