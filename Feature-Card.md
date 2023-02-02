@@ -1,5 +1,4 @@
-# Feature Cards
-
+https://github.com/NCIOCPL/ncids/wiki/Feature-Card#default-card
 
 # Default Card
 This is the default variant of the NCIDS Feature Card.
