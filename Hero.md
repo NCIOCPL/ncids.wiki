@@ -1,0 +1,1 @@
+This is the Hero component and variants of the NCIDS.
