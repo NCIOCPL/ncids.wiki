@@ -1,2 +1,7 @@
 * [Components](components)
   * [Feature Cards](feature-cards)
+  * [Guide Cards](guide-cards)
+  * [Promo Blocks](promo-blocks)
+  * [Call to Action Strip](call-to-action-strip)
+  * [Hero](hero)
+  * [Thumbnail Cards](thumbnail-cards)
