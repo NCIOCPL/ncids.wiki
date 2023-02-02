@@ -1,3 +1,3 @@
 # Components
-## Feature Cards
-### Default Cards
+Components: Feature Cards
+Feature Cards: Default Cards
