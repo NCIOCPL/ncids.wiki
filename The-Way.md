@@ -87,3 +87,24 @@ Each test should only include the below sass. Any dependencies should be include
 @import '@nciocpl/ncids-css/scss/base/global';
 @import '@nciocpl/ncids-css/scss/components/<YOUR_EXTERNAL_PARTIAL>';
 ```
+
+## Reversing a commit
+
+The `git revert` command can be used to to remove a commit that was previously merged. When reversing a commit, BackstopJS must be ran again as subsequent commits may update reference files. 
+
+Steps:
+1. `git checkout develop` to switch to development branch
+2. `git pull --rebase origin develop` to get the most up to date version of the development branch
+3. `git checkout -B ticket/###-short-name` to create a new branch and switch to it
+4. `git revert <hash of commit to be removed>` to remove a specific commit. 
+    - Notes: 
+        - This will create a new commit. Do not change the generated commit message. 
+        - `lerna bootstrap -- --frozen-lockfile` should be ran if this commit updates `package.json`
+5. `yarn backstop:test` to check the diff
+6. `yarn backstop:approve` to approve promote the diff to the new reference images
+    - Notes: 
+        - `yarn backstop:reference` should not need to be ran, but we may need to keep an eye on this
+7. `git add .` to track new reference files with git
+8. `git commit --amend` to a append the new reference images to the previous commit
+9. `git push` 
+10. Create a new PR from this commit. The generated message will pass OCPL Configuration Management Standards Check. Update the description with the findings of why the offending commit warranted a reverse instead of a change request.  
