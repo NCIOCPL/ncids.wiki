@@ -81,12 +81,13 @@ From ncids root:
    1. Checkout develop
    2. `git checkout -b release/vX.Y.Z`
       * Where vX.Y.Z is an actual version number, e.g., v1.2.3. (This should be greater than whatever the current version is)
-   3. `lerna version --no-git-tag-version X.Y.Z` where X, Y, and Z are numbers. (This should be greater than whatever the current version is)
+   3. `lerna version --no-git-tag-version X.Y.Z` 
       * **NOTE** There is no `v` at the beginning of the version!!
    4. Update `version` element in the root package.json to reflect the new number
       * Lerna version will not bump it. 
-   5. Review and commit the changes to the package.json files.
-   6. Push the new branch to origin. 
+   5. Review the changes to the package.json and lerna.json files to make sure it is only version bumping.
+   6. `git commit -m "Bumping package for vX.Y.Z"`
+   6. `git push -u origin release/v1.2.0`
 2. Build and Test some betas.
    *  
 
