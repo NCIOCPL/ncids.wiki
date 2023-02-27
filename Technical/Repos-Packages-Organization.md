@@ -111,7 +111,7 @@ From ncids root:
 4. Publish the packages. This uses the version from all the package.json files and avoids running lerna version, as well as skip pushing a commit. I.E. It just publishes.
    * `lerna bootstrap -- --frozen-lockfile`
    * `lerna publish --force-publish --no-push --yes from-package`
-5. Merge to develop
+5. Merge to develop (NEED TO BE ADMIN)
 	 1. Checkout develop
 	    * `git checkout develop`
 	 2. Make sure you are up to date
