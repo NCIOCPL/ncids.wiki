@@ -77,12 +77,19 @@ From ncids root:
 
 ### Publishing for Prod Release
 #### Publishing Steps for Prod Release
-1. Create release branch
-   * This will be of the format `release/vX.Y.Z` (This should be greater than whatever the current version is)
-   * Technically we should test a beta version of the release here.
-2. Version all the packages.
-   * `lerna version --no-git-tag-version X.Y.Z` where X, Y, and Z are numbers. (This should be greater than whatever the current version is)
-	   * **NOTE** There is no `v` at the beginning of the version!!
+1. Prep the release branch (**NOTE:** You must have push access for release branches)
+   1. Checkout develop
+   2. `git checkout -b release/vX.Y.Z`
+      * Where vX.Y.Z is an actual version number, e.g., v1.2.3. (This should be greater than whatever the current version is)
+   3. `lerna version --no-git-tag-version X.Y.Z` where X, Y, and Z are numbers. (This should be greater than whatever the current version is)
+      * **NOTE** There is no `v` at the beginning of the version!!
+   4. Update `version` element in the root package.json to reflect the new number
+      * Lerna version will not bump it. 
+   5. Review and commit the changes to the package.json files.
+   6. Push the new branch to origin. 
+2. Build and Test some betas.
+   *  
+
 3. Merge the release to main
 	 1. Checkout main
 	    * `git checkout main`
