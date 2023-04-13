@@ -1,20 +1,30 @@
 https://github.com/NCIOCPL/ncids/wiki/Feature-Card#card
 
 ## (Feature) Card
-This is the default variant of the NCIDS Feature Card. This is used to feature content that is timely, important, and/or of interest to your audience.
+This component contains clickable content about a single subject.
 
-An individual card is typically a member of a collection of similar cards (3 cards total), not a single card in isolation. 
+## Character limits and image guidelines 
+Character limits are strongly recommended to ensure text is concise, scannable, and not visually distorted.
+* Title: 20 characters
+* Card description: 160 characters 
+* Image guidance and specs: TK
 
-### Guidance
-* card titles/characters
-* card description/characters
-* image guidance/sizes
+## Where to use
+Use component on home, landing, and inner pages.
 
-#### When to use the (feature) card
+## When to use
+Use `CARD (FEATURE CARD)` within the body of your page to showcase multiple content items such as articles, blogs, news, or events.
 
-#### When to use something else
-* Use Wide Feature Card to feature only two items
-* Use Promo Block to feature one item, typically a major initiative or item for content marketing
+## When to consider something else:
+* Showcasing call-to-actions (CTAs) for major initiatives or content marketing items that should be described further through an image and description.
+  * Alternative: `PROMO BLOCK WITH IMAGE`
+* Showcasing one primary CTA that should be more prominently displayed than all other information on the page.
+  * Alternative: `HERO IMAGE WITH BUTTON`
+* Showcasing multimedia, like a video or infographic, that isn’t nested within its own page, or to extract and highlight key insights from multimedia assets.
+  * Alternative: `INLINE VIDEO COMPONENT`, `FACTOID WITH IMAGE`, `FACTOID WITH LINK TO INFOGRAPHIC`, `QUOTE WITH IMAGE`, or `QUOTE WITHOUT IMAGE`  
+
+## Pairing recommendations:
+If used on home page and landing pages, use cards in rows of three to maintain the visual consistency of the site. 
 
 ### Accessibility 
 
