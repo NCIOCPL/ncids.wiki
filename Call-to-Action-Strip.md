@@ -1,4 +1,3 @@
-## Call to Action Strip
 This component is a call-to-action (CTA) block with three buttons to feature three different CTAs, which lead users to different pages. 
 
 ## Character limits and image guidelines 
