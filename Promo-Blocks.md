@@ -15,7 +15,7 @@ Use component on home page or landing pages. This component is not available for
 
 ## When to use
 * Use `PROMO BLOCK WITHOUT IMAGE` within the body of your page to promote an important initiative or content item that does not (and will not) have a related image. 
-** Note: Text should be impactful and striking, as there is no supporting visual, while remaining concise and scannable.
+  * Note: Text should be impactful and striking, as there is no supporting visual, while remaining concise and scannable.
 * Depending on the theme of your web page, the `PROMO BLOCK WITHOUT IMAGE` can be set to have either a dark or light theme, which changes the background color of the card.
 
 
