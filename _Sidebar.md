@@ -5,7 +5,3 @@
   * [Guide Cards](guide-cards)
   * [Promo Blocks](promo-blocks)
   * [Call to Action Strip](call-to-action-strip)
-  * [Video](video)
-  * [Content Grid](content-grid)
-  * [Factoid](factoid)
-  * [Quote](quote)
