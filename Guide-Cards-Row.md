@@ -26,3 +26,8 @@
 > * Sharing more than six CTAs.
  >  * Alternative: `GUIDE CARD WITH BACKGROUND IMAGE`(this is a future release to display up to six CTAs) and `PROMO BLOCK` (adds an extra CTA, if needed)
 
+ > ### Accessibility 
+
+ > ### Component Preview
+
+ > ### Code for component
