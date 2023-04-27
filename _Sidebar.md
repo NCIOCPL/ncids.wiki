@@ -1,7 +1,7 @@
 * [Components](components)
   * [Hero Image with or without Button](Hero-Image-with-or-without-Button)
   * [Feature Cards](feature-cards)
-  * [Guide Cards](guide-cards)
+  * [Guide Cards](Guide-Card-with-Image-and-Description)
   * [Guide Card Row](guide-cards-row)
   * [Promo Block without Image](Promo-Block-without-Image)
   * [Promo Block with Image](promo-block-with-image)
