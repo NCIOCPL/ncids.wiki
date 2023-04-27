@@ -2,5 +2,6 @@
   * [Hero Image with or without Button](Hero-Image-with-or-without-Button)
   * [Feature Cards](feature-cards)
   * [Guide Cards](guide-cards)
+  * [Guide Cards](guide-cards-row)
   * [Promo Blocks](promo-blocks)
   * [Call to Action Strip](call-to-action-strip)
