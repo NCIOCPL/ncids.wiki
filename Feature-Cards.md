@@ -32,5 +32,3 @@ If used on home page and landing pages, use cards in rows of three to maintain t
 
 ### Code for component
 
-## Multiple-link Card
-This is the multiple-link variant of the NCIDS Feature Card.
