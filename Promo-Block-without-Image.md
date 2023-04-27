@@ -1,4 +1,4 @@
-This is the Promo Block component and variants of the NCIDS.
+This component is a promotional block with a title, description, and button. It typically showcases a major initiative or content marketing item.
 
 # Promo Block without Image (Dark or Light)
 This component is a promotional block with a title, description, and button. It typically showcases a major initiative or content marketing item.
