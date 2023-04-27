@@ -1,4 +1,4 @@
-This component is comprised of three GUIDE CARDS each with a minimum of two CTA buttons and a maximum of six CTA buttons.
+> This component is comprised of three GUIDE CARDS each with a minimum of two CTA buttons and a maximum of six CTA buttons.
 
 ## Character limits and image guidelines 
 Character limits are strongly recommended to ensure text is concise, scannable, and not distorted.
