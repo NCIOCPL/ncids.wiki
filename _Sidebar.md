@@ -3,5 +3,6 @@
   * [Feature Cards](feature-cards)
   * [Guide Cards](guide-cards)
   * [Guide Card Row](guide-cards-row)
-  * [Promo Blocks](promo-blocks)
+  * [Promo Blocks](Promo-Block-without-Image)
+  * [Promo Block with Image](promo-block-with-image)
   * [Call to Action Strip](call-to-action-strip)
