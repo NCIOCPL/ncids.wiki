@@ -1,6 +1,3 @@
-https://github.com/NCIOCPL/ncids/wiki/Feature-Card#card
-
-## (Feature) Card
 This component contains clickable content about a single subject.
 
 ## Character limits and image guidelines 
