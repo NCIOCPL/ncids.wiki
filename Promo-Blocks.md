@@ -36,6 +36,3 @@ Use component on home page or landing pages. This component is not available for
 ### Component Preview
 
 ### Code for component
-
-## Multiple-link Card
-This is the multiple-link variant of the NCIDS Feature Card.
