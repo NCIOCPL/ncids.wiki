@@ -26,6 +26,3 @@ This component can be used alongside a variation of the hero component (either t
 ### Component Preview
 
 ### Code for component
-
-## Multiple-link Card
-This is the multiple-link variant of the NCIDS Feature Card.
