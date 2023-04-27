@@ -17,7 +17,7 @@ Use the hero image at the top of your home page and landing pages to set the ton
   * This variation should be used if the page does not need to display a CTA more prominently than others on the page, or if a CTA does not communicate the main purpose of the home page or landing page.
   * The tagline should highlight the page’s main initiative(s) and entice the user to scroll through the page. 
 * `HERO IMAGE WITH BUTTON:` If there is a primary CTA for the home page or landing page, use the CTA button option to display both a tagline and a prominently displayed CTA. This CTA should be the most important “next step” you want users to take on your site.
-* Depending on the theme of your web page, the `HERO IMAGE WITH OR WITHOUT BUTTON` can be set to have either a dark or light theme, which changes the background color of the card.
+> * Depending on the theme of your web page, the `HERO IMAGE WITH OR WITHOUT BUTTON` can be set to have either a dark or light theme, which changes the background color of the card.
 
 ## When to consider something else:
 * Showcasing two to four CTAs that communicate the main purpose of the home page or landing page. These CTAs should be the most important “next steps” you want users to take on your site.
