@@ -1,7 +1,6 @@
 * [Components](components)
   * [Hero Image with or without Button](Hero-Image-with-or-without-Button)
   * [Feature Cards](feature-cards)
-  * [Thumbnail Cards](thumbnail-cards)
   * [Guide Cards](guide-cards)
   * [Promo Blocks](promo-blocks)
   * [Call to Action Strip](call-to-action-strip)
