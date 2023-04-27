@@ -29,3 +29,9 @@ Use the hero image at the top of your home page and landing pages to set the ton
 
 ## Pairing recommendations:
 * If providing users with a prominent CTA for the page while also highlighting three other related CTAs, use the `HERO IMAGE WITH OR WITHOUT BUTTON` component paired with the `CTA STRIP` component. 
+
+### Accessibility 
+
+### Component Preview
+
+### Code for component
