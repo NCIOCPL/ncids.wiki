@@ -40,6 +40,3 @@ Pair guide cards in a row of two. When paired together, each guide card should h
 ### Component Preview
 
 ### Code for component
-
-## Multiple-link Card
-This is the multiple-link variant of the NCIDS Feature Card.
