@@ -1,5 +1,3 @@
-https://github.com/NCIOCPL/ncids/wiki/Guide-Cards#guide-card
-
 This component is comprised of an image, description, and between two and six call-to-action (CTAs) buttons.
 
 ## Character limits and image guidelines 
