@@ -1,7 +1,7 @@
 > This component is comprised of three GUIDE CARDS each with a minimum of two CTA buttons and a maximum of six CTA buttons.
 
 > ## Character limits and image guidelines 
-Character limits are strongly recommended to ensure text is concise, scannable, and not distorted.
+> Character limits are strongly recommended to ensure text is concise, scannable, and not distorted.
 
 > * Guide card row title: 32 characters
 > * Card title: 32 characters
@@ -13,7 +13,7 @@ Character limits are strongly recommended to ensure text is concise, scannable, 
 > Use component on home page or landing pages. This component is not available for inner pages. 
 
 > ## When to use
-Use GUIDE CARD ROW component within the body of your page to direct users to a set of two guide cards, each with between two and six CTA buttons, that drive to important content items for that audience.
+> Use GUIDE CARD ROW component within the body of your page to direct users to a set of two guide cards, each with between two and six CTA buttons, that drive to important content items for that audience.
 
 > ## When to consider something else:
 > * Showcasing CTAs for major initiatives or content marketing items that should be described further through an image and description.
