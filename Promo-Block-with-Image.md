@@ -5,7 +5,7 @@ Character limits are strongly recommended to ensure text is concise, scannable, 
 * Title: 32 characters
 * Card description: 160 characters
 * Button text: 20 characters
-* Image guidance and specs:
+* Image guidance and specs: TK
 
 ## Where to use
 Use component on home page or landing pages. This component is not available for inner pages.
