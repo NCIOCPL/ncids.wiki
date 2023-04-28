@@ -17,7 +17,7 @@ Use component on home page or landing pages. This component is not available for
 ## When to consider something else:
 * Sharing call-to-actions (CTAs) that do not need to take up much space within your page or are better displayed with other related CTAs.
   * Alternative: `CARD (FEATURE)` (display content items in sets of three)
-  > * Alternative: `GUIDE CARD WITH IMAGE & DESCRIPTION` or `GUIDE CARD ROW` 
+  > * [R2.2] Alternative: `GUIDE CARD WITH IMAGE & DESCRIPTION` or `GUIDE CARD ROW` 
 * Showcasing one primary CTA that should be more prominently displayed than all other information on the page and communicates the main purpose of the home page or landing page.
   * Alternative: `HERO IMAGE WITH BUTTON`
 * Showcasing CTAs that should be more prominently displayed at the top of the page and in a set of three. Only use this option if CTAs do not require a description to be understood by the user or the CTA does not demand more space in the body of the page from a marketing perspective.
