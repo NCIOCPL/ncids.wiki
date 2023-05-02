@@ -5,7 +5,13 @@ Character limits are strongly recommended to ensure text is concise, scannable, 
 * Title: 32 characters
 * Card description: 160 characters
 * Button text: 20 characters
-* Image guidance and specs: TK
+* Image guidance and specs:
+    * **NCIDS Promo Block 1:1 Image Style**
+        * Name - NCIDS Promo Block 1:1
+        * Scale Width - 890px
+    * **NCIDS Promo Block 16:9 Image Style**
+        * Name - NCIDS Promo Block 16:9
+        * Scale Width - 1280px
 
 ## Where to use
 Use component on home page or landing pages. This component is not available for inner pages.
