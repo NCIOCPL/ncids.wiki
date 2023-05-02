@@ -5,7 +5,10 @@ Character limits are strongly recommended to ensure text is concise, scannable, 
 * Card title: 32 characters
 * Card description: 160 characters
 * Button text: ~20 characters
-* Image guidance and specs: TK
+* Image guidance and specs:
+    * **NCIDS Guide Card with Image and Description 16:9 Image Style**
+        * Name - NCIDS Guide Card with Image and Description 16:9
+        * Scale Width - 1304px
 
 
 ## Where to use
