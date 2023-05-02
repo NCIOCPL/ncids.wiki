@@ -9,6 +9,7 @@ Character limits are strongly recommended to ensure text is concise, scannable, 
     * **NCIDS Guide Card with Image and Description 16:9 Image Style**
         * Name - NCIDS Guide Card with Image and Description 16:9
         * Scale Width - 1304px
+        * Usage - The 16:9 Image Style will be used at all breakpoints
 
 
 ## Where to use
