@@ -7,10 +7,13 @@ Character limits are strongly recommended to ensure text is concise, scannable, 
 * Image guidance and specs:
     * **NCIDS Feature Card 16:9 Image Style** 
         * Name - NCIDS Feature Card 16:9
-        * Scale Width = 1408px
+        * Minimum Dimensions = 1408px x 792px
+        * Usage - Tablet breakpoint (640px px < breakpoint < 880px)
     * **NCIDS Feature Card 4:3 Image Style**
         * Name - NCIDS Feature Card 4:3
-        * Scale Width - 700px
+        * Minimum Dimensions - 700px x 525px
+        * Usage - Widescreen, Desktop, Tablet Large breakpoints (breakpoint >= 880px)
+    * **For Mobile Large and Mobile breakpoints, no image will be displayed**
 
 ## Where to use
 Use component on home, landing, and inner pages.
