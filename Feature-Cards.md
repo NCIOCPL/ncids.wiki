@@ -4,7 +4,13 @@ This component contains clickable content about a single subject.
 Character limits are strongly recommended to ensure text is concise, scannable, and not visually distorted.
 * Title: 20 characters
 * Card description: 160 characters 
-* Image guidance and specs: TK
+* Image guidance and specs:
+    * **NCIDS Feature Card 16:9 Image Style** 
+        * Name - NCIDS Feature Card 16:9
+        * Scale Width = 1408px
+    * **NCIDS Feature Card 4:3 Image Style**
+        * Name - NCIDS Feature Card 4:3
+        * Scale Width - 700px
 
 ## Where to use
 Use component on home, landing, and inner pages.
