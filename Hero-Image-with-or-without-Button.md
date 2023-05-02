@@ -6,7 +6,22 @@ Character limits are strongly recommended to ensure text is concise, scannable, 
   * `HERO IMAGE WITH BUTTON`: 28 characters
   * `HERO IMAGE WITHOUT BUTTON`: 56 characters
 * Optional - Button text (characters): 20 characters
-* Image guidance and specs: TK
+* Image guidance and specs:
+    * Widescreen Breakpoint
+        * Fixed Height
+        * Upload Size - 2800px x 854px
+    * Desktop Breakpoint
+        * Fixed Height
+        * Upload Size - 2048px x 854px
+    * Tablet Large Breakpoint
+        * Fixed Height
+        * Upload Size - 1760px x 854px
+    * Tablet and Mobile Large Breakpoints
+        * Aspect Ratio - 16:9
+        * Minimum Upload Size - 1280px x 720px
+    * Mobile Breakpoint
+        * Aspect Ratio - 1:1
+        * Minimum Upload Size - 640px x 640px
 
 
 ## Where to use
