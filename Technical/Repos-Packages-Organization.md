@@ -121,3 +121,7 @@ From ncids root:
 	 4. Push the main branch
 	    * `git push`
 6. Remove the release branch.
+7. Generate release notes
+    1. Navigate to the [Releases](https://github.com/NCIOCPL/ncids/releases) page
+    2. Click on 'Edit' icon
+    3. Click 'Generate Release Notes' Button and Save
