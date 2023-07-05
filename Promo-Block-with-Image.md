@@ -29,7 +29,7 @@ Use component on home page or landing pages. This component is not available for
 * Showcasing CTAs that should be more prominently displayed at the top of the page and in a set of three. Only use this option if CTAs do not require a description to be understood by the user or the CTA does not demand more space in the body of the page from a marketing perspective.
   * Alternative: `HERO IMAGE WITH BUTTON + CTA STRIP` or a `HERO IMAGE WITHOUT BUTTON + CTA` 
 
-##Component pairing recommendations 
+## Component pairing recommendations 
 
 * Consider the content design of the page when pairing this promo block component with another promo block component either above or below it. Pair promo block components with images on either side of the page (one on the left and one on the right) to guide the user seamlessly through the page.
 
