@@ -4,11 +4,6 @@
 **Note: For components with Patterns, this will be discussed on the Wednesday 8/23/2023 Requirements meeting to determine the best approach for documenting these. Once a decision has been made, we will reflect it in this structure.**
 
 ## NCI Components
-* nci-autocomplete
-    * Default
-    * ... (add variants/modifiers)
-* ... (rest of the NCI Components)
-
 
 * nci-autocomplete
     * Default
@@ -28,6 +23,48 @@
     * Test Cases
         * Default Long
         * Default Spanish
+* nci-guide-card
+    * Default
+    * Test Cases
+* nci-header
+    * Default
+    * Test Cases
+* nci-hero
+    * Default
+    * Test Cases
+* nci-promo-block
+    * Default
+    * Test Cases
+* nci-subscribe
+    * Default
+    * Test Cases
+* usa-banner
+    * Default
+    * Test Cases
+* usa-breadcrumb
+    * Default
+    * Test Cases
+* usa-button
+    * Default
+    * Test Cases
+* usa-footer
+    * Default
+    * Test Cases
+* usa-intro
+    * Default
+    * Test Cases
+* usa-section
+    * Default
+    * Test Cases
+* usa-sidenav
+    * Default
+    * Test Cases
+* usa-site-alert
+    * Default
+    * Test Cases
+* usa-skipnav
+    * Default
+    * Test Cases
 
 
 ## Design-Tokens
