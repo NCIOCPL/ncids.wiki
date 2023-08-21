@@ -97,8 +97,7 @@
     * Default
     * Test Cases
 * usa-skipnav
-    * Default
-    * Test Cases
+    * [Default](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-skipnav--default)
 
 **LEGEND**
 * <sup>*</sup>This class has no default yet
