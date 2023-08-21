@@ -29,12 +29,25 @@
     * Test Cases
 * nci-header<sup>*</sup>
     * Header Extended
-      * English Example<sup>†</sup> (This would use the auto-initializer with default sources)
-      * Mega Menu Example<sup>†</sup> (This would be our configuration with the fancy sources)
+      * English Example<sup>†</sup>
+        * NOTE: This would use the auto-initializer with default sources.
+      * Mega Menu Example<sup>†</sup>
+        * NOTE: This would be our configuration with the fancy sources.
       * Spanish Example<sup>†</sup>
+        * Maybe this is [NCI Extended Desktop NCI Logo ES](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-desktop-nci-logo-es)
     * Test Cases
       * Header Extended
+        * [NCI Extended Desktop No Search Field](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-desktop-no-search-field)<sup>††</sup>
         * [NCI Extended Desktop Primary Current Button](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-desktop-primary-current-button)<sup>††</sup>
+        * [NCI Extended Desktop Primary Current Link](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-desktop-primary-current-link)<sup>†</sup>
+          * NOTE: This should have its name updated. This is an example of a long navigation item that is not a mega menu when there is a mega menu.
+        * [NCI Extended Desktop Primary Active Mega Menu](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-desktop-primary-active-mega-menu)<sup>††</sup>
+        * [NCI Extended Desktop Primary Active Mega Menu Wrap](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-desktop-primary-active-mega-menu-wrap)<sup>††</sup>
+        * [NCI Extended Desktop NCI Logo EN](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-desktop-nci-logo-en)<sup>††</sup>
+        * [NCI Extended Desktop Longer Primary Item](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-desktop-longer-primary-item)<sup>†</sup>
+        * [NCI Extended Desktop 2 Primary Items](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-desktop-2-primary-items)<sup>†</sup>
+        * [NCI Extended Desktop Primary Current Button](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-desktop-primary-current-button)<sup>††</sup>
+        * [NCI Extended Mobile Active Section Root](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-mobile-active-section-root)<sup>††</sup>
         * [Logo CBIIT](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-logo-cbiit)<sup>†</sup> (This should use the auto-initializer with default sources)
         * [Logo DCEG](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-logo-dceg)<sup>†</sup> (This should use the auto-initializer with default sources)
         * [Logo DCCPS](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-logo-dccps)<sup>†</sup> (This should use the auto-initializer with default sources)
