@@ -34,7 +34,7 @@
         * I think this would be [NCI Extended Desktop No Js](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-desktop-no-js)
       * Mega Menu Example<sup>†</sup>
         * NOTE: This would be our configuration with the fancy sources.
-        * I think this replaces [NCI Extended Desktop Default](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-desktop-default)
+        * I think this replaces [NCI Extended Desktop Default](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-desktop-default) using similar html to [NCI Extended Desktop No Js](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-desktop-no-js)
       * Spanish Example<sup>†</sup>
         * Maybe this is [NCI Extended Desktop NCI Logo ES](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-desktop-nci-logo-es)
     * Test Cases
