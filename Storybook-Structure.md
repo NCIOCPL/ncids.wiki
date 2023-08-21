@@ -67,8 +67,10 @@
     * Default
     * Test Cases
 
-<sup>†</sup>Storybook needs JS enabled.
-<sup>††</sup>Story should be deleted once JS is enabled.
+**LEGEND**
+* <sup>*</sup>This class has no default yet
+* <sup>†</sup>Storybook needs JS enabled.
+* <sup>††</sup>Story should be deleted once JS is enabled.
 
 ## Design-Tokens
 
