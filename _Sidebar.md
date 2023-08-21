@@ -1,5 +1,5 @@
 * [Components](components)
-  * [Hero Image with or without Button](Hero-Image-with-or-without-Button)
+  * [Hero](Hero-Image-with-or-without-Button)
   * [Feature Cards](feature-cards)
   * [Guide Cards](Guide-Card-with-Image-and-Description)
   * [Guide Card Row](guide-cards-row)
