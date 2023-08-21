@@ -6,3 +6,4 @@
   * [Promo Block without Image](Promo-Block-without-Image)
   * [Promo Block with Image](promo-block-with-image)
   * [Call to Action Strip](call-to-action-strip)
+* [Storybook Structure](Storybook-Structure)
