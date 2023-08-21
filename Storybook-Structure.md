@@ -6,12 +6,12 @@
 ## NCI Components
 
 * nci-autocomplete
-    * Default
+    * Default<sup>†</sup>
     * Test Cases
-        * Below Min
-        * Min Msg
-        * Suggestions 
-        * Option Highlighted
+        * Below Min<sup>††</sup>
+        * Min Msg<sup>††</sup>
+        * Suggestions<sup>††</sup>
+        * Option Highlighted<sup>††</sup>
         * Match Disabled
 * nci-card
     * Default
@@ -66,6 +66,8 @@
     * Default
     * Test Cases
 
+<sup>†</sup>Storybook needs JS enabled.
+<sup>††</sup>Story should be deleted once JS is enabled.
 
 ## Design-Tokens
 
