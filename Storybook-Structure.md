@@ -90,9 +90,18 @@
 * usa-section
     * Default
     * Test Cases
-* usa-sidenav
-    * Default
+* usa-sidenav<sup>*</sup>
+    * [NCI Sidenav](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-sidenav--nci-sidenav)
     * Test Cases
+      * [NCI Sidenav Level 1](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-sidenav--nci-sidenav-level-1)
+        * IDK what this test is really for that the others do not cover.
+      * [NCI Sidenav Level 2](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-sidenav--nci-sidenav-level-2)
+        * IDK what this test is really for that the others do not cover.
+      * [NCI Sidenav Level 3](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-sidenav--nci-sidenav-level-3)
+        * IDK what this test is really for that the others do not cover.
+      * [NCI Sidenav Long Titles](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-sidenav--nci-sidenav-long-titles)
+      * [NCI Sidenav Full](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-sidenav--nci-sidenav-full)
+        * Should probably rename this to "www example"
 * usa-site-alert
     * Default
     * Test Cases
