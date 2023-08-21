@@ -27,9 +27,18 @@
 * nci-guide-card
     * Default
     * Test Cases
-* nci-header
-    * Default
+* nci-header<sup>*</sup>
+    * Header Extended
+      * English Example<sup>†</sup> (This would use the auto-initializer with default sources)
+      * Mega Menu Example<sup>†</sup> (This would be our configuration with the fancy sources)
+      * Spanish Example<sup>†</sup>
     * Test Cases
+      * Header Extended
+        * [NCI Extended Desktop Primary Current Button](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-desktop-primary-current-button)<sup>††</sup>
+        * [Logo CBIIT](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-logo-cbiit)<sup>†</sup> (This should use the auto-initializer with default sources)
+        * [Logo DCEG](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-logo-dceg)<sup>†</sup> (This should use the auto-initializer with default sources)
+        * [Logo DCCPS](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-logo-dccps)<sup>†</sup> (This should use the auto-initializer with default sources)
+        * [Logo Mypart](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-logo-mypart)<sup>†</sup> (This should use the auto-initializer with default sources)
 * nci-hero
     * Default
     * Test Cases
