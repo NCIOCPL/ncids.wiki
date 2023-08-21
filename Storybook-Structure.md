@@ -74,8 +74,12 @@
 * nci-subscribe
     * Default
     * Test Cases
-* usa-banner
-    * Default
+* usa-banner<sup>*</sup>
+    * NCI Banner
+      * [Example without Language Toggle](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-banner--nci-banner)
+      * Should we have a Spanish example without language toggle?
+      * [English Example with Language Toggle](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-banner--nci-banner-with-language-toggle)
+      * [Spanish Example with Language Toggle](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-banner--spanish-nci-banner-with-language-toggle)
     * Test Cases
 * usa-breadcrumb
     * Default
