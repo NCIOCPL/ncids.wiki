@@ -27,8 +27,13 @@
         * [Default Long](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-cta-strip--default-long)
         * [Default Spanish](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-cta-strip--default-spanish)
 * nci-guide-card
-    * Default
+    * [Default](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-guide-card--default)
+    * ??? With Image and Description ???
     * Test Cases
+      * Default
+        * [Guide Card Row](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-guide-card--guide-card-row)
+      * with Image and Description
+        * [2 Guide Card With Image And Description](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-guide-card--guide-card-with-image-and-description)
 * nci-header<sup>*</sup>
     * Header Extended
       * English Example<sup>†</sup>
