@@ -72,7 +72,16 @@
         * [Logo Mypart](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-logo-mypart)<sup>†</sup> (This should use the auto-initializer with default sources)
 * nci-hero
     * Default
+      * [Example without button](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-hero--default)
+      * [Example with Button](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-hero--with-button)
+    * [With Cta](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-hero--with-cta)
+    * Dark
+      * [Dark without button](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-hero--dark)
+      * [Dark With Button](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-hero--dark-with-button)
     * Test Cases
+      * With CTA
+        * [With Cta Long](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-hero--with-cta-long)
+        * [With Cta Spanish](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-hero--with-cta-spanish)
 * nci-promo-block
     * Default
     * Test Cases
