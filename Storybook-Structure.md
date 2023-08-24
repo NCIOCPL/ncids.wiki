@@ -218,10 +218,37 @@ This should probably move to the uswds pass throughs. IDK why it is here.
 </details>
 
 <details>
-  <summary><h3>usa-site-alert</h3></summary>
+  <summary><h3>usa-site-alert<sup>*</sup></h3></summary>
+
+This is another one of those "our very first component" and we should really re-evaluate some of our life choices. I dare say the component is kind of broken and we should look at patching or replacing some of the USWDS defaults. This should really have a modifier for size, Standard or Slim and a modifier for colors. The colors should probably behave like USWDS.
 
 * Default
+  * this is not a story, it does exist, and probably should be replaced with NCI Standard Info.
+* NCI Standard Info
+  * This does not have a story. It is a bland gray.
+* [NCI Standard Info Initial](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-site-alert--nci-standard-info-initial)<sup>†</sup>
+  * Technically this is the NCI Standard size modifier with the NCI Info color modifier.
+* [NCI Standard Emergency Initial](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-site-alert--nci-standard-emergency-initial)<sup>†</sup>
+  * Same comment as above
+* [NCI Slim Info](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-site-alert--nci-slim-info)
+* [NCI Slim Emergency](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-site-alert--nci-slim-emergency)
 * Test Cases
+  * [NCI Slim Emergency With Close](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-site-alert--nci-slim-emergency-with-close)<sup>††</sup>
+    * This needs to be exampled some way with the NCI Slim Info. It is an option passed to the Javascript that enables the thing.
+  * [NCI Standard Emergency](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-site-alert--nci-standard-emergency)<sup>††</sup>
+    * this should be renamed to collapsed or something as that is what it is.
+  * [NCI Standard Emergency With Close](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-site-alert--nci-standard-emergency-with-close)<sup>††</sup>
+    * This needs to be exampled some way with the NCI Slim Info. It is an option passed to the Javascript that enables the thing.
+  * [NCI Standard Emergency Expanded](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-site-alert--nci-standard-emergency-expanded)<sup>††</sup>
+  * [NCI Standard Emergency Expanded With Close](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-site-alert--nci-standard-emergency-expanded-with-close)<sup>††</sup>
+  * [NCI Slim Info With Close](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-site-alert--nci-slim-info-with-close)<sup>††</sup>
+    * This needs to be exampled some way with the NCI Slim Info. It is an option passed to the Javascript that enables the thing.
+  * [NCI Standard Info](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-site-alert--nci-standard-info)<sup>††</sup>
+    * this should be renamed to collapsed or something.
+  * [NCI Standard Info With Close](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-site-alert--nci-standard-info-with-close)<sup>††</sup>
+    * This too needs some sort of way to show closable.
+  * [NCI Standard Info Expanded](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-site-alert--nci-standard-info-expanded)<sup>††</sup>
+  * [NCI Standard Info Expanded With Close](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-site-alert--nci-standard-info-expanded-with-close)<sup>††</sup>
 </details>
 
 <details>
