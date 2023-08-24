@@ -140,8 +140,7 @@
       * [NCI Big Back To Top](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-footer--nci-big-back-to-top)<sup>††</sup>
       * [NCI Big Back To Top Es](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-footer--nci-big-back-to-top-es)<sup>
 * usa-intro
-    * Default
-    * Test Cases
+    * This should probably move to the uswds pass throughs. IDK why it is here.
 * usa-section
     * [Default (Transparent)](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-section--default)
     * [Section Light](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-section--section-light)
