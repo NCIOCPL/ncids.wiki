@@ -28,7 +28,8 @@
         * [Default Spanish](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-cta-strip--default-spanish)
 * nci-guide-card
     * [Default](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-guide-card--default)
-    * ??? With Image and Description ???
+    * With Image and Description
+      * This does not exist. TBH, we have not ever presented one of these without being in the weird grid.
     * Test Cases
       * Default
         * [Guide Card Row](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-guide-card--guide-card-row)
