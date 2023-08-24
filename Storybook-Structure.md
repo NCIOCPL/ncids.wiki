@@ -83,8 +83,17 @@
         * [With Cta Long](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-hero--with-cta-long)
         * [With Cta Spanish](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-hero--with-cta-spanish)
 * nci-promo-block
-    * Default
+    * [Default (Light)](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--light)
+    * [Dark](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--dark)
+    * [With Image (Light)](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--light-with-image)
+    * [Dark, With Image](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--with-image)
+      * The current story is HORRIBLY named. ("With Image")
+    * With Image, Alternating (Light)
+      * This is missing
+    * [Dark, With Image, Alternating](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--with-image-alternating)
     * Test Cases
+      * [Dark, With Image, No Description](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--dark-no-description)
+      * [Dark No Description](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--dark-no-image-no-description)
 * nci-subscribe
     * Default
     * Test Cases
