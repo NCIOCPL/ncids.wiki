@@ -18,21 +18,29 @@
     * [Option Highlighted](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-autocomplete--option-highlighted)<sup>††</sup>
 </details>
 
-### nci-card
+<details>
+  <summary><h3>nci-card</h3></summary>
+
 * [Default](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-card--default)
 * Test Cases
   * [Card Row](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-card--card-row)
     * Should probably get moved to patterns?
   * [Card In Text Right](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-card--card-in-text-right)
   * [Card in text left](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-card--card-in-text-left)
+</details>
 
-### nci-cta-strip
+<details>
+  <summary><h3>nci-cta-strip</h3></summary>
+
 * [Default](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-cta-strip--default)
 * Test Cases
     * [Default Long](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-cta-strip--default-long)
     * [Default Spanish](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-cta-strip--default-spanish)
+</details>
 
-### nci-guide-card
+<details>
+  <summary><h3>nci-guide-card</h3></summary>
+
 * [Default](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-guide-card--default)
 * With Image and Description
   * This does not exist. TBH, we have not ever presented one of these without being in the weird grid.
@@ -41,8 +49,11 @@
     * [Guide Card Row](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-guide-card--guide-card-row)
   * with Image and Description
     * [2 Guide Card With Image And Description](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-guide-card--guide-card-with-image-and-description)
+</details>
 
-### nci-header<sup>*</sup>
+<details>
+  <summary><h3>nci-header<sup>*</sup></h3></summary>
+
 * Header Extended
   * English Example<sup>†</sup>
     * NOTE: This would use the auto-initializer with default sources.
@@ -78,8 +89,11 @@
     * [Logo DCEG](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-logo-dceg)<sup>†</sup> (This should use the auto-initializer with default sources)
     * [Logo DCCPS](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-logo-dccps)<sup>†</sup> (This should use the auto-initializer with default sources)
     * [Logo Mypart](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-header--nci-extended-logo-mypart)<sup>†</sup> (This should use the auto-initializer with default sources)
+</details>
 
-### nci-hero
+<details>
+  <summary><h3>nci-hero</h3></summary>
+
 * Default
   * [Example without button](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-hero--default)
   * [Example with Button](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-hero--with-button)
@@ -91,8 +105,11 @@
   * With CTA
     * [With Cta Long](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-hero--with-cta-long)
     * [With Cta Spanish](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-hero--with-cta-spanish)
+</details>
 
-### nci-promo-block
+<details>
+  <summary><h3>nci-promo-block</h3></summary>
+
 * [Default (Light)](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--light)
 * [Dark](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--dark)
 * [With Image (Light)](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--light-with-image)
@@ -104,22 +121,34 @@
 * Test Cases
   * [Dark, With Image, No Description](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--dark-no-description)
   * [Dark No Description](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--dark-no-image-no-description)
+</details>
 
-### usa-sign-up (Formerly known as nci-subscribe)
+<details>
+  <summary><h3>usa-sign-up (Formerly known as nci-subscribe)</h3></summary>
+
 We need to figure out what to do about this. It is not exactly a standalone component. It exists in the usa-footer. So we should probably consider deleting the documentation site page, or fixing this issue.
+</details>
 
-### usa-banner<sup>*</sup>
+<details>
+  <summary><h3>usa-banner<sup>*</sup></h3></summary>
+
 * NCI Banner
   * [Example without Language Toggle](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-banner--nci-banner)
   * Should we have a Spanish example without language toggle?
   * [English Example with Language Toggle](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-banner--nci-banner-with-language-toggle)
   * [Spanish Example with Language Toggle](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-banner--spanish-nci-banner-with-language-toggle)
+</details>
 
-### usa-breadcrumb
+<details>
+  <summary><h3>usa-breadcrumb</h3></summary>
+
 * [Default](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-breadcrumb--default)
 * [Wrap](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-breadcrumb--wrap)
+</details>
 
-### usa-button
+<details>
+  <summary><h3>usa-button</h3></summary>
+
 * [Default (Primary Color)](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--button)
 * Color modifiers
   * [Secondary](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--secondary)
@@ -138,8 +167,11 @@ We need to figure out what to do about this. It is not exactly a standalone comp
     * This needs to be updated to have a black background
 * Unstyled modifier
   * [Normal Size](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--unstyled)
+</details>
 
-### usa-footer<sup>*</sup>
+<details>
+  <summary><h3>usa-footer<sup>*</sup></h3></summary>
+
 * NCI Big
   * English Example<sup>†</sup>
     * This is either:
@@ -152,16 +184,25 @@ We need to figure out what to do about this. It is not exactly a standalone comp
   * [NCI Big Sign Up Error](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-footer--nci-big-sign-up-error)<sup>††</sup>
   * [NCI Big Back To Top](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-footer--nci-big-back-to-top)<sup>††</sup>
   * [NCI Big Back To Top Es](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-footer--nci-big-back-to-top-es)<sup>
+</details>
 
-### usa-intro
+<details>
+  <summary><h3>usa-intro</h3></summary>
+
 This should probably move to the uswds pass throughs. IDK why it is here.
+</details>
 
-### usa-section
+<details>
+  <summary><h3>usa-section</h3></summary>
+
 * [Default (Transparent)](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-section--default)
 * [Section Light](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-section--section-light)
 * [Section Dark](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-section--section-dark)
+</details>
 
-### usa-sidenav<sup>*</sup>
+<details>
+  <summary><h3>usa-sidenav<sup>*</sup></h3></summary>
+
 * [NCI Sidenav](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-sidenav--nci-sidenav)
 * Test Cases
   * NCI Sidenav
@@ -174,13 +215,20 @@ This should probably move to the uswds pass throughs. IDK why it is here.
     * [NCI Sidenav Long Titles](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-sidenav--nci-sidenav-long-titles)
     * [NCI Sidenav Full](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-sidenav--nci-sidenav-full)
       * Should probably rename this to "www example"
+</details>
 
-### usa-site-alert
+<details>
+  <summary><h3>usa-site-alert</h3></summary>
+
 * Default
 * Test Cases
+</details>
 
-### usa-skipnav
+<details>
+  <summary><h3>usa-skipnav</h3></summary>
+
 * [Default](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-skipnav--default)
+</details>
 
 **LEGEND**
 * <sup>*</sup>This class has no default yet
