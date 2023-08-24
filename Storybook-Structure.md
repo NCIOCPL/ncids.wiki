@@ -95,9 +95,8 @@
     * Test Cases
       * [Dark, With Image, No Description](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--dark-no-description)
       * [Dark No Description](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--dark-no-image-no-description)
-* nci-subscribe
-    * Default
-    * Test Cases
+* usa-sign-up (Formerly known as nci-subscribe)
+    * We need to figure out what to do about this. It is not exactly a standalone component. It exists in the usa-footer. So we should probably consider deleting the documentation site page, or fixing this issue.
 * usa-banner<sup>*</sup>
     * NCI Banner
       * [Example without Language Toggle](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-banner--nci-banner)
@@ -127,15 +126,26 @@
         * This needs to be updated to have a black background
     * Unstyled modifier
       * [Normal Size](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--unstyled)
-* usa-footer
-    * Default
+* usa-footer<sup>*</sup>
+    * NCI Big
+      * English Example<sup>†</sup>
+        * This is either:
+          * [NCI Big](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-footer--nci-big)
+          * [NCI Big Initial](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-footer--nci-big-initial)
+        * I can't see a difference between the two.
+      * Spanish Example
+        * We should make a Spanish example, as we have a test for a Spanish back to top on an English footer...
     * Test Cases
+      * [NCI Big Sign Up Error](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-footer--nci-big-sign-up-error)<sup>††</sup>
+      * [NCI Big Back To Top](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-footer--nci-big-back-to-top)<sup>††</sup>
+      * [NCI Big Back To Top Es](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-footer--nci-big-back-to-top-es)<sup>
 * usa-intro
     * Default
     * Test Cases
 * usa-section
-    * Default
-    * Test Cases
+    * [Default (Transparent)](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-section--default)
+    * [Section Light](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-section--section-light)
+    * [Section Dark](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-section--section-dark)
 * usa-sidenav<sup>*</sup>
     * [NCI Sidenav](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-sidenav--nci-sidenav)
     * Test Cases
