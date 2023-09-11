@@ -110,19 +110,21 @@
 </details>
 
 <details>
-  <summary><h3>nci-promo-block</h3></summary>
-
-* [Default (Light)](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--light)
-* [Dark](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--dark)
-* [With Image (Light)](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--light-with-image)
-* [Dark, With Image](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--with-image)
-  * The current story is HORRIBLY named. ("With Image")
-* With Image, Alternating (Light)
-  * This is missing
-* [Dark, With Image, Alternating](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--with-image-alternating)
+  <summary><h3>Promo Block</h3></summary>
+* Default
+  * [Default (Light)](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--light)
+* Variants
+  * [With Image (Light)](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--light-with-image)
+* Modifiers  
+  * [Dark Theme](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--dark)
+    * Have both with and without Image variants ([Dark, With Image](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--with-image))
+    * The current story is HORRIBLY named. (Dark, with Image is named "With Image")
+  * With Image, Alternating
+    * Light Theme is missing
+    * Have both components (Light and [Dark, With Image, Alternating](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--with-image-alternating)) on the page
 * Test Cases
-  * [Dark, With Image, No Description](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--dark-no-description)
-  * [Dark No Description](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--dark-no-image-no-description)
+    * [Dark, With Image, No Description](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--dark-no-description)
+    * [Dark No Description](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--dark-no-image-no-description)
 </details>
 
 <details>
