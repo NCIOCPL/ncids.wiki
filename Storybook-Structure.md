@@ -111,6 +111,7 @@
 
 <details>
   <summary><h3>Promo Block</h3></summary>
+
 * Default
   * [Default (Light)](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--light)
 * Variants
