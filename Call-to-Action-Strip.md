@@ -11,7 +11,7 @@ Use component at the top of your home page and landing pages. This component is 
 Use a `CTA STRIP` (in conjunction with either the `HERO IMAGE WITH BUTTON` or the `HERO IMAGE WITHOUT BUTTON`) when a page needs to prominently display multiple CTAs. It quickly directs users to important information on other pages. If a CTA strip is not paired alongside a hero component, CTAs should not require a description to be understood by the user.
 
 ## When to consider something else:
-* Creating a page in which CTAs are not relevant to one another and should not be grouped, or showcasing CTAs for major initiatives or content marketing items that should be described further through an image and description.
+* When CTAs are not relevant to one another and should not be grouped together, or showcasing CTAs for major initiatives or content marketing items that should be described further through an image and description.
   * Alternative: `PROMO BLOCK(S) WITH IMAGE`
 * Showcasing one primary CTA that should be more prominently displayed than all other information on the page.
   * Alternative: `HERO IMAGE WITH BUTTON`
