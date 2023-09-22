@@ -101,10 +101,10 @@
 | :---       | :---        | :---          |
 | .border- |  | |
 
+</details>
 
 <details>
 <summary><h2>Outline color</h2></summary>
-
 
 | Class name | USWDS value | NCIDS changes |
 | :---       | :---        | :---          |
