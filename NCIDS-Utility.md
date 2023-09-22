@@ -10,6 +10,199 @@
 | `'accent-cool-darker'` | `'navy-70' to 'navy-90'`         | <ColorChip color={"#284976"} /> - <ColorChip color={"#06162D"} /> | `#284976 to #06162D` |
 | `'secondary-dark'`     | `'teal-60' to 'teal-70'`         | <ColorChip color={"#226467"} /> - <ColorChip color={"#1E4C4F"} /> | `#004971 to #00314B` |
 | `'secondary-darker'`   | `'teal-70' to 'teal-80'`         | <ColorChip color={"#1E4C4F"} /> - <ColorChip color={"#17373A"} /> | `#004971 to #00314B` |
+
+<details>
+<summary>Developer Junk</summary>
+
+```scss
+$standard-colors: map-collect(
+  $tokens-color-theme,
+  $tokens-color-state,
+  $tokens-color-global
+);
+
+$extended-colors: map-collect($system-colors, $tokens-color-basic);
+
+/// all of these
+
+$tokens-color-theme: (
+  "base-lightest": set-theme-color(settings.$theme-color-base-lightest, no-warn),
+  "base-lighter": set-theme-color(settings.$theme-color-base-lighter, no-warn),
+  "base-light": set-theme-color(settings.$theme-color-base-light, no-warn),
+  "base": set-theme-color(settings.$theme-color-base, no-warn),
+  "base-dark": set-theme-color(settings.$theme-color-base-dark, no-warn),
+  "base-darker": set-theme-color(settings.$theme-color-base-darker, no-warn),
+  "base-darkest": set-theme-color(settings.$theme-color-base-darkest, no-warn),
+  "ink": set-theme-color(settings.$theme-color-base-ink, no-warn),
+  "primary-lightest":
+    set-theme-color(settings.$theme-color-primary-lightest, no-warn),
+  "primary-lighter":
+    set-theme-color(settings.$theme-color-primary-lighter, no-warn),
+  "primary-light": set-theme-color(settings.$theme-color-primary-light, no-warn),
+  "primary": set-theme-color(settings.$theme-color-primary, no-warn),
+  "primary-vivid": set-theme-color(settings.$theme-color-primary-vivid, no-warn),
+  "primary-dark": set-theme-color(settings.$theme-color-primary-dark, no-warn),
+  "primary-darker":
+    set-theme-color(settings.$theme-color-primary-darker, no-warn),
+  "primary-darkest":
+    set-theme-color(settings.$theme-color-primary-darkest, no-warn),
+  "secondary-lightest":
+    set-theme-color(settings.$theme-color-secondary-lightest, no-warn),
+  "secondary-lighter":
+    set-theme-color(settings.$theme-color-secondary-lighter, no-warn),
+  "secondary-light":
+    set-theme-color(settings.$theme-color-secondary-light, no-warn),
+  "secondary": set-theme-color(settings.$theme-color-secondary, no-warn),
+  "secondary-vivid":
+    set-theme-color(settings.$theme-color-secondary-vivid, no-warn),
+  "secondary-dark":
+    set-theme-color(settings.$theme-color-secondary-dark, no-warn),
+  "secondary-darker":
+    set-theme-color(settings.$theme-color-secondary-darker, no-warn),
+  "secondary-darkest":
+    set-theme-color(settings.$theme-color-secondary-darkest, no-warn),
+  "accent-warm-darkest":
+    set-theme-color(settings.$theme-color-accent-warm-darkest, no-warn),
+  "accent-warm-darker":
+    set-theme-color(settings.$theme-color-accent-warm-darker, no-warn),
+  "accent-warm-dark":
+    set-theme-color(settings.$theme-color-accent-warm-dark, no-warn),
+  "accent-warm": set-theme-color(settings.$theme-color-accent-warm, no-warn),
+  "accent-warm-light":
+    set-theme-color(settings.$theme-color-accent-warm-light, no-warn),
+  "accent-warm-lighter":
+    set-theme-color(settings.$theme-color-accent-warm-lighter, no-warn),
+  "accent-warm-lightest":
+    set-theme-color(settings.$theme-color-accent-warm-lightest, no-warn),
+  "accent-cool-darkest":
+    set-theme-color(settings.$theme-color-accent-cool-darkest, no-warn),
+  "accent-cool-darker":
+    set-theme-color(settings.$theme-color-accent-cool-darker, no-warn),
+  "accent-cool-dark":
+    set-theme-color(settings.$theme-color-accent-cool-dark, no-warn),
+  "accent-cool": set-theme-color(settings.$theme-color-accent-cool, no-warn),
+  "accent-cool-light":
+    set-theme-color(settings.$theme-color-accent-cool-light, no-warn),
+  "accent-cool-lighter":
+    set-theme-color(settings.$theme-color-accent-cool-lighter, no-warn),
+  "accent-cool-lightest":
+    set-theme-color(settings.$theme-color-accent-cool-lightest, no-warn),
+);
+
+
+/// all of these
+
+$tokens-color-state: (
+  "error-lighter": set-theme-color(settings.$theme-color-error-lighter, no-warn),
+  "error-light": set-theme-color(settings.$theme-color-error-light, no-warn),
+  "error": set-theme-color(settings.$theme-color-error, no-warn),
+  "error-dark": set-theme-color(settings.$theme-color-error-dark, no-warn),
+  "error-darker": set-theme-color(settings.$theme-color-error-darker, no-warn),
+  "warning-lighter":
+    set-theme-color(settings.$theme-color-warning-lighter, no-warn),
+  "warning-light": set-theme-color(settings.$theme-color-warning-light, no-warn),
+  "warning": set-theme-color(settings.$theme-color-warning, no-warn),
+  "warning-dark": set-theme-color(settings.$theme-color-warning-dark, no-warn),
+  "warning-darker":
+    set-theme-color(settings.$theme-color-warning-darker, no-warn),
+  "success-lighter":
+    set-theme-color(settings.$theme-color-success-lighter, no-warn),
+  "success-light": set-theme-color(settings.$theme-color-success-light, no-warn),
+  "success": set-theme-color(settings.$theme-color-success, no-warn),
+  "success-dark": set-theme-color(settings.$theme-color-success-dark, no-warn),
+  "success-darker":
+    set-theme-color(settings.$theme-color-success-darker, no-warn),
+  "info-lighter": set-theme-color(settings.$theme-color-info-lighter, no-warn),
+  "info-light": set-theme-color(settings.$theme-color-info-light, no-warn),
+  "info": set-theme-color(settings.$theme-color-info, no-warn),
+  "info-dark": set-theme-color(settings.$theme-color-info-dark, no-warn),
+  "info-darker": set-theme-color(settings.$theme-color-info-darker, no-warn),
+  "disabled-light":
+    set-theme-color(settings.$theme-color-disabled-light, no-warn),
+  "disabled": set-theme-color(settings.$theme-color-disabled, no-warn),
+  "disabled-dark": set-theme-color(settings.$theme-color-disabled-dark, no-warn),
+  "emergency": set-theme-color(settings.$theme-color-emergency, no-warn),
+  "emergency-dark":
+    set-theme-color(settings.$theme-color-emergency-dark, no-warn),
+);
+
+
+///
+
+$tokens-color-global: (
+  "transparent": transparent,
+  "black": black,
+  "white": white,
+);
+
+/// these don't get generated because........
+
+            // If $val-value == null, or if $val-value is a map and
+            // the content key or the dependency key has a null value
+            // set $val-value to `false`...
+
+$system-colors: general.map-collect(
+  $system-color-red-cool,
+  $system-color-red,
+  $system-color-red-warm,
+  $system-color-orange-warm,
+  $system-color-orange,
+  $system-color-gold,
+  $system-color-yellow,
+  $system-color-green-warm,
+  $system-color-green,
+  $system-color-green-cool,
+  $system-color-mint,
+  $system-color-mint-cool,
+  $system-color-cyan,
+  $system-color-blue-cool,
+  $system-color-blue,
+  $system-color-blue-warm,
+  $system-color-indigo-cool,
+  $system-color-indigo,
+  $system-color-indigo-warm,
+  $system-color-violet,
+  $system-color-violet-warm,
+  $system-color-magenta,
+  $system-color-gray-cool,
+  $system-color-gray,
+  $system-color-gray-warm,
+  $system-color-black-transparent,
+  $system-color-white-transparent
+);
+
+/// these if true
+
+$tokens-color-basic: (
+  "red": get-system-color("red", 50, "vivid"),
+  "red-warm": false,
+  "orange-warm": false,
+  "orange": get-system-color("orange", 40, "vivid"),
+  "gold": get-system-color("gold", 20, "vivid"),
+  "yellow": get-system-color("yellow", 10, "vivid"),
+  "green-warm": false,
+  "green": get-system-color("green", 50, "vivid"),
+  "green-cool": false,
+  "mint": get-system-color("mint", 30, "vivid"),
+  "mint-cool": false,
+  "cyan": get-system-color("cyan", 40, "vivid"),
+  "blue": get-system-color("blue", 50, "vivid"),
+  "blue-warm": false,
+  "indigo-cool": false,
+  "indigo": get-system-color("indigo", 50),
+  "indigo-warm": false,
+  "violet": get-system-color("violet", 50),
+  "violet-warm": false,
+  "magenta": get-system-color("magenta", 50, "vivid"),
+  "gray-cool": false,
+  "gray": false,
+  "gray-warm": false,
+  "black-transparent": false,
+  "white-transparent": false,
+);
+
+```
+</details>
 </details>
 
 <details>
