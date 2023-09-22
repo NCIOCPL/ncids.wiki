@@ -1,4 +1,73 @@
 <details>
+<summary><h2>Background color</h2></summary>
+
+
+| Class name | USWDS value | NCIDS changes |
+| :--- | :--- | :--- |
+| .bg-transparent | transparent | |
+| .bg-black | black | |
+| .bg-white | white | |
+| .bg-red | #e52207 | |
+| .bg-orange | #e66f0e | |
+| .bg-gold | #ffbe2e | |
+| .bg-yellow | #fee685 | |
+| .bg-green | #538200 | |
+| .bg-mint | #008659 | |
+| .bg-cyan | #009ec1 | |
+| .bg-blue | #0076d6 | |
+| .bg-indigo | #676cc8 | |
+| .bg-violet | #8168b3 | |
+| .bg-magenta | #d72d79 | |
+| .bg-gray-5 | #f0f0f0 | |
+| .bg-gray-10 | #e6e6e6 | |
+| .bg-gray-30 | #adadad | |
+| .bg-gray-50 | #757575 | |
+| .bg-gray-70 | #454545 | |
+| .bg-gray-90 | #1b1b1b | |
+| .bg-base-lightest |  | |
+| .bg-base-lighter |  | |
+| .bg-base-light |  | |
+| .bg-base |  | |
+| .bg-base-dark |  | |
+| .bg-base-darker |  | |
+| .bg-base-darkest |  | |
+| .bg-ink |  | |
+| .bg-primary-lightest |  | |
+| .bg-primary-lighter |  | |
+| .bg-primary-light |  | |
+| .bg-primary |  | |
+| .bg-primary-vivid:  | |
+| .bg-primary-dark:  | |
+| .bg-primary-darker:  | |
+| .bg-primary-darkest:  | |
+| .bg-secondary-lightest:  | |
+| .bg-secondary-lighter:  | |
+| .bg-secondary-light:  | |
+| .bg-secondary |  | |
+| .bg-secondary-vivid |  | |
+| .bg-secondary-dark |  | |
+| .bg-secondary-darker |  | |
+| .bg-secondary-darkest |  | |
+| .bg-accent-warm-darkest |  | |
+| .bg-accent-warm-darker |  | |
+| .bg-accent-warm-dark |  | |
+| .bg-accent-warm |  | |
+| .bg-accent-warm-light |  | |
+| .bg-accent-warm-lighter |  | |
+| .bg-accent-warm-lightest |  | |
+| .bg-accent-cool-darkest |  | |
+| .bg-accent-cool-darker |  | |
+| .bg-accent-cool |  | |
+| .bg-accent-cool-light |  | |
+| .bg-accent-cool-lighter |  | |
+| .bg-accent-cool-lightest |  | |
+| .bg- |  | |
+
+</details>
+
+----------
+
+<details>
 <summary><h2>General Color Changes</h2></summary>
 
 | Token                  | Change                           | Visualization                                                     | Value Change         |
@@ -11,88 +80,7 @@
 | `'secondary-dark'`     | `'teal-60' to 'teal-70'`         | <ColorChip color={"#226467"} /> - <ColorChip color={"#1E4C4F"} /> | `#004971 to #00314B` |
 | `'secondary-darker'`   | `'teal-70' to 'teal-80'`         | <ColorChip color={"#1E4C4F"} /> - <ColorChip color={"#17373A"} /> | `#004971 to #00314B` |
 
-| background-color |  |
-| USWDS Defaults | NCIDS Changes |
-| :--- | :---  |
-| .bg-transparent: transparent | |
-| .bg-black: black | |
-| .bg-white: white | |
-| .bg-red: get-system-color("red", 50, "vivid") | |
-| .bg-orange: get-system-color("orange", 40, "vivid") | |
-| .bg-gold: get-system-color("gold", 20, "vivid") | |
-| .bg-yellow: get-system-color("yellow", 10, "vivid") | |
-| .bg-green: get-system-color("green", 50, "vivid") | |
-| .bg-mint: get-system-color("mint", 30, "vivid") | |
-| .bg-cyan: get-system-color("cyan", 40, "vivid") | |
-| .bg-blue: get-system-color("blue", 50, "vivid") | |
-| .bg-indigo: get-system-color("indigo", 50) | |
-| .bg-violet: get-system-color("violet", 50) | |
-| .bg-magenta: get-system-color("magenta", 50, "vivid") | |
-| .bg-gray-5:  | |
-| .bg-gray-10:  | |
-| .bg-gray-30:  | |
-| .bg-gray-50:  | |
-| .bg-gray-70:  | |
-| .bg-gray-90:  | |
-| .bg-base-lightest:  | |
-| .bg-base-lighter:  | |
-| .bg-base-light:  | |
-| .bg-base:  | |
-| .bg-base-dark:  | |
-| .bg-base-darker:  | |
-| .bg-base-darkest:  | |
-| .bg-ink:  | |
-| .bg-primary-lightest:  | |
-| .bg-primary-lighter:  | |
-| .bg-primary-light:  | |
-| .bg-primary:  | |
-| .bg-primary-vivid:  | |
-| .bg-primary-dark:  | |
-| .bg-primary-darker:  | |
-| .bg-primary-darkest:  | |
-| .bg-secondary-lightest:  | |
-| .bg-secondary-lighter:  | |
-| .bg-secondary-light:  | |
-| .bg-secondary:  | |
-| .bg-secondary-vivid:  | |
-| .bg-secondary-dark:  | |
-| .bg-secondary-darker:  | |
-| .bg-secondary-darkest:  | |
-| .bg-accent-warm-darkest:  | |
-| .bg-accent-warm-darker:  | |
-| .bg-accent-warm-dark:  | |
-| .bg-accent-warm:  | |
-| .bg-accent-warm-light:  | |
-| .bg-accent-warm-lighter:  | |
-| .bg-accent-warm-lightest:  | |
-| .bg-accent-cool-darkest:  | |
-| .bg-accent-cool-darker:  | |
-| .bg-accent-cool:  | |
-| .bg-accent-cool-light:  | |
-| .bg-accent-cool-lighter:  | |
-| .bg-accent-cool-lightest:  | |
-| .bg-:  | |
-| .bg-:  | |
-| .bg-:  | |
-| .bg-:  | |
-| .bg-:  | |
-| .bg-:  | |
-| .bg-:  | |
-| .bg-:  | |
-| .bg-:  | |
-| .bg-:  | |
-| .bg-:  | |
-| .bg-:  | |
-| .bg-:  | |
-| .bg-:  | |
-| .bg-:  | |
-| .bg-:  | |
-| .bg-:  | |
-| .bg-:  | |
-| .bg-:  | |
-| .bg-:  | |
-| .bg-:  | |
-| .bg-:  | |
+## Background Color
 
 <details>
 <summary>Developer Junk</summary>
