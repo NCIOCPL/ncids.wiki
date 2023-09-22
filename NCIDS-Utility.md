@@ -7,31 +7,31 @@
 | .bg-transparent | transparent | |
 | .bg-black       | black       | |
 | .bg-white       | white       | |
-| .bg-red     | #e52207 | |
-| .bg-orange  | #e66f0e | |
-| .bg-gold    | #ffbe2e | |
-| .bg-yellow  | #fee685 | |
-| .bg-green   | #538200 | |
-| .bg-mint    | #008659 | |
-| .bg-cyan    | #009ec1 | |
-| .bg-blue    | #0076d6 | |
-| .bg-indigo  | #676cc8 | |
-| .bg-violet  | #8168b3 | |
-| .bg-magenta | #d72d79 | |
-| .bg-gray-5  | #f0f0f0 | |
-| .bg-gray-10 | #e6e6e6 | |
-| .bg-gray-30 | #adadad | |
-| .bg-gray-50 | #757575 | |
-| .bg-gray-70 | #454545 | |
-| .bg-gray-90 | #1b1b1b | |
-| .bg-base-lightest |  | |
-| .bg-base-lighter  |  | |
-| .bg-base-light    |  | |
-| .bg-base          |  | |
-| .bg-base-dark     |  | |
-| .bg-base-darker   |  | |
-| .bg-base-darkest  |  | |
-| .bg-ink |  | |
+| .bg-red     | red-50v `#e52207`   | |
+| .bg-orange  | orange-40v #e66f0e  | |
+| .bg-gold    | gold-20v #ffbe2e    | |
+| .bg-yellow  | yellow-10v #fee685  | |
+| .bg-green   | green-50v #538200   | |
+| .bg-mint    | mint-30v #008659    | |
+| .bg-cyan    | cyan-40v #009ec1    | |
+| .bg-blue    | blue-50v #0076d6    | |
+| .bg-indigo  | indigo-50 #676cc8   | |
+| .bg-violet  | violet-50 #8168b3   | |
+| .bg-magenta | magenta-50v #d72d79 | |
+| .bg-gray-5  | gray-5 #f0f0f0  | |
+| .bg-gray-10 | gray-10 #e6e6e6 | |
+| .bg-gray-30 | gray-30 #adadad | |
+| .bg-gray-50 | gray-50 #757575 | |
+| .bg-gray-70 | gray-70 #454545 | |
+| .bg-gray-90 | gray-90 #1b1b1b | |
+| .bg-base-lightest | gray-5 #f0f0f0       | |
+| .bg-base-lighter  | gray-cool-10 #dfe1e2 | |
+| .bg-base-light    | gray-cool-30 #a9aeb1 | |
+| .bg-base          | gray-cool-50 #71767a | |
+| .bg-base-dark     | gray-cool-60 #565c65 | |
+| .bg-base-darker   | gray-cool-70 #3d4551 | |
+| .bg-base-darkest  | gray-90 #1b1b1b      | |
+| .bg-ink           | gray-90 #1b1b1b      | |
 | .bg-primary-lightest    | false         | |
 | .bg-primary-lighter     | blue-10       | cerulean-20 |
 | .bg-primary-light       | blue-30       | cerulean-40 |
@@ -48,20 +48,36 @@
 | .bg-secondary-dark      | red-60v #b50909     | teal-70 |
 | .bg-secondary-darker    | red-70v #8b0a03     | teal-80 |
 | .bg-secondary-darkest   | false | |
-| .bg-accent-warm-darkest |  | |
-| .bg-accent-warm-darker |  | |
-| .bg-accent-warm-dark |  | |
-| .bg-accent-warm |  | |
-| .bg-accent-warm-light |  | |
-| .bg-accent-warm-lighter |  | |
-| .bg-accent-warm-lightest |  | |
-| .bg-accent-cool-darkest | false | |
-| .bg-accent-cool-darker | #284976 | #06162D |
-| .bg-accent-cool-dark | #3e6498 | #284976 |
-| .bg-accent-cool |  | |
-| .bg-accent-cool-light |  | |
-| .bg-accent-cool-lighter |  | |
-| .bg-accent-cool-lightest |  | |
+| .bg-accent-warm-darkest  | false | |
+| .bg-accent-warm-darker   | orange-60 | golden-40 |
+| .bg-accent-warm-dark     | orange-50v | golden-30 |
+| .bg-accent-warm          | orange-30v | golden-20 |
+| .bg-accent-warm-light    | orange-20v | golden-10 |
+| .bg-accent-warm-lighter  | orange-10 | golden-5 |
+| .bg-accent-warm-lightest | false | |
+| .bg-accent-cool-darkest  | false | |
+| .bg-accent-cool-darker   | blue-cool-60v #284976 | navy-90 #06162D |
+| .bg-accent-cool-dark     | blue-cool-40v #3e6498 | navy-70 #284976 |
+| .bg-accent-cool          | cyan-30v | navy-50 |
+| .bg-accent-cool-light    | blue-cool-20v | navy-30 |
+| .bg-accent-cool-lighter  | blue-cool-5v | navy-10 |
+| .bg-accent-cool-lightest | false | |
+| .bg- |  | |
+| .bg- |  | |
+| .bg- |  | |
+| .bg- |  | |
+| .bg- |  | |
+| .bg- |  | |
+| .bg- |  | |
+| .bg- |  | |
+| .bg- |  | |
+| .bg- |  | |
+| .bg- |  | |
+| .bg- |  | |
+| .bg- |  | |
+| .bg- |  | |
+| .bg- |  | |
+| .bg- |  | |
 | .bg- |  | |
 
 </details>
