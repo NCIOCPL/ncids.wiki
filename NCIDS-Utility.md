@@ -14,64 +14,85 @@
 | background-color |  |
 | USWDS Defaults | NCIDS Changes |
 | :--- | :---  |
-| bg-transparent: transparent | |
-| bg-black: black | |
-| bg-white: white | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
-| bg-:  | |
+| .bg-transparent: transparent | |
+| .bg-black: black | |
+| .bg-white: white | |
+| .bg-red: get-system-color("red", 50, "vivid") | |
+| .bg-orange: get-system-color("orange", 40, "vivid") | |
+| .bg-gold: get-system-color("gold", 20, "vivid") | |
+| .bg-yellow: get-system-color("yellow", 10, "vivid") | |
+| .bg-green: get-system-color("green", 50, "vivid") | |
+| .bg-mint: get-system-color("mint", 30, "vivid") | |
+| .bg-cyan: get-system-color("cyan", 40, "vivid") | |
+| .bg-blue: get-system-color("blue", 50, "vivid") | |
+| .bg-indigo: get-system-color("indigo", 50) | |
+| .bg-violet: get-system-color("violet", 50) | |
+| .bg-magenta: get-system-color("magenta", 50, "vivid") | |
+| .bg-gray-5:  | |
+| .bg-gray-10:  | |
+| .bg-gray-30:  | |
+| .bg-gray-50:  | |
+| .bg-gray-70:  | |
+| .bg-gray-90:  | |
+| .bg-base-lightest:  | |
+| .bg-base-lighter:  | |
+| .bg-base-light:  | |
+| .bg-base:  | |
+| .bg-base-dark:  | |
+| .bg-base-darker:  | |
+| .bg-base-darkest:  | |
+| .bg-ink:  | |
+| .bg-primary-lightest:  | |
+| .bg-primary-lighter:  | |
+| .bg-primary-light:  | |
+| .bg-primary:  | |
+| .bg-primary-vivid:  | |
+| .bg-primary-dark:  | |
+| .bg-primary-darker:  | |
+| .bg-primary-darkest:  | |
+| .bg-secondary-lightest:  | |
+| .bg-secondary-lighter:  | |
+| .bg-secondary-light:  | |
+| .bg-secondary:  | |
+| .bg-secondary-vivid:  | |
+| .bg-secondary-dark:  | |
+| .bg-secondary-darker:  | |
+| .bg-secondary-darkest:  | |
+| .bg-accent-warm-darkest:  | |
+| .bg-accent-warm-darker:  | |
+| .bg-accent-warm-dark:  | |
+| .bg-accent-warm:  | |
+| .bg-accent-warm-light:  | |
+| .bg-accent-warm-lighter:  | |
+| .bg-accent-warm-lightest:  | |
+| .bg-accent-cool-darkest:  | |
+| .bg-accent-cool-darker:  | |
+| .bg-accent-cool:  | |
+| .bg-accent-cool-light:  | |
+| .bg-accent-cool-lighter:  | |
+| .bg-accent-cool-lightest:  | |
+| .bg-:  | |
+| .bg-:  | |
+| .bg-:  | |
+| .bg-:  | |
+| .bg-:  | |
+| .bg-:  | |
+| .bg-:  | |
+| .bg-:  | |
+| .bg-:  | |
+| .bg-:  | |
+| .bg-:  | |
+| .bg-:  | |
+| .bg-:  | |
+| .bg-:  | |
+| .bg-:  | |
+| .bg-:  | |
+| .bg-:  | |
+| .bg-:  | |
+| .bg-:  | |
+| .bg-:  | |
+| .bg-:  | |
+| .bg-:  | |
 
 <details>
 <summary>Developer Junk</summary>
