@@ -5,49 +5,49 @@
 | Class name | USWDS value | NCIDS changes |
 | :--- | :--- | :--- |
 | .bg-transparent | transparent | |
-| .bg-black | black | |
-| .bg-white | white | |
-| .bg-red | #e52207 | |
-| .bg-orange | #e66f0e | |
-| .bg-gold | #ffbe2e | |
-| .bg-yellow | #fee685 | |
-| .bg-green | #538200 | |
-| .bg-mint | #008659 | |
-| .bg-cyan | #009ec1 | |
-| .bg-blue | #0076d6 | |
-| .bg-indigo | #676cc8 | |
-| .bg-violet | #8168b3 | |
+| .bg-black       | black       | |
+| .bg-white       | white       | |
+| .bg-red     | #e52207 | |
+| .bg-orange  | #e66f0e | |
+| .bg-gold    | #ffbe2e | |
+| .bg-yellow  | #fee685 | |
+| .bg-green   | #538200 | |
+| .bg-mint    | #008659 | |
+| .bg-cyan    | #009ec1 | |
+| .bg-blue    | #0076d6 | |
+| .bg-indigo  | #676cc8 | |
+| .bg-violet  | #8168b3 | |
 | .bg-magenta | #d72d79 | |
-| .bg-gray-5 | #f0f0f0 | |
+| .bg-gray-5  | #f0f0f0 | |
 | .bg-gray-10 | #e6e6e6 | |
 | .bg-gray-30 | #adadad | |
 | .bg-gray-50 | #757575 | |
 | .bg-gray-70 | #454545 | |
 | .bg-gray-90 | #1b1b1b | |
 | .bg-base-lightest |  | |
-| .bg-base-lighter |  | |
-| .bg-base-light |  | |
-| .bg-base |  | |
-| .bg-base-dark |  | |
-| .bg-base-darker |  | |
-| .bg-base-darkest |  | |
+| .bg-base-lighter  |  | |
+| .bg-base-light    |  | |
+| .bg-base          |  | |
+| .bg-base-dark     |  | |
+| .bg-base-darker   |  | |
+| .bg-base-darkest  |  | |
 | .bg-ink |  | |
-| .bg-primary-lightest |  | |
-| .bg-primary-lighter |  | |
-| .bg-primary-light |  | |
-| .bg-primary |  | |
-| .bg-primary-vivid:  | |
-| .bg-primary-dark:  | |
-| .bg-primary-darker:  | |
-| .bg-primary-darkest:  | |
-| .bg-secondary-lightest:  | |
-| .bg-secondary-lighter:  | |
-| .bg-secondary-light:  | |
-| .bg-secondary |  | |
-| .bg-secondary-vivid |  | |
-| .bg-secondary-dark |  | |
-| .bg-secondary-darker |  | |
-| .bg-secondary-darkest |  | |
+| .bg-primary-lightest    | false         | |
+| .bg-primary-lighter     | blue-10       | cerulean-20 |
+| .bg-primary-light       | blue-30       | cerulean-40 |
+| .bg-primary             | blue-60v      | cerulean-50 |
+| .bg-primary-vivid       | blue-warm-60v | cerulean-50v |
+| .bg-primary-dark        | blue-warm-70v | cerulean-70 |
+| .bg-primary-darker      | blue-warm-80v | cerulean-80 |
+| .bg-primary-darkest     | false         | |
+| .bg-secondary-lightest  | false               | |
+| .bg-secondary-lighter   | red-cool-10 #f3e1e4 | teal-10 #beebee |
+| .bg-secondary-light     | red-30 #f2938c      | teal-30 #4bbfc6 |
+| .bg-secondary           | red-50              | teal-50 |
+| .bg-secondary-vivid     | red-cool-50v        | teal-50v |
+| .bg-secondary-dark      | red-60v #b50909     | teal-70 |
+| .bg-secondary-darker    | red-70v #8b0a03     | teal-80 |
+| .bg-secondary-darkest   | false | |
 | .bg-accent-warm-darkest |  | |
 | .bg-accent-warm-darker |  | |
 | .bg-accent-warm-dark |  | |
@@ -55,8 +55,9 @@
 | .bg-accent-warm-light |  | |
 | .bg-accent-warm-lighter |  | |
 | .bg-accent-warm-lightest |  | |
-| .bg-accent-cool-darkest |  | |
-| .bg-accent-cool-darker |  | |
+| .bg-accent-cool-darkest | false | |
+| .bg-accent-cool-darker | #284976 | #06162D |
+| .bg-accent-cool-dark | #3e6498 | #284976 |
 | .bg-accent-cool |  | |
 | .bg-accent-cool-light |  | |
 | .bg-accent-cool-lighter |  | |
@@ -65,20 +66,25 @@
 
 </details>
 
+<details>
+<summary><h2>Box shadow</h2></summary>
+
+
+| Class name | USWDS value | NCIDS changes |
+| :---       | :---        | :---          |
+| `.box-shadow-none` | `none`                                         | |
+| `.box-shadow-1`    | `0 units(1px) units(0.5) 0 rgba(0, 0, 0, 0.1)` | `0 units(1px) units(0.5) 0 rgba(0, 0, 0, 0.3)` |
+| `.box-shadow-2`    | `0 units(0.5) units(1) 0 rgba(0, 0, 0, 0.1)`   | `0 units(0.5) units(1) 0 rgba(0, 0, 0, 0.3)`   |
+| `.box-shadow-3`    | `0 units(1) units(2) 0 rgba(0, 0, 0, 0.1)`     | `0 units(1) units(2) 0 rgba(0, 0, 0, 0.3)`     |
+| `.box-shadow-4`    | `0 units(1.5) units(3) 0 rgba(0, 0, 0, 0.1)`   | `0 units(1.5) units(3) 0 rgba(0, 0, 0, 0.3)`   |
+| `.box-shadow-5`    | `0 units(2) units(4) 0 rgba(0, 0, 0, 0.1)`     | `0 units(2) units(4) 0 rgba(0, 0, 0, 0.3)`     |
+
+</details>
+
 ----------
 
 <details>
 <summary><h2>General Color Changes</h2></summary>
-
-| Token                  | Change                           | Visualization                                                     | Value Change         |
-| :--------------------- | :------------------------------- | :---------------------------------------------------------------- | :------------------- |
-| `'primary'`            | `'cerulean-50' to 'cerulean-60'` | <ColorChip color={"#007bbd"} /> - <ColorChip color={"#006297"} /> | #007bbd to #006297 |
-| `'primary-dark'`       | `'cerulean-60' to 'cerulean-70'` | <ColorChip color={"#006297"} /> - <ColorChip color={"#004971"} /> | `#006297 to #004971` |
-| `'primary-darker'`     | `'cerulean-70' to 'cerulean-80'` | <ColorChip color={"#004971"} /> - <ColorChip color={"#00314B"} /> | `#004971 to #00314B` |
-| `'accent-cool-dark'`   | `'navy-60' to 'navy-70'`         | <ColorChip color={"#3e6498"} /> - <ColorChip color={"#284976"} /> | `#3e6498 to #284976` |
-| `'accent-cool-darker'` | `'navy-70' to 'navy-90'`         | <ColorChip color={"#284976"} /> - <ColorChip color={"#06162D"} /> | `#284976 to #06162D` |
-| `'secondary-dark'`     | `'teal-60' to 'teal-70'`         | <ColorChip color={"#226467"} /> - <ColorChip color={"#1E4C4F"} /> | `#004971 to #00314B` |
-| `'secondary-darker'`   | `'teal-70' to 'teal-80'`         | <ColorChip color={"#1E4C4F"} /> - <ColorChip color={"#17373A"} /> | `#004971 to #00314B` |
 
 ## Background Color
 
@@ -321,15 +327,6 @@ $tokens-color-basic: (
 | `'shadow-3'`    | `'box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.1)'`<br/>`'box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.3)'`   | <div style="box-shadow: 0 1px 16px 0 rgba(0, 0, 0, 0.1)">Old Shadow 3</div><br/><div className="shadow-3">New Shadow 3</div> |
 | `'shadow-4'`    | `'box-shadow: 0 12px 24px 0 rgba(0, 0, 0, 0.1)'`<br/>`'box-shadow: 0 12px 24px 0 rgba(0, 0, 0, 0.3)'` | <div style="box-shadow: 0 1px 24px 0 rgba(0, 0, 0, 0.1)">Old Shadow 4</div><br/><div className="shadow-4">New Shadow 4</div> |
 | `'shadow-5'`    | `'box-shadow: 0 16px 32px 0 rgba(0, 0, 0, 0.1)'`<br/>`'box-shadow: 0 16px 32px 0 rgba(0, 0, 0, 0.3)'` | <div style="box-shadow: 0 1px 32px 0 rgba(0, 0, 0, 0.1)">Old Shadow 5</div><br/><div className="shadow-5">New Shadow 5</div> |
-
-| USWDS Defaults | NCIDS Changes |
-| :--- | :--- |
-| `.box-shadow-none: none` | |
-| `.box-shadow-1: 0 units(1px) units(0.5) 0 rgba(0, 0, 0, 0.1)` | `.box-shadow-1: 0 units(1px) units(0.5) 0 rgba(0, 0, 0, 0.3)` |
-| `.box-shadow-2: 0 units(0.5) units(1) 0 rgba(0, 0, 0, 0.1)` | `.box-shadow-2: 0 units(0.5) units(1) 0 rgba(0, 0, 0, 0.3)` |
-| `.box-shadow-3: 0 units(1) units(2) 0 rgba(0, 0, 0, 0.1)` | `.box-shadow-3: 0 units(1) units(2) 0 rgba(0, 0, 0, 0.3)` |
-| `.box-shadow-4: 0 units(1.5) units(3) 0 rgba(0, 0, 0, 0.1)` | `.box-shadow-4: 0 units(1.5) units(3) 0 rgba(0, 0, 0, 0.3)` |
-| `.box-shadow-5: 0 units(2) units(4) 0 rgba(0, 0, 0, 0.1)` | `.box-shadow-5: 0 units(2) units(4) 0 rgba(0, 0, 0, 0.3)` |
 
 <details>
   <summary>Developer junk</summary>
