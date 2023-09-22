@@ -42,36 +42,36 @@
 | .bg-base-darker   | gray-cool-70 #3d4551 | |
 | .bg-base-darkest  | gray-90 #1b1b1b      | |
 | .bg-ink           | gray-90 #1b1b1b      | |
-| .bg-primary-lightest    | false                 | |
-| .bg-primary-lighter     | blue-10 #d9e8f6       | cerulean-20 |
-| .bg-primary-light       | blue-30 #73b3e7       | cerulean-40 |
-| .bg-primary             | blue-60v #005ea2      | cerulean-50 |
-| .bg-primary-vivid       | blue-warm-60v #0050d8 | cerulean-50v |
-| .bg-primary-dark        | blue-warm-70v #1a4480 | cerulean-70 |
-| .bg-primary-darker      | blue-warm-80v #162e51 | cerulean-80 |
-| .bg-primary-darkest     | false                 | |
-| .bg-secondary-lightest  | false               | |
-| .bg-secondary-lighter   | red-cool-10 #f3e1e4 | teal-10 |
-| .bg-secondary-light     | red-30 #f2938c      | teal-30 |
-| .bg-secondary           | red-50              | teal-50 |
-| .bg-secondary-vivid     | red-cool-50v        | teal-50v |
-| .bg-secondary-dark      | red-60v #b50909     | teal-70 |
-| .bg-secondary-darker    | red-70v #8b0a03     | teal-80 |
-| .bg-secondary-darkest   | false | |
-| .bg-accent-warm-lightest | false     | |
-| .bg-accent-warm-lighter  | orange-10 | golden-5 |
-| .bg-accent-warm-light    | orange-20v | golden-10 |
-| .bg-accent-warm          | orange-30v | golden-20 |
-| .bg-accent-warm-dark     | orange-50v | golden-30 |
-| .bg-accent-warm-darker   | orange-60 | golden-40 |
-| .bg-accent-warm-darkest  | false | |
-| .bg-accent-cool-lightest | false | |
-| .bg-accent-cool-lighter  | blue-cool-5v | navy-10 |
-| .bg-accent-cool-light    | blue-cool-20v | navy-30 |
-| .bg-accent-cool          | cyan-30v | navy-50 |
-| .bg-accent-cool-dark     | blue-cool-40v #3e6498 | navy-70 #284976 |
-| .bg-accent-cool-darker   | blue-cool-60v #284976 | navy-90 #06162D |
-| .bg-accent-cool-darkest  | false | |
+| .bg-primary-lightest    | false                 |                      |
+| .bg-primary-lighter     | blue-10 #d9e8f6       | cerulean-20 #99cae4  |
+| .bg-primary-light       | blue-30 #73b3e7       | cerulean-40 #3395ca  |
+| .bg-primary             | blue-60v #005ea2      | cerulean-50 #007bbd  |
+| .bg-primary-vivid       | blue-warm-60v #0050d8 | cerulean-50v #067cbc |
+| .bg-primary-dark        | blue-warm-70v #1a4480 | cerulean-70 #004e7a  |
+| .bg-primary-darker      | blue-warm-80v #162e51 | cerulean-80 #003a57  |
+| .bg-primary-darkest     | false                 |                      |
+| .bg-secondary-lightest  | false                |                  |
+| .bg-secondary-lighter   | red-cool-10 #f3e1e4  | teal-10 #beebee  |
+| .bg-secondary-light     | red-30 #f2938c       | teal-30 #4bbfc6  |
+| .bg-secondary           | red-50 #d83933       | teal-50 #298085  |
+| .bg-secondary-vivid     | red-cool-50v #e41d3d | teal-50v #338084 |
+| .bg-secondary-dark      | red-60v #b50909      | teal-70 #1e4c4f  |
+| .bg-secondary-darker    | red-70v #8b0a03      | teal-80 #17373a  |
+| .bg-secondary-darkest   | false                |                  |
+| .bg-accent-warm-lightest | false              |                   |
+| .bg-accent-warm-lighter  | orange-10 #f2e4d4  | golden-5 #fdf2bf  |
+| .bg-accent-warm-light    | orange-20v #ffbc78 | golden-10 #fee685 |
+| .bg-accent-warm          | orange-30v #fa9441 | golden-20 #face00 |
+| .bg-accent-warm-dark     | orange-50v #c05600 | golden-30 #ddaa01 |
+| .bg-accent-warm-darker   | orange-60 #775540  | golden-40 #b38c00 |
+| .bg-accent-warm-darkest  | false              |                   |
+| .bg-accent-cool-lightest | false                 |                 |
+| .bg-accent-cool-lighter  | blue-cool-5v #e1f3f8  | navy-10         |
+| .bg-accent-cool-light    | blue-cool-20v #97d4ea | navy-30         |
+| .bg-accent-cool          | cyan-30v #00bde3      | navy-50         | 
+| .bg-accent-cool-dark     | blue-cool-40v #28a0cb | navy-70 #284976 |
+| .bg-accent-cool-darker   | blue-cool-60v #07648d | navy-90 #06162D |
+| .bg-accent-cool-darkest  | false                 |                 |
 | .bg-error-lighter |  | |
 | .bg-error-light |  | |
 | .bg-error |  | |
