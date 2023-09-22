@@ -82,21 +82,21 @@
 | .bg-warning         | gold-20v | |
 | .bg-warning-dark    | gold-30v | |
 | .bg-warning-darker  | gold-50v | |
-| .bg-sucess-lighter |  | |
-| .bg-sucess-light |  | |
-| .bg-sucess |  | |
-| .bg-sucess-dark |  | |
-| .bg-sucess-darker |  | |
-| .bg-info-lighter |  | |
-| .bg-info-light |  | |
-| .bg-info |  | |
-| .bg-info-dark |  | |
-| .bg-info-darker |  | |
-| .bg-disabled-light |  | |
-| .bg-disabled |  | |
-| .bg-disabled-dark |  | |
-| .bg-emergency |  | |
-| .bg-emergency-dark |  | |
+| .bg-success-lighter | green-cool-5 | |
+| .bg-success-light   | green-cool-20v | |
+| .bg-success         | green-cool-40v | |
+| .bg-success-dark    | green-cool-50v | |
+| .bg-success-darker  | green-cool-60v | |
+| .bg-info-lighter | cyan-5 | |
+| .bg-info-light   | cyan-20 | |
+| .bg-info         | cyan-30v | |
+| .bg-info-dark    | cyan-40v | |
+| .bg-info-darker  | blue-cool-60 | |
+| .bg-disabled-light | gray-10 | |
+| .bg-disabled       | gray-20 | |
+| .bg-disabled-dark  | gray-30 | |
+| .bg-emergency      | red-warm-60v | |
+| .bg-emergency-dark | red-warm-80 | |
 
 </details>
 
@@ -135,6 +135,9 @@
 </details>
 
 ----------
+
+<details>
+<summary>don't look here</summary>
 
 <details>
 <summary><h2>General Color Changes</h2></summary>
@@ -482,4 +485,5 @@ $box-shadow-settings: (
 | `'$theme-type-scale-3xl'`       | `'15' to '12'`     | `~48px to ~32px`                           |
 | `'$theme-font-weight-semibold'` | `'600' to 'false'` | `Disables semibold`                        |
 | `'$theme-font-weight-bold'`     | `'700' to '600'`   | `Bold font-weight changes from 700 to 600` |
+</details>
 </details>
