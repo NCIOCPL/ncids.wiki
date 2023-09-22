@@ -72,24 +72,31 @@
 | .bg-accent-cool-dark     | blue-cool-40v #28a0cb | navy-70 #284976 |
 | .bg-accent-cool-darker   | blue-cool-60v #07648d | navy-90 #06162D |
 | .bg-accent-cool-darkest  | false                 |                 |
-| .bg-error-lighter |  | |
-| .bg-error-light |  | |
-| .bg-error |  | |
-| .bg-error-dark |  | |
-| .bg-error-darker |  | |
-| .bg-warning-lighter |  | |
-| .bg-warning-light |  | |
-| .bg-warning |  | |
-| .bg-warning-dark |  | |
-| .bg-warning-darkest |  | |
-| .bg-sucess- |  | |
-| .bg- |  | |
-| .bg-info- |  | |
-| .bg- |  | |
-| .bg-disabled- |  | |
-| .bg- |  | |
+| .bg-error-lighter | red-warm-10 | stopped here |
+| .bg-error-light   | red-warm-30v | |
+| .bg-error         | red-warm-50v | |
+| .bg-error-dark    | red-60v | |
+| .bg-error-darker  | red-70 | |
+| .bg-warning-lighter | yellow-5 | |
+| .bg-warning-light   | yellow-10v | |
+| .bg-warning         | gold-20v | |
+| .bg-warning-dark    | gold-30v | |
+| .bg-warning-darker  | gold-50v | |
+| .bg-sucess-lighter |  | |
+| .bg-sucess-light |  | |
+| .bg-sucess |  | |
+| .bg-sucess-dark |  | |
+| .bg-sucess-darker |  | |
+| .bg-info-lighter |  | |
+| .bg-info-light |  | |
+| .bg-info |  | |
+| .bg-info-dark |  | |
+| .bg-info-darker |  | |
+| .bg-disabled-light |  | |
+| .bg-disabled |  | |
+| .bg-disabled-dark |  | |
 | .bg-emergency |  | |
-| .bg- |  | |
+| .bg-emergency-dark |  | |
 
 </details>
 
