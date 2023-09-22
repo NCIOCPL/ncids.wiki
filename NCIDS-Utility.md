@@ -115,16 +115,32 @@
 
 | Class name | USWDS default | NCIDS change |
 | :---       | :---          | :---         |
-| .outline- |  | |
+| .outline-transparent | transparent | |
+| .outline-black       | black       | |
+| .outline-white       | white       | |
 
+
+<details>
+<summary>developer junk</summary>
 
 ```scss
+get-palettes($outline-color-palettes) > "palette-outline-color-default" > get-standard-values(outline-color) > map-collect($tokens-color-global) > $tokens-color-global: (
+  "transparent": transparent,
+  "black": black,
+  "white": white,
+);
 
-get-palettes($outline-color-palettes),
-get-palettes($global-color-palettes),
-$outline-color-manual-values
+get-palettes($global-color-palettes) > "palette-color-default" >  map-collect(
+      $tokens-color-basic,
+      $tokens-color-grayscale,
+      $tokens-color-theme,
+      $tokens-color-state
+    ),
+
+$outline-color-manual-values > ()
 ```
 
+</details>
 </details>
 
 <details>
