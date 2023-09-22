@@ -1,4 +1,14 @@
 <details>
+<summary><h2>Text color</h2></summary>
+
+
+| Class name | USWDS value | NCIDS changes |
+| :---       | :---        | :---          |
+| .text- |  | |
+
+</details>
+
+<details>
 <summary><h2>Background color</h2></summary>
 
 
@@ -80,6 +90,25 @@
 | .bg- |  | |
 | .bg-emergency |  | |
 | .bg- |  | |
+
+</details>
+
+<details>
+<summary><h2>Border color</h2></summary>
+
+
+| Class name | USWDS value | NCIDS changes |
+| :---       | :---        | :---          |
+| .border- |  | |
+
+
+<details>
+<summary><h2>Outline color</h2></summary>
+
+
+| Class name | USWDS value | NCIDS changes |
+| :---       | :---        | :---          |
+| .outline- |  | |
 
 </details>
 
