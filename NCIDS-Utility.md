@@ -1,5 +1,5 @@
-
-## General Color Changes
+<details>
+<summary><h2>General Color Changes</h2></summary>
 
 | Token                  | Change                           | Visualization                                                     | Value Change         |
 | :--------------------- | :------------------------------- | :---------------------------------------------------------------- | :------------------- |
@@ -10,12 +10,10 @@
 | `'accent-cool-darker'` | `'navy-70' to 'navy-90'`         | <ColorChip color={"#284976"} /> - <ColorChip color={"#06162D"} /> | `#284976 to #06162D` |
 | `'secondary-dark'`     | `'teal-60' to 'teal-70'`         | <ColorChip color={"#226467"} /> - <ColorChip color={"#1E4C4F"} /> | `#004971 to #00314B` |
 | `'secondary-darker'`   | `'teal-70' to 'teal-80'`         | <ColorChip color={"#1E4C4F"} /> - <ColorChip color={"#17373A"} /> | `#004971 to #00314B` |
+</details>
 
-
-
-
-
-## More Specific Color Changes
+<details>
+<summary><h2>More Specific Color Changes</h2></summary>
 
 | Token                            | Change                              | Visualization                                                     | Value Change         |
 | :------------------------------- | :---------------------------------- | :---------------------------------------------------------------- | :------------------- |
@@ -46,13 +44,10 @@
 | `'$theme-color-emergency'`       | `'red-warm-60v' to 'cranberry-60v'` | <ColorChip color={"#9c3d10"} /> - <ColorChip color={"#b60d43"} /> | `#9c3d10 to #b60d43` |
 | `'$theme-color-emergency-dark'`  | `'red-warm-80' to 'cranberry-80'`   | <ColorChip color={"#332d29"} /> - <ColorChip color={"#700824"} /> | `#332d29 to #700824` |
 | `'$theme-link-color'`            | `'primary' to 'cerulean-60v'`       | <ColorChip color={"#007bbd"} /> - <ColorChip color={"#01679d"} /> | `#007bbd to #01679d` |
+</details>
 
-
-
-
-
-
-## Shadow Changes
+<details>
+<summary><h2>Shadow Changes</h2></summary>
 
 | Shadow Token    | CSS Values (Old to New)                                                                               | Visualization                                                                                                                |
 | :-------------- | :---------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------- |
@@ -158,8 +153,10 @@ $box-shadow-settings: (
 
 ```
 </details>
+</details>
 
-## Font Changes
+<details>
+<summary><h2>Font Changes</h2></summary>
 
 | Token                           | Change             | Value Change                               |
 | :------------------------------ | :----------------- | :----------------------------------------- |
@@ -171,3 +168,4 @@ $box-shadow-settings: (
 | `'$theme-type-scale-3xl'`       | `'15' to '12'`     | `~48px to ~32px`                           |
 | `'$theme-font-weight-semibold'` | `'600' to 'false'` | `Disables semibold`                        |
 | `'$theme-font-weight-bold'`     | `'700' to '600'`   | `Bold font-weight changes from 700 to 600` |
+</details>
