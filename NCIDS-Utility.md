@@ -1,6 +1,5 @@
-## NCI's Changes to USWDS Setting Tokens
 
-### General Color Changes
+## General Color Changes
 
 | Token                  | Change                           | Visualization                                                     | Value Change         |
 | :--------------------- | :------------------------------- | :---------------------------------------------------------------- | :------------------- |
@@ -12,7 +11,11 @@
 | `'secondary-dark'`     | `'teal-60' to 'teal-70'`         | <ColorChip color={"#226467"} /> - <ColorChip color={"#1E4C4F"} /> | `#004971 to #00314B` |
 | `'secondary-darker'`   | `'teal-70' to 'teal-80'`         | <ColorChip color={"#1E4C4F"} /> - <ColorChip color={"#17373A"} /> | `#004971 to #00314B` |
 
-### More Specific Color Changes
+
+
+
+
+## More Specific Color Changes
 
 | Token                            | Change                              | Visualization                                                     | Value Change         |
 | :------------------------------- | :---------------------------------- | :---------------------------------------------------------------- | :------------------- |
@@ -44,7 +47,12 @@
 | `'$theme-color-emergency-dark'`  | `'red-warm-80' to 'cranberry-80'`   | <ColorChip color={"#332d29"} /> - <ColorChip color={"#700824"} /> | `#332d29 to #700824` |
 | `'$theme-link-color'`            | `'primary' to 'cerulean-60v'`       | <ColorChip color={"#007bbd"} /> - <ColorChip color={"#01679d"} /> | `#007bbd to #01679d` |
 
-### Shadow Changes
+
+
+
+
+
+## Shadow Changes
 
 | Shadow Token    | CSS Values (Old to New)                                                                               | Visualization                                                                                                                |
 | :-------------- | :---------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------- |
@@ -55,7 +63,103 @@
 | `'shadow-4'`    | `'box-shadow: 0 12px 24px 0 rgba(0, 0, 0, 0.1)'`<br/>`'box-shadow: 0 12px 24px 0 rgba(0, 0, 0, 0.3)'` | <div style="box-shadow: 0 1px 24px 0 rgba(0, 0, 0, 0.1)">Old Shadow 4</div><br/><div className="shadow-4">New Shadow 4</div> |
 | `'shadow-5'`    | `'box-shadow: 0 16px 32px 0 rgba(0, 0, 0, 0.1)'`<br/>`'box-shadow: 0 16px 32px 0 rgba(0, 0, 0, 0.3)'` | <div style="box-shadow: 0 1px 32px 0 rgba(0, 0, 0, 0.1)">Old Shadow 5</div><br/><div className="shadow-5">New Shadow 5</div> |
 
-### Font Changes
+| USWDS | NCIDS |
+| :--- | :--- |
+| `.box-shadow-none: none` | `.box-shadow-none: none` |
+| `.box-shadow-1: 0 units(1px) units(0.5) 0 rgba(0, 0, 0, 0.1)` | `.box-shadow-1: 0 units(1px) units(0.5) 0 rgba(0, 0, 0, 0.3)` |
+| `.box-shadow-2: 0 units(0.5) units(1) 0 rgba(0, 0, 0, 0.1)` | `.box-shadow-2: 0 units(0.5) units(1) 0 rgba(0, 0, 0, 0.3)` |
+| `.box-shadow-3: 0 units(1) units(2) 0 rgba(0, 0, 0, 0.1)` | `.box-shadow-3: 0 units(1) units(2) 0 rgba(0, 0, 0, 0.3)` |
+| `.box-shadow-4: 0 units(1.5) units(3) 0 rgba(0, 0, 0, 0.1)` | `.box-shadow-4: 0 units(1.5) units(3) 0 rgba(0, 0, 0, 0.3)` |
+| `.box-shadow-5: 0 units(2) units(4) 0 rgba(0, 0, 0, 0.1)` | `.box-shadow-5: 0 units(2) units(4) 0 rgba(0, 0, 0, 0.3)` |
+
+<details>
+  <summary>Developer junk</summary>
+
+```scss
+/*
+========================================
+box-shadow
+----------------------------------------
+usage:
+  .box-shadow-[value]
+----------------------------------------
+output:
+  box-shadow: [value];
+----------------------------------------
+example:
+  .box-shadow-1 {
+    box-shadow: 0 1px 2px 0 rgba(0,0,0,0.10); }
+----------------------------------------
+*/
+
+
+$u-box-shadow: (
+  box-shadow: (
+    base: "shadow",
+    modifiers: null,
+    values:
+      map-collect(get-palettes($box-shadow-palettes), $box-shadow-manual-values),
+    settings: $box-shadow-settings,
+    property: "box-shadow",
+    type: "utility",
+  ),
+);
+
+///
+ 
+$box-shadow-palettes: ("palette-box-shadow-default") !default;
+
+$box-shadow-manual-values: () !default;
+
+///
+
+"palette-box-shadow-default": get-standard-values(box-shadow),
+
+///
+
+  box-shadow: (
+    standard: (
+      "none": none,
+      1: 0 units(1px) units(0.5) 0 rgba(0, 0, 0, 0.1),
+      2: 0 units(0.5) units(1) 0 rgba(0, 0, 0, 0.1),
+      3: 0 units(1) units(2) 0 rgba(0, 0, 0, 0.1),
+      4: 0 units(1.5) units(3) 0 rgba(0, 0, 0, 0.1),
+      5: 0 units(2) units(4) 0 rgba(0, 0, 0, 0.1),
+    ),
+    extended: (),
+
+///
+
+@mixin u-shadow($value...) {
+  $value: unpack($value);
+  $important: null;
+  @if has-important($value) {
+    $value: remove($value, "!important");
+    @if list.length($value) == 1 {
+      $value: de-list($value);
+    }
+    $important: " !important";
+  }
+  box-shadow: get-uswds-value("box-shadow", $value...) #{$important};
+}
+
+///
+
+$box-shadow-settings: (
+  output: true,
+  responsive: false,
+  active: false,
+  focus: false,
+  hover: true,
+  visited: false,
+) !default;
+
+
+
+```
+</details>
+
+## Font Changes
 
 | Token                           | Change             | Value Change                               |
 | :------------------------------ | :----------------- | :----------------------------------------- |
