@@ -11,6 +11,68 @@
 | `'secondary-dark'`     | `'teal-60' to 'teal-70'`         | <ColorChip color={"#226467"} /> - <ColorChip color={"#1E4C4F"} /> | `#004971 to #00314B` |
 | `'secondary-darker'`   | `'teal-70' to 'teal-80'`         | <ColorChip color={"#1E4C4F"} /> - <ColorChip color={"#17373A"} /> | `#004971 to #00314B` |
 
+| background-color |  |
+| USWDS Defaults | NCIDS Changes |
+| :--- | :---  |
+| bg-transparent: transparent | |
+| bg-black: black | |
+| bg-white: white | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+| bg-:  | |
+
 <details>
 <summary>Developer Junk</summary>
 
@@ -251,9 +313,9 @@ $tokens-color-basic: (
 | `'shadow-4'`    | `'box-shadow: 0 12px 24px 0 rgba(0, 0, 0, 0.1)'`<br/>`'box-shadow: 0 12px 24px 0 rgba(0, 0, 0, 0.3)'` | <div style="box-shadow: 0 1px 24px 0 rgba(0, 0, 0, 0.1)">Old Shadow 4</div><br/><div className="shadow-4">New Shadow 4</div> |
 | `'shadow-5'`    | `'box-shadow: 0 16px 32px 0 rgba(0, 0, 0, 0.1)'`<br/>`'box-shadow: 0 16px 32px 0 rgba(0, 0, 0, 0.3)'` | <div style="box-shadow: 0 1px 32px 0 rgba(0, 0, 0, 0.1)">Old Shadow 5</div><br/><div className="shadow-5">New Shadow 5</div> |
 
-| USWDS | NCIDS |
+| USWDS Defaults | NCIDS Changes |
 | :--- | :--- |
-| `.box-shadow-none: none` | `.box-shadow-none: none` |
+| `.box-shadow-none: none` | |
 | `.box-shadow-1: 0 units(1px) units(0.5) 0 rgba(0, 0, 0, 0.1)` | `.box-shadow-1: 0 units(1px) units(0.5) 0 rgba(0, 0, 0, 0.3)` |
 | `.box-shadow-2: 0 units(0.5) units(1) 0 rgba(0, 0, 0, 0.1)` | `.box-shadow-2: 0 units(0.5) units(1) 0 rgba(0, 0, 0, 0.3)` |
 | `.box-shadow-3: 0 units(1) units(2) 0 rgba(0, 0, 0, 0.1)` | `.box-shadow-3: 0 units(1) units(2) 0 rgba(0, 0, 0, 0.3)` |
