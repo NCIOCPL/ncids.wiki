@@ -2,8 +2,8 @@
 <summary><h2>Text color</h2></summary>
 
 
-| Class name | USWDS value | NCIDS changes |
-| :---       | :---        | :---          |
+| Class name | USWDS default | NCIDS change |
+| :---       | :---          | :---         |
 | .text- |  | |
 
 </details>
@@ -12,8 +12,8 @@
 <summary><h2>Background color</h2></summary>
 
 
-| Class name | USWDS value | NCIDS changes |
-| :---       | :---        | :---          |
+| Class name | USWDS default | NCIDS change |
+| :---       | :---          | :---         |
 | .bg-transparent | transparent | |
 | .bg-black       | black       | |
 | .bg-white       | white       | |
@@ -72,31 +72,31 @@
 | .bg-accent-cool-dark     | blue-cool-40v #28a0cb | navy-70 #284976 |
 | .bg-accent-cool-darker   | blue-cool-60v #07648d | navy-90 #06162D |
 | .bg-accent-cool-darkest  | false                 |                 |
-| .bg-error-lighter | red-warm-10 | stopped here |
-| .bg-error-light   | red-warm-30v | |
-| .bg-error         | red-warm-50v | |
-| .bg-error-dark    | red-60v | |
-| .bg-error-darker  | red-70 | |
-| .bg-warning-lighter | yellow-5 | |
-| .bg-warning-light   | yellow-10v | |
-| .bg-warning         | gold-20v | |
-| .bg-warning-dark    | gold-30v | |
-| .bg-warning-darker  | gold-50v | |
-| .bg-success-lighter | green-cool-5 | |
-| .bg-success-light   | green-cool-20v | |
-| .bg-success         | green-cool-40v | |
-| .bg-success-dark    | green-cool-50v | |
-| .bg-success-darker  | green-cool-60v | |
-| .bg-info-lighter | cyan-5 | |
-| .bg-info-light   | cyan-20 | |
-| .bg-info         | cyan-30v | |
-| .bg-info-dark    | cyan-40v | |
-| .bg-info-darker  | blue-cool-60 | |
-| .bg-disabled-light | gray-10 | |
-| .bg-disabled       | gray-20 | |
-| .bg-disabled-dark  | gray-30 | |
-| .bg-emergency      | red-warm-60v | |
-| .bg-emergency-dark | red-warm-80 | |
+| .bg-error-lighter | red-warm-10 #f4e3db  | stopped here |
+| .bg-error-light   | red-warm-30v #f39268 | |
+| .bg-error         | red-warm-50v #d54309 | |
+| .bg-error-dark    | red-60v #b50909      | |
+| .bg-error-darker  | red-70 #6f3331       | |
+| .bg-warning-lighter | yellow-5 #faf3d1   | |
+| .bg-warning-light   | yellow-10v #fee685 | |
+| .bg-warning         | gold-20v #ffbe2e   | |
+| .bg-warning-dark    | gold-30v #e5a000   | |
+| .bg-warning-darker  | gold-50v #936f38   | |
+| .bg-success-lighter | green-cool-5 #ecf3ec   | |
+| .bg-success-light   | green-cool-20v #70e17  | |
+| .bg-success         | green-cool-40v #00a91c | |
+| .bg-success-dark    | green-cool-50v #008817 | |
+| .bg-success-darker  | green-cool-60v #216e1f | |
+| .bg-info-lighter | cyan-5 #e7f6f8 | |
+| .bg-info-light   | cyan-20 #99deea | |
+| .bg-info         | cyan-30v #00bde3 | |
+| .bg-info-dark    | cyan-40v #009ec1 | |
+| .bg-info-darker  | blue-cool-60 #2e6276 | |
+| .bg-disabled-light | gray-10 #e6e6e6 | |
+| .bg-disabled       | gray-20 #c9c9c9 | |
+| .bg-disabled-dark  | gray-30 #adadad | |
+| .bg-emergency      | red-warm-60v #9c3d10 | |
+| .bg-emergency-dark | red-warm-80 #332d29 | |
 
 </details>
 
@@ -104,8 +104,8 @@
 <summary><h2>Border color</h2></summary>
 
 
-| Class name | USWDS value | NCIDS changes |
-| :---       | :---        | :---          |
+| Class name | USWDS default | NCIDS change |
+| :---       | :---          | :---         |
 | .border- |  | |
 
 </details>
@@ -113,8 +113,8 @@
 <details>
 <summary><h2>Outline color</h2></summary>
 
-| Class name | USWDS value | NCIDS changes |
-| :---       | :---        | :---          |
+| Class name | USWDS default | NCIDS change |
+| :---       | :---          | :---         |
 | .outline- |  | |
 
 </details>
@@ -123,8 +123,8 @@
 <summary><h2>Box shadow</h2></summary>
 
 
-| Class name | USWDS value | NCIDS changes |
-| :---       | :---        | :---          |
+| Class name | USWDS default | NCIDS change |
+| :---       | :---          | :---         |
 | `.box-shadow-none` | `none`                                         | |
 | `.box-shadow-1`    | `0 units(1px) units(0.5) 0 rgba(0, 0, 0, 0.1)` | `0 units(1px) units(0.5) 0 rgba(0, 0, 0, 0.3)` |
 | `.box-shadow-2`    | `0 units(0.5) units(1) 0 rgba(0, 0, 0, 0.1)`   | `0 units(0.5) units(1) 0 rgba(0, 0, 0, 0.3)`   |
