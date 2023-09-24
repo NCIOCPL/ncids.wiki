@@ -230,11 +230,8 @@
 | .border-white        | white         | #ffffff |              |     |
 | .outline-black       | black         | #000000 |              |     |
 
-</details>
-
-
-<details>
-<summary>developer junk</summary>
+  <details>
+  <summary>developer notes*</summary>
 
 ```scss
 get-palettes($outline-color-palettes) > "palette-outline-color-default" > get-standard-values(outline-color) > map-collect($tokens-color-global) > $tokens-color-global: (
@@ -253,7 +250,7 @@ get-palettes($global-color-palettes) > "palette-color-default" >  map-collect(
 $outline-color-manual-values > ()
 ```
 
-</details>
+  </details>
 </details>
 
 <details>
