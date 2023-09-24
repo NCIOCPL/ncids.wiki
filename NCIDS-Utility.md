@@ -1,10 +1,63 @@
 <details>
-<summary><h2>Text color TODO</h2></summary>
+<summary><h2>Text Color</h2></summary>
 
+| Class name               | USWDS default |   hex   | NCIDS change  |   hex   |
+| :----------------------- | :------------ | :-----: | :------------ | :-----: |
+| text-base-lightest       | gray-5        | #f0f0f0 |               |         |
+| text-base-lighter        | gray-cool-10  | #dfe1e2 |               |         |
+| text-base-light          | gray-cool-30  | #a9aeb1 |               |         |
+| text-base                | gray-cool-50  | #71767a |               |         |
+| text-base-dark           | gray-cool-60  | #565c65 |               |         |
+| text-base-darker         | gray-cool-70  | #3d4551 |               |         |
+| text-base-darkest        | gray-90       | #1b1b1b |               |         |
+| text-ink                 | gray-90       | #1b1b1b |               |         |
+| text-primary-lighter     | blue-10       | #d9e8f6 | cerulean-20   | #99cae4 |
+| text-primary-light       | blue-30       | #73b3e7 | cerulean-40   | #3395ca |
+| text-primary             | blue-60v      | #005ea2 | cerulean-50   | #007bbd |
+| text-primary-vivid       | blue-warm-60v | #0050d8 | cerulean-50v  | #067cbc |
+| text-primary-dark        | blue-warm-70v | #1a4480 | cerulean-70   | #004e7a |
+| text-primary-darker      | blue-warm-80v | #162e51 | cerulean-80   | #003a57 |
+| text-secondary-lighter   | red-cool-10   | #f3e1e4 | teal-10       | #beebee |
+| text-secondary-light     | red-30        | #f2938c | teal-30       | #4bbfc6 |
+| text-secondary           | red-50        | #d83933 | teal-50       | #298085 |
+| text-secondary-vivid     | red-cool-50v  | #e41d3d | teal-50v      | #338084 |
+| text-secondary-dark      | red-60v       | #b50909 | teal-70       | #1e4c4f |
+| text-secondary-darker    | red-70v       | #8b0a03 | teal-80       | #17373a |
+| text-accent-cool-lighter | orange-10     | #f2e4d4 | golden-5      | #fdf2bf |
+| text-accent-cool-light   | orange-20v    | #ffbc78 | golden-10     | #fee685 |
+| text-accent-cool         | orange-30v    | #fa9441 | golden-20     | #face00 |
+| text-accent-cool-dark    | orange-50v    | #c05600 | golden-30     | #ddaa01 |
+| text-accent-cool-darker  | orange-60     | #775540 | golden-40     | #b38c00 |
+| text-accent-warm-lighter | blue-cool-5v  | #e1f3f8 | navy-10       | #d7e5f4 |
+| text-accent-warm-light   | blue-cool-20v | #97d4ea | navy-30       | #92a9c8 |
+| text-accent-warm         | cyan-30v      | #00bde3 | navy-50       | #5478ab |
+| text-accent-warm-dark    | blue-cool-40v | #28a0cb | navy-70       | #284976 |
+| text-accent-warm-darker  | blue-cool-60v | #07648d | navy-90       | #06162d |
+| text-emergency           | red-warm-60v  | #9c3d10 | cranberry-60v | #b60d43 |
+| text-emergency-dark      | red-warm-80   | #332d29 | cranberry-80  | #700824 |
 
-| Class name | USWDS default | NCIDS change |
-| :---       | :---          | :---         |
-| .text- |  | |
+#### Grayscale Palette
+
+| Class name   | USWDS default |   hex   | NCIDS change | hex |
+| :----------- | :------------ | :-----: | :----------- | :-: |
+| text-white   | white         | #ffffff |              |     |
+| text-gray-5  | gray-5        | #f0f0f0 |              |     |
+| text-gray-10 | gray-10       | #e6e6e6 |              |     |
+| text-gray-30 | gray-30       | #adadad |              |     |
+| text-gray-50 | gray-50       | #757575 |              |     |
+| text-gray-70 | gray-70       | #454545 |              |     |
+| text-gray-90 | gray-90       | #171717 |              |     |
+| text-black   | black         | #000000 |              |     |
+
+#### Basic Palette
+
+| Class name     | USWDS default | hex | NCIDS change |   hex   |
+| :------------- | :------------ | :-: | :----------- | :-----: |
+| text-teal      |               |     | teal-40      | #3c989e |
+| text-cerulean  |               |     | cerulean-50  | #007bbd |
+| text-cranberry |               |     | cranberry-60 | #bb0e3d |
+| text-navy      |               |     | navy-50      | #5478ab |
+| text-golden    |               |     | golden-20    | #face00 |
 
 </details>
 
