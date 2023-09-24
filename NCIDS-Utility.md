@@ -1,6 +1,8 @@
 <details>
 <summary><h2>Text Color</h2></summary>
 
+#### Text Palette
+
 | Class name               | USWDS default |   hex   | NCIDS change  |   hex   |
 | :----------------------- | :------------ | :-----: | :------------ | :-----: |
 | text-base-lightest       | gray-5        | #f0f0f0 |               |         |
