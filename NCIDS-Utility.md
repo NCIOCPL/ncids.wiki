@@ -222,13 +222,15 @@
 </details>
 
 <details>
-<summary><h2>Outline color TODO</h2></summary>
+<summary><h2>Outline Color</h2></summary>
 
-| Class name | USWDS default | NCIDS change |
-| :---       | :---          | :---         |
-| .outline-transparent | transparent | |
-| .outline-black       | black       | |
-| .outline-white       | white       | |
+| Class name           | USWDS default |   hex   | NCIDS change | hex |
+| :------------------- | :------------ | :-----: | :----------- | :-: |
+| .outline-transparent |               |         |              |     |
+| .border-white        | white         | #ffffff |              |     |
+| .outline-black       | black         | #000000 |              |     |
+
+</details>
 
 
 <details>
