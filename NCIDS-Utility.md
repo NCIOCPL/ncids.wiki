@@ -156,7 +156,44 @@
 
 
 <details>
-<summary><h2>Specific Color Changes</h2></summary>
+<summary><h2>Theme Color Changes</h2></summary>
+
+#### Theme Palette
+
+| Color                | USWDS         |         | NCIDS        |         |
+| :------------------- | :------------ | :-----: | :----------- | :-----: |
+| primary-lightest     | false         |         |              |         |
+| primary-lighter      | blue-10       | #d9e8f6 | cerulean-20  | #99cae4 |
+| primary-light        | blue-30       | #73b3e7 | cerulean-40  | #3395ca |
+| primary              | blue-60v      | #005ea2 | cerulean-50  | #007bbd |
+| primary-vivid        | blue-warm-60v | #0050d8 | cerulean-50v | #067cbc |
+| primary-dark         | blue-warm-70v | #1a4480 | cerulean-70  | #004e7a |
+| primary-darker       | blue-warm-80v | #162e51 | cerulean-80  | #003a57 |
+| primary-darkest      | false         |         |              |         |
+| secondary-lightest   | false         |         |              |         |
+| secondary-lighter    | red-cool-10   | #f3e1e4 | teal-10      | #beebee |
+| secondary-light      | red-30        | #f2938c | teal-30      | #4bbfc6 |
+| secondary            | red-50        | #d83933 | teal-50      | #298085 |
+| secondary-vivid      | red-cool-50v  | #e41d3d | teal-50v     | #338084 |
+| secondary-dark       | red-60v       | #b50909 | teal-70      | #1e4c4f |
+| secondary-darker     | red-70v       | #8b0a03 | teal-80      | #17373a |
+| secondary-darkest    | false         |         |              |         |
+| accent-warm-lightest | false         |         |              |         |
+| accent-warm-lighter  | orange-10     | #f2e4d4 | golden-5     | #fdf2bf |
+| accent-warm-light    | orange-20v    | #ffbc78 | golden-10    | #fee685 |
+| accent-warm          | orange-30v    | #fa9441 | golden-20    | #face00 |
+| accent-warm-dark     | orange-50v    | #c05600 | golden-30    | #ddaa01 |
+| accent-warm-darker   | orange-60     | #775540 | golden-40    | #b38c00 |
+| accent-warm-darkest  | false         |         |              |         |
+| accent-cool-lightest | false         |         |              |         |
+| accent-cool-lighter  | blue-cool-5v  | #e1f3f8 | navy-10      | #d7e5f4 |
+| accent-cool-light    | blue-cool-20v | #97d4ea | navy-30      | #92a9c8 |
+| accent-cool          | cyan-30v      | #00bde3 | navy-50      | #5478ab |
+| accent-cool-dark     | blue-cool-40v | #28a0cb | navy-70      | #284976 |
+| accent-cool-darker   | blue-cool-60v | #07648d | navy-90      | #06162d |
+| accent-cool-darkest  | false         |         |              |         |
+
+#### State/Info Palette
 
 | Class name                   | USWDS default  |   hex   | NCIDS change  |   hex   |
 | :--------------------------- | :------------- | :-----: | :------------ | :-----: |
