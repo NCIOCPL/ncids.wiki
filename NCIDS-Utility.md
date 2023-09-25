@@ -271,58 +271,118 @@
 <details>
 <summary><h2>Border Color</h2></summary>
 
+### Global color tokens
 
-#### Theme Palette
+| Class name                    | USWDS default  |   hex   | NCIDS change  |   hex   |
+|:------------------------------|:---------------|:-------:|:--------------|:-------:|
+| .border-transparent           | transparent    |         |               |         |
+| .border-black                 | black          |         |               |         |
+| .border-white                 | white          |         |               |         |
 
-| Class name                  | USWDS default |   hex   | NCIDS change  |   hex   |
-| :-------------------------- | :------------ | :-----: | :------------ | :-----: |
-| .border-transparent         |               |         |               |         |
-| .border-base-lightest       | gray-5        | #f0f0f0 |               |         |
-| .border-base-lighter        | gray-cool-10  | #dfe1e2 |               |         |
-| .border-base-light          | gray-cool-30  | #a9aeb1 |               |         |
-| .border-base                | gray-cool-50  | #71767a |               |         |
-| .border-base-dark           | gray-cool-60  | #565c65 |               |         |
-| .border-base-darker         | gray-cool-70  | #3d4551 |               |         |
-| .border-base-darkest        | gray-90       | #1b1b1b |               |         |
-| .border-ink                 | gray-90       | #1b1b1b |               |         |
-| .border-primary-lighter     | blue-10       | #d9e8f6 | cerulean-20   | #99cae4 |
-| .border-primary-light       | blue-30       | #73b3e7 | cerulean-40   | #3395ca |
-| .border-primary             | blue-60v      | #005ea2 | cerulean-50   | #007bbd |
-| .border-primary-vivid       | blue-warm-60v | #0050d8 | cerulean-50v  | #067cbc |
-| .border-primary-dark        | blue-warm-70v | #1a4480 | cerulean-70   | #004e7a |
-| .border-primary-darker      | blue-warm-80v | #162e51 | cerulean-80   | #003a57 |
-| .border-secondary-lighter   | red-cool-10   | #f3e1e4 | teal-10       | #beebee |
-| .border-secondary-light     | red-30        | #f2938c | teal-30       | #4bbfc6 |
-| .border-secondary           | red-50        | #d83933 | teal-50       | #298085 |
-| .border-secondary-vivid     | red-cool-50v  | #e41d3d | teal-50v      | #338084 |
-| .border-secondary-dark      | red-60v       | #b50909 | teal-70       | #1e4c4f |
-| .border-secondary-darker    | red-70v       | #8b0a03 | teal-80       | #17373a |
-| .border-accent-cool-lighter | orange-10     | #f2e4d4 | golden-5      | #fdf2bf |
-| .border-accent-cool-light   | orange-20v    | #ffbc78 | golden-10     | #fee685 |
-| .border-accent-cool         | orange-30v    | #fa9441 | golden-20     | #face00 |
-| .border-accent-cool-dark    | orange-50v    | #c05600 | golden-30     | #ddaa01 |
-| .border-accent-cool-darker  | orange-60     | #775540 | golden-40     | #b38c00 |
-| .border-accent-warm-lighter | blue-cool-5v  | #e1f3f8 | navy-10       | #d7e5f4 |
-| .border-accent-warm-light   | blue-cool-20v | #97d4ea | navy-30       | #92a9c8 |
-| .border-accent-warm         | cyan-30v      | #00bde3 | navy-50       | #5478ab |
-| .border-accent-warm-dark    | blue-cool-40v | #28a0cb | navy-70       | #284976 |
-| .border-accent-warm-darker  | blue-cool-60v | #07648d | navy-90       | #06162d |
-| .border-emergency           | red-warm-60v  | #9c3d10 | cranberry-60v | #b60d43 |
-| .border-emergency-dark      | red-warm-80   | #332d29 | cranberry-80  | #700824 |
+### Basic color tokens
 
-#### Grayscale Palette
+| Class name                    | USWDS default  |   hex   | NCIDS change  |   hex   |
+|:------------------------------|:---------------|:-------:|:--------------|:-------:|
+| .border-red                   | red-50v        | #e52207 |               |         |
+| .border-orange                | orange-40v     | #e66f0e |               |         |
+| .border-gold                  | gold-20v       | #ffbe2e |               |         |
+| .border-yellow                | yellow-10v     | #fee685 |               |         |
+| .border-green                 | green-50v      | #538200 |               |         |
+| .border-mint                  | mint-30v       | #008659 |               |         |
+| .border-cyan                  | cyan-40v       | #009ec1 |               |         |
+| .border-blue                  | blue-50v       | #0076d6 |               |         |
+| .border-indigo                | indigo-50      | #676cc8 |               |         |
+| .border-violet                | violet-50      | #8168b3 |               |         |
+| .border-magenta               | magenta-50v    | #d72d79 |               |         |
+| .border-teal                  |                |         | teal-50v      | #338084 |
+| .border-cerulean              |                |         | cerulean-50v  | #067cbc |
+| .border-cranberry             |                |         | cranberry-50v | #e41154 |
+| .border-navy                  |                |         | navy-50v      | #4177c3 |
+| .border-golden                |                |         | golden-50v    | #936f38 |
 
-| Class name      | USWDS default |   hex   | NCIDS change | hex |
-| :-------------- | :------------ | :-----: | :----------- | :-: |
-| .border-white   | white         | #ffffff |              |     |
-| .border-gray-5  | gray-5        | #f0f0f0 |              |     |
-| .border-gray-10 | gray-10       | #e6e6e6 |              |     |
-| .border-gray-30 | gray-30       | #adadad |              |     |
-| .border-gray-50 | gray-50       | #757575 |              |     |
-| .border-gray-70 | gray-70       | #454545 |              |     |
-| .border-gray-90 | gray-90       | #171717 |              |     |
-| .border-black   | black         | #000000 |              |     |
+### Grayscale color tokens
 
+| Class name                    | USWDS default  |   hex   | NCIDS change  |   hex   |
+|:------------------------------|:---------------|:-------:|:--------------|:-------:|
+| .border-gray-5                | gray-5         | #f0f0f0 |               |         |
+| .border-gray-10               | gray-10        | #e6e6e6 |               |         |
+| .border-gray-30               | gray-30        | #adadad |               |         |
+| .border-gray-50               | gray-50        | #757575 |               |         |
+| .border-gray-70               | gray-70        | #454545 |               |         |
+| .border-gray-90               | gray-90        | #1b1b1b |               |         |
+
+### Theme color tokens
+
+| Class name                    | USWDS default  |   hex   | NCIDS change  |   hex   |
+|:------------------------------|:---------------|:-------:|:--------------|:-------:|
+| .border-base-lightest         | gray-5         | #f0f0f0 |               |         |
+| .border-base-lighter          | gray-cool-10   | #dfe1e2 |               |         |
+| .border-base-light            | gray-cool-30   | #a9aeb1 |               |         |
+| .border-base                  | gray-cool-50   | #71767a |               |         |
+| .border-base-dark             | gray-cool-60   | #565c65 |               |         |
+| .border-base-darker           | gray-cool-70   | #3d4551 |               |         |
+| .border-base-darkest          | gray-90        | #1b1b1b |               |         |
+| .border-ink                   | gray-90        | #1b1b1b |               |         |
+| .border-primary-lightest      | false          |         |               |         |
+| .border-primary-lighter       | blue-10        | #d9e8f6 | cerulean-20   | #99cae4 |
+| .border-primary-light         | blue-30        | #73b3e7 | cerulean-40   | #3395ca |
+| .border-primary               | blue-60v       | #005ea2 | cerulean-50   | #007bbd |
+| .border-primary-vivid         | blue-warm-60v  | #0050d8 | cerulean-50v  | #067cbc |
+| .border-primary-dark          | blue-warm-70v  | #1a4480 | cerulean-70   | #004e7a |
+| .border-primary-darker        | blue-warm-80v  | #162e51 | cerulean-80   | #003a57 |
+| .border-primary-darkest       | false          |         |               |         |
+| .border-secondary-lightest    | false          |         |               |         |
+| .border-secondary-lighter     | red-cool-10    | #f3e1e4 | teal-10       | #beebee |
+| .border-secondary-light       | red-30         | #f2938c | teal-30       | #4bbfc6 |
+| .border-secondary             | red-50         | #d83933 | teal-50       | #298085 |
+| .border-secondary-vivid       | red-cool-50v   | #e41d3d | teal-50v      | #338084 |
+| .border-secondary-dark        | red-60v        | #b50909 | teal-70       | #1e4c4f |
+| .border-secondary-darker      | red-70v        | #8b0a03 | teal-80       | #17373a |
+| .border-secondary-darkest     | false          |         |               |         |
+| .border-accent-warm-lightest  | false          |         |               |         |
+| .border-accent-warm-lighter   | orange-10      | #f2e4d4 | golden-5      | #fdf2bf |
+| .border-accent-warm-light     | orange-20v     | #ffbc78 | golden-10     | #fee685 |
+| .border-accent-warm           | orange-30v     | #fa9441 | golden-20     | #face00 |
+| .border-accent-warm-dark      | orange-50v     | #c05600 | golden-30     | #ddaa01 |
+| .border-accent-warm-darker    | orange-60      | #775540 | golden-40     | #b38c00 |
+| .border-accent-warm-darkest   | false          |         |               |         |
+| .border-accent-cool-lightest  | false          |         |               |         |
+| .border-accent-cool-lighter   | blue-cool-5v   | #e1f3f8 | navy-10       | #d7e5f4 |
+| .border-accent-cool-light     | blue-cool-20v  | #97d4ea | navy-30       | #92a9c8 |
+| .border-accent-cool           | cyan-30v       | #00bde3 | navy-50       | #5478ab |
+| .border-accent-cool-dark      | blue-cool-40v  | #28a0cb | navy-70       | #284976 |
+| .border-accent-cool-darker    | blue-cool-60v  | #07648d | navy-90       | #06162d |
+| .border-accent-cool-darkest   | false          |         |               |         |
+
+### State color tokens
+
+| Class name                    | USWDS default  |   hex   | NCIDS change  |   hex   |
+|:------------------------------|:---------------|:-------:|:--------------|:-------:|
+| .border-error-lighter         | red-warm-10    | #f4e3db | cranberry-10  | #fde2ea |
+| .border-error-light           | red-warm-30v   | #f39268 | cranberry-30v | #f27da2 |
+| .border-error                 | red-warm-50v   | #d54309 | cranberry-50v | #e41154 |
+| .border-error-dark            | red-60v        | #b50909 | cranberry-60v | #b60d43 |
+| .border-error-darker          | red-70         | #6f3331 | cranberry-70  | #950b30 |
+| .border-warning-lighter       | yellow-5       | #faf3d1 | golden-5      | #fdf2bf |
+| .border-warning-light         | yellow-10v     | #fee685 | golden-10v    | #ffe396 |
+| .border-warning               | gold-20v       | #ffbe2e | golden-20v    | #ffbe2e |
+| .border-warning-dark          | gold-30v       | #e5a000 | golden-30v    | #e5a000 |
+| .border-warning-darker        | gold-50v       | #936f38 | golden-50v    | #936f38 |
+| .border-success-lighter       | green-cool-5   | #ecf3ec | teal-5        | #dbf2f3 |
+| .border-success-light         | green-cool-20v | #70e17  | teal-20v      | #67e4e8 |
+| .border-success               | green-cool-40v | #00a91c | teal-40v      | #42979a |
+| .border-success-dark          | green-cool-50v | #008817 | teal-50v      | #338084 |
+| .border-success-darker        | green-cool-60v | #216e1f | teal-60v      | #206b6f |
+| .border-info-lighter          | cyan-5         | #e7f6f8 | cerulean-10   | #d4e7f2 |
+| .border-info-light            | cyan-20        | #99deea | cerulean-20   | #99cae4 |
+| .border-info                  | cyan-30v       | #00bde3 | cerulean-30v  | #51b8f0 |
+| .border-info-dark             | cyan-40v       | #009ec1 | cerulean-40v  | #2099df |
+| .border-info-darker           | blue-cool-60   | #2e6276 | cerulean-60v  | #01679d |
+| .border-disabled-light        | gray-10        | #e6e6e6 |               |         |
+| .border-disabled              | gray-20        | #c9c9c9 |               |         |
+| .border-disabled-dark         | gray-30        | #adadad |               |         |
+| .border-emergency             | red-warm-60v   | #9c3d10 | cranberry-60v | #b60d43 |
+| .border-emergency-dark        | red-warm-80    | #332d29 | cranberry-80  | #700824 |
 <details>
 <summary>developer junk *</summary>
 
