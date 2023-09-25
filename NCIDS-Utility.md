@@ -313,11 +313,91 @@ $border-color-manual-values > ()
 <details>
 <summary><h2>Outline Color</h2></summary>
 
-| Class name           | USWDS default |   hex   | NCIDS change | hex |
-| :------------------- | :------------ | :-----: | :----------- | :-: |
-| .outline-transparent |               |         |              |     |
-| .outline-white       | white         | #ffffff |              |     |
-| .outline-black       | black         | #000000 |              |     |
+| Class name                    | USWDS default  |   hex   | NCIDS change  |   hex   |
+|:------------------------------|:---------------|:-------:|:--------------|:-------:|
+| .outline-transparent          | transparent    |         |               |         |
+| .outline-black                | black          |         |               |         |
+| .outline-white                | white          |         |               |         |
+| .outline-red                  | red-50v        | #e52207 |               |         |
+| .outline-orange               | orange-40v     | #e66f0e |               |         |
+| .outline-gold                 | gold-20v       | #ffbe2e |               |         |
+| .outline-yellow               | yellow-10v     | #fee685 |               |         |
+| .outline-green                | green-50v      | #538200 |               |         |
+| .outline-mint                 | mint-30v       | #008659 |               |         |
+| .outline-cyan                 | cyan-40v       | #009ec1 |               |         |
+| .outline-blue                 | blue-50v       | #0076d6 |               |         |
+| .outline-indigo               | indigo-50      | #676cc8 |               |         |
+| .outline-violet               | violet-50      | #8168b3 |               |         |
+| .outline-magenta              | magenta-50v    | #d72d79 |               |         |
+| .outline-gray-5               | gray-5         | #f0f0f0 |               |         |
+| .outline-gray-10              | gray-10        | #e6e6e6 |               |         |
+| .outline-gray-30              | gray-30        | #adadad |               |         |
+| .outline-gray-50              | gray-50        | #757575 |               |         |
+| .outline-gray-70              | gray-70        | #454545 |               |         |
+| .outline-gray-90              | gray-90        | #1b1b1b |               |         |
+| .outline-base-lightest        | gray-5         | #f0f0f0 |               |         |
+| .outline-base-lighter         | gray-cool-10   | #dfe1e2 |               |         |
+| .outline-base-light           | gray-cool-30   | #a9aeb1 |               |         |
+| .outline-base                 | gray-cool-50   | #71767a |               |         |
+| .outline-base-dark            | gray-cool-60   | #565c65 |               |         |
+| .outline-base-darker          | gray-cool-70   | #3d4551 |               |         |
+| .outline-base-darkest         | gray-90        | #1b1b1b |               |         |
+| .outline-ink                  | gray-90        | #1b1b1b |               |         |
+| .outline-primary-lightest     | false          |         |               |         |
+| .outline-primary-lighter      | blue-10        | #d9e8f6 | cerulean-20   | #99cae4 |
+| .outline-primary-light        | blue-30        | #73b3e7 | cerulean-40   | #3395ca |
+| .outline-primary              | blue-60v       | #005ea2 | cerulean-50   | #007bbd |
+| .outline-primary-vivid        | blue-warm-60v  | #0050d8 | cerulean-50v  | #067cbc |
+| .outline-primary-dark         | blue-warm-70v  | #1a4480 | cerulean-70   | #004e7a |
+| .outline-primary-darker       | blue-warm-80v  | #162e51 | cerulean-80   | #003a57 |
+| .outline-primary-darkest      | false          |         |               |         |
+| .outline-secondary-lightest   | false          |         |               |         |
+| .outline-secondary-lighter    | red-cool-10    | #f3e1e4 | teal-10       | #beebee |
+| .outline-secondary-light      | red-30         | #f2938c | teal-30       | #4bbfc6 |
+| .outline-secondary            | red-50         | #d83933 | teal-50       | #298085 |
+| .outline-secondary-vivid      | red-cool-50v   | #e41d3d | teal-50v      | #338084 |
+| .outline-secondary-dark       | red-60v        | #b50909 | teal-70       | #1e4c4f |
+| .outline-secondary-darker     | red-70v        | #8b0a03 | teal-80       | #17373a |
+| .outline-secondary-darkest    | false          |         |               |         |
+| .outline-accent-warm-lightest | false          |         |               |         |
+| .outline-accent-warm-lighter  | orange-10      | #f2e4d4 | golden-5      | #fdf2bf |
+| .outline-accent-warm-light    | orange-20v     | #ffbc78 | golden-10     | #fee685 |
+| .outline-accent-warm          | orange-30v     | #fa9441 | golden-20     | #face00 |
+| .outline-accent-warm-dark     | orange-50v     | #c05600 | golden-30     | #ddaa01 |
+| .outline-accent-warm-darker   | orange-60      | #775540 | golden-40     | #b38c00 |
+| .outline-accent-warm-darkest  | false          |         |               |         |
+| .outline-accent-cool-lightest | false          |         |               |         |
+| .outline-accent-cool-lighter  | blue-cool-5v   | #e1f3f8 | navy-10       | #d7e5f4 |
+| .outline-accent-cool-light    | blue-cool-20v  | #97d4ea | navy-30       | #92a9c8 |
+| .outline-accent-cool          | cyan-30v       | #00bde3 | navy-50       | #5478ab |
+| .outline-accent-cool-dark     | blue-cool-40v  | #28a0cb | navy-70       | #284976 |
+| .outline-accent-cool-darker   | blue-cool-60v  | #07648d | navy-90       | #06162d |
+| .outline-accent-cool-darkest  | false          |         |               |         |
+| .outline-error-lighter        | red-warm-10    | #f4e3db | cranberry-10  | #fde2ea |
+| .outline-error-light          | red-warm-30v   | #f39268 | cranberry-30v | #f27da2 |
+| .outline-error                | red-warm-50v   | #d54309 | cranberry-50v | #e41154 |
+| .outline-error-dark           | red-60v        | #b50909 | cranberry-60v | #b60d43 |
+| .outline-error-darker         | red-70         | #6f3331 | cranberry-70  | #950b30 |
+| .outline-warning-lighter      | yellow-5       | #faf3d1 | golden-5      | #fdf2bf |
+| .outline-warning-light        | yellow-10v     | #fee685 | golden-10v    | #ffe396 |
+| .outline-warning              | gold-20v       | #ffbe2e | golden-20v    | #ffbe2e |
+| .outline-warning-dark         | gold-30v       | #e5a000 | golden-30v    | #e5a000 |
+| .outline-warning-darker       | gold-50v       | #936f38 | golden-50v    | #936f38 |
+| .outline-success-lighter      | green-cool-5   | #ecf3ec | teal-5        | #dbf2f3 |
+| .outline-success-light        | green-cool-20v | #70e17  | teal-20v      | #67e4e8 |
+| .outline-success              | green-cool-40v | #00a91c | teal-40v      | #42979a |
+| .outline-success-dark         | green-cool-50v | #008817 | teal-50v      | #338084 |
+| .outline-success-darker       | green-cool-60v | #216e1f | teal-60v      | #206b6f |
+| .outline-info-lighter         | cyan-5         | #e7f6f8 | cerulean-10   | #d4e7f2 |
+| .outline-info-light           | cyan-20        | #99deea | cerulean-20   | #99cae4 |
+| .outline-info                 | cyan-30v       | #00bde3 | cerulean-30v  | #51b8f0 |
+| .outline-info-dark            | cyan-40v       | #009ec1 | cerulean-40v  | #2099df |
+| .outline-info-darker          | blue-cool-60   | #2e6276 | cerulean-60v  | #01679d |
+| .outline-disabled-light       | gray-10        | #e6e6e6 |               |         |
+| .outline-disabled             | gray-20        | #c9c9c9 |               |         |
+| .outline-disabled-dark        | gray-30        | #adadad |               |         |
+| .outline-emergency            | red-warm-60v   | #9c3d10 | cranberry-60v | #b60d43 |
+| .outline-emergency-dark       | red-warm-80    | #332d29 | cranberry-80  | #700824 |
 
   <details>
   <summary>developer notes*</summary>
