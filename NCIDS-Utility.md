@@ -174,11 +174,11 @@
 | .bg-indigo               | indigo-50      | #676cc8 |               |         |
 | .bg-violet               | violet-50      | #8168b3 |               |         |
 | .bg-magenta              | magenta-50v    | #d72d79 |               |         |
-| .text-teal               |                |         | teal-40       | #3c989e |
-| .text-cerulean           |                |         | cerulean-50   | #007bbd |
-| .text-cranberry          |                |         | cranberry-60  | #bb0e3d |
-| .text-navy               |                |         | navy-50       | #5478ab |
-| .text-golden             |                |         | golden-20     | #face00 |
+| .bg-teal                 |                |         | teal-50v      | #338084 |
+| .bg-cerulean             |                |         | cerulean-50v  | #067cbc |
+| .bg-cranberry            |                |         | cranberry-50v | #e41154 |
+| .bg-navy                 |                |         | navy-50v      | #4177c3 |
+| .bg-golden               |                |         | golden-50v    | #936f38 |
 
 ### Grayscale color tokens
 
@@ -358,9 +358,9 @@ $border-color-manual-values > ()
 
 | Class name               | USWDS default  |   hex   | NCIDS change  |   hex   |
 |:-------------------------|:---------------|:-------:|:--------------|:-------:|
-| .outline-transparent          | transparent    |         |               |         |
-| .outline-black                | black          |         |               |         |
-| .outline-white                | white          |         |               |         |
+| .outline-transparent     | transparent    |         |               |         |
+| .outline-black           | black          |         |               |         |
+| .outline-white           | white          |         |               |         |
 
 ### Basic color tokens
 
@@ -377,27 +377,27 @@ $border-color-manual-values > ()
 | .outline-indigo          | indigo-50      | #676cc8 |               |         |
 | .outline-violet          | violet-50      | #8168b3 |               |         |
 | .outline-magenta         | magenta-50v    | #d72d79 |               |         |
-| .text-teal               |                |         | teal-40       | #3c989e |
-| .text-cerulean           |                |         | cerulean-50   | #007bbd |
-| .text-cranberry          |                |         | cranberry-60  | #bb0e3d |
-| .text-navy               |                |         | navy-50       | #5478ab |
-| .text-golden             |                |         | golden-20     | #face00 |
+| .outline-teal            |                |         | teal-50v      | #338084 |
+| .outline-cerulean        |                |         | cerulean-50v  | #067cbc |
+| .outline-cranberry       |                |         | cranberry-50v | #e41154 |
+| .outline-navy            |                |         | navy-50v      | #4177c3 |
+| .outline-golden          |                |         | golden-50v    | #936f38 |
 
 ### Grayscale color tokens
 
 | Class name               | USWDS default  |   hex   | NCIDS change  |   hex   |
 |:-------------------------|:---------------|:-------:|:--------------|:-------:|
-| .outline-gray-5               | gray-5         | #f0f0f0 |               |         |
-| .outline-gray-10              | gray-10        | #e6e6e6 |               |         |
-| .outline-gray-30              | gray-30        | #adadad |               |         |
-| .outline-gray-50              | gray-50        | #757575 |               |         |
-| .outline-gray-70              | gray-70        | #454545 |               |         |
-| .outline-gray-90              | gray-90        | #1b1b1b |               |         |
+| .outline-gray-5          | gray-5         | #f0f0f0 |               |         |
+| .outline-gray-10         | gray-10        | #e6e6e6 |               |         |
+| .outline-gray-30         | gray-30        | #adadad |               |         |
+| .outline-gray-50         | gray-50        | #757575 |               |         |
+| .outline-gray-70         | gray-70        | #454545 |               |         |
+| .outline-gray-90         | gray-90        | #1b1b1b |               |         |
 
 ### Theme color tokens
 
-| Class name               | USWDS default  |   hex   | NCIDS change  |   hex   |
-|:-------------------------|:---------------|:-------:|:--------------|:-------:|
+| Class name                    | USWDS default  |   hex   | NCIDS change  |   hex   |
+|:------------------------------|:---------------|:-------:|:--------------|:-------:|
 | .outline-base-lightest        | gray-5         | #f0f0f0 |               |         |
 | .outline-base-lighter         | gray-cool-10   | #dfe1e2 |               |         |
 | .outline-base-light           | gray-cool-30   | #a9aeb1 |               |         |
@@ -439,8 +439,8 @@ $border-color-manual-values > ()
 
 ### State color tokens
 
-| Class name               | USWDS default  |   hex   | NCIDS change  |   hex   |
-|:-------------------------|:---------------|:-------:|:--------------|:-------:|
+| Class name                    | USWDS default  |   hex   | NCIDS change  |   hex   |
+|:------------------------------|:---------------|:-------:|:--------------|:-------:|
 | .outline-error-lighter        | red-warm-10    | #f4e3db | cranberry-10  | #fde2ea |
 | .outline-error-light          | red-warm-30v   | #f39268 | cranberry-30v | #f27da2 |
 | .outline-error                | red-warm-50v   | #d54309 | cranberry-50v | #e41154 |
