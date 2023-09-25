@@ -356,43 +356,43 @@ $border-color-manual-values > ()
 
 ### Global color tokens
 
-| Class name               | USWDS default  |   hex   | NCIDS change  |   hex   |
-|:-------------------------|:---------------|:-------:|:--------------|:-------:|
-| .outline-transparent     | transparent    |         |               |         |
-| .outline-black           | black          |         |               |         |
-| .outline-white           | white          |         |               |         |
+| Class name                    | USWDS default  |   hex   | NCIDS change  |   hex   |
+|:------------------------------|:---------------|:-------:|:--------------|:-------:|
+| .outline-transparent          | transparent    |         |               |         |
+| .outline-black                | black          |         |               |         |
+| .outline-white                | white          |         |               |         |
 
 ### Basic color tokens
 
-| Class name               | USWDS default  |   hex   | NCIDS change  |   hex   |
-|:-------------------------|:---------------|:-------:|:--------------|:-------:|
-| .outline-red             | red-50v        | #e52207 |               |         |
-| .outline-orange          | orange-40v     | #e66f0e |               |         |
-| .outline-gold            | gold-20v       | #ffbe2e |               |         |
-| .outline-yellow          | yellow-10v     | #fee685 |               |         |
-| .outline-green           | green-50v      | #538200 |               |         |
-| .outline-mint            | mint-30v       | #008659 |               |         |
-| .outline-cyan            | cyan-40v       | #009ec1 |               |         |
-| .outline-blue            | blue-50v       | #0076d6 |               |         |
-| .outline-indigo          | indigo-50      | #676cc8 |               |         |
-| .outline-violet          | violet-50      | #8168b3 |               |         |
-| .outline-magenta         | magenta-50v    | #d72d79 |               |         |
-| .outline-teal            |                |         | teal-50v      | #338084 |
-| .outline-cerulean        |                |         | cerulean-50v  | #067cbc |
-| .outline-cranberry       |                |         | cranberry-50v | #e41154 |
-| .outline-navy            |                |         | navy-50v      | #4177c3 |
-| .outline-golden          |                |         | golden-50v    | #936f38 |
+| Class name                    | USWDS default  |   hex   | NCIDS change  |   hex   |
+|:------------------------------|:---------------|:-------:|:--------------|:-------:|
+| .outline-red                  | red-50v        | #e52207 |               |         |
+| .outline-orange               | orange-40v     | #e66f0e |               |         |
+| .outline-gold                 | gold-20v       | #ffbe2e |               |         |
+| .outline-yellow               | yellow-10v     | #fee685 |               |         |
+| .outline-green                | green-50v      | #538200 |               |         |
+| .outline-mint                 | mint-30v       | #008659 |               |         |
+| .outline-cyan                 | cyan-40v       | #009ec1 |               |         |
+| .outline-blue                 | blue-50v       | #0076d6 |               |         |
+| .outline-indigo               | indigo-50      | #676cc8 |               |         |
+| .outline-violet               | violet-50      | #8168b3 |               |         |
+| .outline-magenta              | magenta-50v    | #d72d79 |               |         |
+| .outline-teal                 |                |         | teal-50v      | #338084 |
+| .outline-cerulean             |                |         | cerulean-50v  | #067cbc |
+| .outline-cranberry            |                |         | cranberry-50v | #e41154 |
+| .outline-navy                 |                |         | navy-50v      | #4177c3 |
+| .outline-golden               |                |         | golden-50v    | #936f38 |
 
 ### Grayscale color tokens
 
-| Class name               | USWDS default  |   hex   | NCIDS change  |   hex   |
-|:-------------------------|:---------------|:-------:|:--------------|:-------:|
-| .outline-gray-5          | gray-5         | #f0f0f0 |               |         |
-| .outline-gray-10         | gray-10        | #e6e6e6 |               |         |
-| .outline-gray-30         | gray-30        | #adadad |               |         |
-| .outline-gray-50         | gray-50        | #757575 |               |         |
-| .outline-gray-70         | gray-70        | #454545 |               |         |
-| .outline-gray-90         | gray-90        | #1b1b1b |               |         |
+| Class name                    | USWDS default  |   hex   | NCIDS change  |   hex   |
+|:------------------------------|:---------------|:-------:|:--------------|:-------:|
+| .outline-gray-5               | gray-5         | #f0f0f0 |               |         |
+| .outline-gray-10              | gray-10        | #e6e6e6 |               |         |
+| .outline-gray-30              | gray-30        | #adadad |               |         |
+| .outline-gray-50              | gray-50        | #757575 |               |         |
+| .outline-gray-70              | gray-70        | #454545 |               |         |
+| .outline-gray-90              | gray-90        | #1b1b1b |               |         |
 
 ### Theme color tokens
 
