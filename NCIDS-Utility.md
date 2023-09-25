@@ -74,76 +74,118 @@
 <details>
 <summary><h2>Text Color</h2></summary>
 
-#### Text Palette
+### Global color tokens
 
-| Class name                | USWDS default |   hex   | NCIDS change  |   hex   |
-| :------------------------ | :------------ | :-----: | :------------ | :-----: |
-| .text-base-lightest       | gray-5        | #f0f0f0 |               |         |
-| .text-base-lighter        | gray-cool-10  | #dfe1e2 |               |         |
-| .text-base-light          | gray-cool-30  | #a9aeb1 |               |         |
-| .text-base                | gray-cool-50  | #71767a |               |         |
-| .text-base-dark           | gray-cool-60  | #565c65 |               |         |
-| .text-base-darker         | gray-cool-70  | #3d4551 |               |         |
-| .text-base-darkest        | gray-90       | #1b1b1b |               |         |
-| .text-ink                 | gray-90       | #1b1b1b |               |         |
-| .text-primary-lighter     | blue-10       | #d9e8f6 | cerulean-20   | #99cae4 |
-| .text-primary-light       | blue-30       | #73b3e7 | cerulean-40   | #3395ca |
-| .text-primary             | blue-60v      | #005ea2 | cerulean-50   | #007bbd |
-| .text-primary-vivid       | blue-warm-60v | #0050d8 | cerulean-50v  | #067cbc |
-| .text-primary-dark        | blue-warm-70v | #1a4480 | cerulean-70   | #004e7a |
-| .text-primary-darker      | blue-warm-80v | #162e51 | cerulean-80   | #003a57 |
-| .text-secondary-lighter   | red-cool-10   | #f3e1e4 | teal-10       | #beebee |
-| .text-secondary-light     | red-30        | #f2938c | teal-30       | #4bbfc6 |
-| .text-secondary           | red-50        | #d83933 | teal-50       | #298085 |
-| .text-secondary-vivid     | red-cool-50v  | #e41d3d | teal-50v      | #338084 |
-| .text-secondary-dark      | red-60v       | #b50909 | teal-70       | #1e4c4f |
-| .text-secondary-darker    | red-70v       | #8b0a03 | teal-80       | #17373a |
-| .text-accent-cool-lighter | orange-10     | #f2e4d4 | golden-5      | #fdf2bf |
-| .text-accent-cool-light   | orange-20v    | #ffbc78 | golden-10     | #fee685 |
-| .text-accent-cool         | orange-30v    | #fa9441 | golden-20     | #face00 |
-| .text-accent-cool-dark    | orange-50v    | #c05600 | golden-30     | #ddaa01 |
-| .text-accent-cool-darker  | orange-60     | #775540 | golden-40     | #b38c00 |
-| .text-accent-warm-lighter | blue-cool-5v  | #e1f3f8 | navy-10       | #d7e5f4 |
-| .text-accent-warm-light   | blue-cool-20v | #97d4ea | navy-30       | #92a9c8 |
-| .text-accent-warm         | cyan-30v      | #00bde3 | navy-50       | #5478ab |
-| .text-accent-warm-dark    | blue-cool-40v | #28a0cb | navy-70       | #284976 |
-| .text-accent-warm-darker  | blue-cool-60v | #07648d | navy-90       | #06162d |
-| .text-emergency           | red-warm-60v  | #9c3d10 | cranberry-60v | #b60d43 |
-| .text-emergency-dark      | red-warm-80   | #332d29 | cranberry-80  | #700824 |
+| Class name                    | USWDS default  |   hex   | NCIDS change  |   hex   |
+|:------------------------------|:---------------|:-------:|:--------------|:-------:|
+| .text-transparent             | transparent    |         |               |         |
+| .text-black                   | black          |         |               |         |
+| .text-white                   | white          |         |               |         |
 
-#### Grayscale Palette
+### Basic color tokens
 
-| Class name    | USWDS default |   hex   | NCIDS change | hex |
-| :------------ | :------------ | :-----: | :----------- | :-: |
-| .text-white   | white         | #ffffff |              |     |
-| .text-gray-5  | gray-5        | #f0f0f0 |              |     |
-| .text-gray-10 | gray-10       | #e6e6e6 |              |     |
-| .text-gray-30 | gray-30       | #adadad |              |     |
-| .text-gray-50 | gray-50       | #757575 |              |     |
-| .text-gray-70 | gray-70       | #454545 |              |     |
-| .text-gray-90 | gray-90       | #171717 |              |     |
-| .text-black   | black         | #000000 |              |     |
+| Class name                    | USWDS default  |   hex   | NCIDS change  |   hex   |
+|:------------------------------|:---------------|:-------:|:--------------|:-------:|
+| .text-red                     | red-50v        | #e52207 |               |         |
+| .text-orange                  | orange-40v     | #e66f0e |               |         |
+| .text-gold                    | gold-20v       | #ffbe2e |               |         |
+| .text-yellow                  | yellow-10v     | #fee685 |               |         |
+| .text-green                   | green-50v      | #538200 |               |         |
+| .text-mint                    | mint-30v       | #008659 |               |         |
+| .text-cyan                    | cyan-40v       | #009ec1 |               |         |
+| .text-blue                    | blue-50v       | #0076d6 |               |         |
+| .text-indigo                  | indigo-50      | #676cc8 |               |         |
+| .text-violet                  | violet-50      | #8168b3 |               |         |
+| .text-magenta                 | magenta-50v    | #d72d79 |               |         |
+| .text-teal                    |                |         | teal-50v      | #338084 |
+| .text-cerulean                |                |         | cerulean-50v  | #067cbc |
+| .text-cranberry               |                |         | cranberry-50v | #e41154 |
+| .text-navy                    |                |         | navy-50v      | #4177c3 |
+| .text-golden                  |                |         | golden-50v    | #936f38 |
 
-#### Basic Palette
+### Grayscale color tokens
 
-| Class name      | USWDS default |   hex   | NCIDS change |   hex   |
-| :-------------- | :------------ | :-----: | :----------- | :-----: |
-| .text-red       | red-50v       | #e52207 |              |         |
-| .text-orange    | orange-40     | #e66f0e |              |         |
-| .text-gold      | gold-20       | #ffbe2e |              |         |
-| .text-yellow    | yellow-10     | #fee685 |              |         |
-| .text-green     | green-50      | #538200 |              |         |
-| .text-mint      | mint-30       | #04c585 |              |         |
-| .text-cyan      | cyan-40       | #009ec1 |              |         |
-| .text-blue      | blue-50       | #0076d6 |              |         |
-| .text-indigo    | indigo-50     | #676cc8 |              |         |
-| .text-violet    | violet-50     | #8168b3 |              |         |
-| .text-magenta   | magenta-50    | #d72d79 |              |         |
-| .text-teal      |               |         | teal-40      | #3c989e |
-| .text-cerulean  |               |         | cerulean-50  | #007bbd |
-| .text-cranberry |               |         | cranberry-60 | #bb0e3d |
-| .text-navy      |               |         | navy-50      | #5478ab |
-| .text-golden    |               |         | golden-20    | #face00 |
+| Class name                    | USWDS default  |   hex   | NCIDS change  |   hex   |
+|:------------------------------|:---------------|:-------:|:--------------|:-------:|
+| .text-gray-5                  | gray-5         | #f0f0f0 |               |         |
+| .text-gray-10                 | gray-10        | #e6e6e6 |               |         |
+| .text-gray-30                 | gray-30        | #adadad |               |         |
+| .text-gray-50                 | gray-50        | #757575 |               |         |
+| .text-gray-70                 | gray-70        | #454545 |               |         |
+| .text-gray-90                 | gray-90        | #1b1b1b |               |         |
+
+### Theme color tokens
+
+| Class name                    | USWDS default  |   hex   | NCIDS change  |   hex   |
+|:------------------------------|:---------------|:-------:|:--------------|:-------:|
+| .text-base-lightest           | gray-5         | #f0f0f0 |               |         |
+| .text-base-lighter            | gray-cool-10   | #dfe1e2 |               |         |
+| .text-base-light              | gray-cool-30   | #a9aeb1 |               |         |
+| .text-base                    | gray-cool-50   | #71767a |               |         |
+| .text-base-dark               | gray-cool-60   | #565c65 |               |         |
+| .text-base-darker             | gray-cool-70   | #3d4551 |               |         |
+| .text-base-darkest            | gray-90        | #1b1b1b |               |         |
+| .text-ink                     | gray-90        | #1b1b1b |               |         |
+| .text-primary-lightest        | false          |         |               |         |
+| .text-primary-lighter         | blue-10        | #d9e8f6 | cerulean-20   | #99cae4 |
+| .text-primary-light           | blue-30        | #73b3e7 | cerulean-40   | #3395ca |
+| .text-primary                 | blue-60v       | #005ea2 | cerulean-50   | #007bbd |
+| .text-primary-vivid           | blue-warm-60v  | #0050d8 | cerulean-50v  | #067cbc |
+| .text-primary-dark            | blue-warm-70v  | #1a4480 | cerulean-70   | #004e7a |
+| .text-primary-darker          | blue-warm-80v  | #162e51 | cerulean-80   | #003a57 |
+| .text-primary-darkest         | false          |         |               |         |
+| .text-secondary-lightest      | false          |         |               |         |
+| .text-secondary-lighter       | red-cool-10    | #f3e1e4 | teal-10       | #beebee |
+| .text-secondary-light         | red-30         | #f2938c | teal-30       | #4bbfc6 |
+| .text-secondary               | red-50         | #d83933 | teal-50       | #298085 |
+| .text-secondary-vivid         | red-cool-50v   | #e41d3d | teal-50v      | #338084 |
+| .text-secondary-dark          | red-60v        | #b50909 | teal-70       | #1e4c4f |
+| .text-secondary-darker        | red-70v        | #8b0a03 | teal-80       | #17373a |
+| .text-secondary-darkest       | false          |         |               |         |
+| .text-accent-warm-lightest    | false          |         |               |         |
+| .text-accent-warm-lighter     | orange-10      | #f2e4d4 | golden-5      | #fdf2bf |
+| .text-accent-warm-light       | orange-20v     | #ffbc78 | golden-10     | #fee685 |
+| .text-accent-warm             | orange-30v     | #fa9441 | golden-20     | #face00 |
+| .text-accent-warm-dark        | orange-50v     | #c05600 | golden-30     | #ddaa01 |
+| .text-accent-warm-darker      | orange-60      | #775540 | golden-40     | #b38c00 |
+| .text-accent-warm-darkest     | false          |         |               |         |
+| .text-accent-cool-lightest    | false          |         |               |         |
+| .text-accent-cool-lighter     | blue-cool-5v   | #e1f3f8 | navy-10       | #d7e5f4 |
+| .text-accent-cool-light       | blue-cool-20v  | #97d4ea | navy-30       | #92a9c8 |
+| .text-accent-cool             | cyan-30v       | #00bde3 | navy-50       | #5478ab |
+| .text-accent-cool-dark        | blue-cool-40v  | #28a0cb | navy-70       | #284976 |
+| .text-accent-cool-darker      | blue-cool-60v  | #07648d | navy-90       | #06162d |
+| .text-accent-cool-darkest     | false          |         |               |         |
+
+### State color tokens
+
+| Class name                    | USWDS default  |   hex   | NCIDS change  |   hex   |
+|:------------------------------|:---------------|:-------:|:--------------|:-------:|
+| .text-error-lighter           | red-warm-10    | #f4e3db | cranberry-10  | #fde2ea |
+| .text-error-light             | red-warm-30v   | #f39268 | cranberry-30v | #f27da2 |
+| .text-error                   | red-warm-50v   | #d54309 | cranberry-50v | #e41154 |
+| .text-error-dark              | red-60v        | #b50909 | cranberry-60v | #b60d43 |
+| .text-error-darker            | red-70         | #6f3331 | cranberry-70  | #950b30 |
+| .text-warning-lighter         | yellow-5       | #faf3d1 | golden-5      | #fdf2bf |
+| .text-warning-light           | yellow-10v     | #fee685 | golden-10v    | #ffe396 |
+| .text-warning                 | gold-20v       | #ffbe2e | golden-20v    | #ffbe2e |
+| .text-warning-dark            | gold-30v       | #e5a000 | golden-30v    | #e5a000 |
+| .text-warning-darker          | gold-50v       | #936f38 | golden-50v    | #936f38 |
+| .text-success-lighter         | green-cool-5   | #ecf3ec | teal-5        | #dbf2f3 |
+| .text-success-light           | green-cool-20v | #70e17  | teal-20v      | #67e4e8 |
+| .text-success                 | green-cool-40v | #00a91c | teal-40v      | #42979a |
+| .text-success-dark            | green-cool-50v | #008817 | teal-50v      | #338084 |
+| .text-success-darker          | green-cool-60v | #216e1f | teal-60v      | #206b6f |
+| .text-info-lighter            | cyan-5         | #e7f6f8 | cerulean-10   | #d4e7f2 |
+| .text-info-light              | cyan-20        | #99deea | cerulean-20   | #99cae4 |
+| .text-info                    | cyan-30v       | #00bde3 | cerulean-30v  | #51b8f0 |
+| .text-info-dark               | cyan-40v       | #009ec1 | cerulean-40v  | #2099df |
+| .text-info-darker             | blue-cool-60   | #2e6276 | cerulean-60v  | #01679d |
+| .text-disabled-light          | gray-10        | #e6e6e6 |               |         |
+| .text-disabled                | gray-20        | #c9c9c9 |               |         |
+| .text-disabled-dark           | gray-30        | #adadad |               |         |
+| .text-emergency               | red-warm-60v   | #9c3d10 | cranberry-60v | #b60d43 |
+| .text-emergency-dark          | red-warm-80    | #332d29 | cranberry-80  | #700824 |
 
 <details>
 <summary>developer stuff *</summary>
