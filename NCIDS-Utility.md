@@ -42,27 +42,27 @@
 | Class name                   | USWDS default  |   hex   | NCIDS change  |   hex   |
 | :--------------------------- | :------------- | :-----: | :------------ | :-----: |
 | $theme-color-error-family    | red-warm       |         | cranberry     |         |
-| $theme-color-error-light     | cranberry-40   | #d66e8a | cranberry-30v | #f27da2 |
-| $theme-color-error-lighter   | cranberry-20   | #f1c5d2 | cranberry-10v | #ffdbe7 |
-| $theme-color-error           | cranberry-60   | #bb0e3d | cranberry-50v | #e41154 |
+| $theme-color-error-lighter   | red-warm-10v   | #f1c5d2 | cranberry-10v | #ffdbe7 |
+| $theme-color-error-light     | red-warm-30    | #d66e8a | cranberry-30v | #f27da2 |
+| $theme-color-error           | red-warm-50v   | #bb0e3d | cranberry-50v | #e41154 |
 | $theme-color-error-dark      | red-60v        | #b50909 | cranberry-60v | #b60d43 |
 | $theme-color-error-darker    | red-70         | #6f3331 | cranberry-70  | #950b30 |
 | $theme-color-warning-family  | gold           |         | golden        |         |
-| $theme-color-warning-light   | golden-10      | #fee685 | golden-10v    | #ffe396 |
 | $theme-color-warning-lighter | yellow-5       | #faf3d1 | golden-5      | #fdf2bf |
+| $theme-color-warning-light   | golden-10      | #fee685 | golden-10v    | #ffe396 |
 | $theme-color-warning         | golden-20      | #face00 | golden-20v    | #ffbe2e |
 | $theme-color-warning-dark    | golden-30      | #ddaa01 | golden-30v    | #e5a000 |
 | $theme-color-warning-darker  | gold-50v       | #936f38 | golden-50v    | #936f38 |
 | $theme-color-success-family  | green-cool     |         | teal          |         |
-| $theme-color-success-light   | teal-20        | #93d8dc | teal-20v      | #67e4e8 |
 | $theme-color-success-lighter | green-cool-5   | #ecf3ec | teal-5        | #dbf2f3 |
-| $theme-color-success         | teal-40        | #3c989e | teal-40v      | #42979a |
-| $theme-color-success-dark    | teal-50        | #298085 | teal-50v      | #338084 |
+| $theme-color-success-light   | green-cool-20v | #93d8dc | teal-20v      | #67e4e8 |
+| $theme-color-success         | green-cool-40v | #3c989e | teal-40v      | #42979a |
+| $theme-color-success-dark    | green-cool-50v | #298085 | teal-50v      | #338084 |
 | $theme-color-success-darker  | green-cool-60v | #216e1f | teal-60v      | #206b6f |
 | $theme-color-info-family     | cyan           |         | cerulean      |         |
-| $theme-color-info-light      | cerulean-30    | #66afd7 | cerulean-20   | #99cae4 |
 | $theme-color-info-lighter    | cyan-5         | #e7f6f8 | cerulean-10   | #d4e7f2 |
-| $theme-color-info            | cerulean-50    | #007bbd | cerulean-30v  | #51b8f0 |
+| $theme-color-info-light      | cyan-20        | #66afd7 | cerulean-20   | #99cae4 |
+| $theme-color-info            | cyan-30v       | #007bbd | cerulean-30v  | #51b8f0 |
 | $theme-color-info-dark       | cyan-40v       | #009ec1 | cerulean-40v  | #2099df |
 | $theme-color-info-darker     | blue-cool-60   | #2e6276 | cerulean-60v  | #01679d |
 | $theme-color-emergency       | red-warm-60v   | #9c3d10 | cranberry-60v | #b60d43 |
