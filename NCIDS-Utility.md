@@ -151,11 +151,18 @@
 <details>
 <summary><h2>Background Color</h2></summary>
 
+### Global color tokens
+
 | Class name               | USWDS default  |   hex   | NCIDS change  |   hex   |
-| :----------------------- | :------------- | :-----: | :------------ | :-----: |
+|:-------------------------|:---------------|:-------:|:--------------|:-------:|
 | .bg-transparent          | transparent    |         |               |         |
 | .bg-black                | black          |         |               |         |
 | .bg-white                | white          |         |               |         |
+
+### Basic color tokens
+
+| Class name               | USWDS default  |   hex   | NCIDS change  |   hex   |
+|:-------------------------|:---------------|:-------:|:--------------|:-------:|
 | .bg-red                  | red-50v        | #e52207 |               |         |
 | .bg-orange               | orange-40v     | #e66f0e |               |         |
 | .bg-gold                 | gold-20v       | #ffbe2e |               |         |
@@ -167,12 +174,22 @@
 | .bg-indigo               | indigo-50      | #676cc8 |               |         |
 | .bg-violet               | violet-50      | #8168b3 |               |         |
 | .bg-magenta              | magenta-50v    | #d72d79 |               |         |
+
+### Grayscale color tokens
+
+| Class name               | USWDS default  |   hex   | NCIDS change  |   hex   |
+|:-------------------------|:---------------|:-------:|:--------------|:-------:|
 | .bg-gray-5               | gray-5         | #f0f0f0 |               |         |
 | .bg-gray-10              | gray-10        | #e6e6e6 |               |         |
 | .bg-gray-30              | gray-30        | #adadad |               |         |
 | .bg-gray-50              | gray-50        | #757575 |               |         |
 | .bg-gray-70              | gray-70        | #454545 |               |         |
 | .bg-gray-90              | gray-90        | #1b1b1b |               |         |
+
+### Theme color tokens
+
+| Class name               | USWDS default  |   hex   | NCIDS change  |   hex   |
+|:-------------------------|:---------------|:-------:|:--------------|:-------:|
 | .bg-base-lightest        | gray-5         | #f0f0f0 |               |         |
 | .bg-base-lighter         | gray-cool-10   | #dfe1e2 |               |         |
 | .bg-base-light           | gray-cool-30   | #a9aeb1 |               |         |
@@ -211,6 +228,11 @@
 | .bg-accent-cool-dark     | blue-cool-40v  | #28a0cb | navy-70       | #284976 |
 | .bg-accent-cool-darker   | blue-cool-60v  | #07648d | navy-90       | #06162d |
 | .bg-accent-cool-darkest  | false          |         |               |         |
+
+### State color tokens
+
+| Class name               | USWDS default  |   hex   | NCIDS change  |   hex   |
+|:-------------------------|:---------------|:-------:|:--------------|:-------:|
 | .bg-error-lighter        | red-warm-10    | #f4e3db | cranberry-10  | #fde2ea |
 | .bg-error-light          | red-warm-30v   | #f39268 | cranberry-30v | #f27da2 |
 | .bg-error                | red-warm-50v   | #d54309 | cranberry-50v | #e41154 |
@@ -236,6 +258,7 @@
 | .bg-disabled-dark        | gray-30        | #adadad |               |         |
 | .bg-emergency            | red-warm-60v   | #9c3d10 | cranberry-60v | #b60d43 |
 | .bg-emergency-dark       | red-warm-80    | #332d29 | cranberry-80  | #700824 |
+
 
 </details>
 
