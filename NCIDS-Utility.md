@@ -283,17 +283,6 @@
 | .border-gray-90 | gray-90       | #171717 |              |     |
 | .border-black   | black         | #000000 |              |     |
 
-#### Basic Palette
-
-| Class name        | USWDS default | hex | NCIDS change |   hex   |
-| :---------------- | :------------ | :-: | :----------- | :-----: |
-| .border-teal      |               |     | teal-40      | #3c989e |
-| .border-cerulean  |               |     | cerulean-50  | #007bbd |
-| .border-cranberry |               |     | cranberry-60 | #bb0e3d |
-| .border-navy      |               |     | navy-50      | #5478ab |
-| .border-golden    |               |     | golden-20    | #face00 |
-
-
 <details>
 <summary>developer junk *</summary>
 
