@@ -348,11 +348,19 @@ $border-color-manual-values > ()
 <details>
 <summary><h2>Outline Color</h2></summary>
 
-| Class name                    | USWDS default  |   hex   | NCIDS change  |   hex   |
-|:------------------------------|:---------------|:-------:|:--------------|:-------:|
+
+### Global color tokens
+
+| Class name               | USWDS default  |   hex   | NCIDS change  |   hex   |
+|:-------------------------|:---------------|:-------:|:--------------|:-------:|
 | .outline-transparent          | transparent    |         |               |         |
 | .outline-black                | black          |         |               |         |
 | .outline-white                | white          |         |               |         |
+
+### Basic color tokens
+
+| Class name               | USWDS default  |   hex   | NCIDS change  |   hex   |
+|:-------------------------|:---------------|:-------:|:--------------|:-------:|
 | .outline-red                  | red-50v        | #e52207 |               |         |
 | .outline-orange               | orange-40v     | #e66f0e |               |         |
 | .outline-gold                 | gold-20v       | #ffbe2e |               |         |
@@ -364,12 +372,22 @@ $border-color-manual-values > ()
 | .outline-indigo               | indigo-50      | #676cc8 |               |         |
 | .outline-violet               | violet-50      | #8168b3 |               |         |
 | .outline-magenta              | magenta-50v    | #d72d79 |               |         |
+
+### Grayscale color tokens
+
+| Class name               | USWDS default  |   hex   | NCIDS change  |   hex   |
+|:-------------------------|:---------------|:-------:|:--------------|:-------:|
 | .outline-gray-5               | gray-5         | #f0f0f0 |               |         |
 | .outline-gray-10              | gray-10        | #e6e6e6 |               |         |
 | .outline-gray-30              | gray-30        | #adadad |               |         |
 | .outline-gray-50              | gray-50        | #757575 |               |         |
 | .outline-gray-70              | gray-70        | #454545 |               |         |
 | .outline-gray-90              | gray-90        | #1b1b1b |               |         |
+
+### Theme color tokens
+
+| Class name               | USWDS default  |   hex   | NCIDS change  |   hex   |
+|:-------------------------|:---------------|:-------:|:--------------|:-------:|
 | .outline-base-lightest        | gray-5         | #f0f0f0 |               |         |
 | .outline-base-lighter         | gray-cool-10   | #dfe1e2 |               |         |
 | .outline-base-light           | gray-cool-30   | #a9aeb1 |               |         |
@@ -408,6 +426,11 @@ $border-color-manual-values > ()
 | .outline-accent-cool-dark     | blue-cool-40v  | #28a0cb | navy-70       | #284976 |
 | .outline-accent-cool-darker   | blue-cool-60v  | #07648d | navy-90       | #06162d |
 | .outline-accent-cool-darkest  | false          |         |               |         |
+
+### State color tokens
+
+| Class name               | USWDS default  |   hex   | NCIDS change  |   hex   |
+|:-------------------------|:---------------|:-------:|:--------------|:-------:|
 | .outline-error-lighter        | red-warm-10    | #f4e3db | cranberry-10  | #fde2ea |
 | .outline-error-light          | red-warm-30v   | #f39268 | cranberry-30v | #f27da2 |
 | .outline-error                | red-warm-50v   | #d54309 | cranberry-50v | #e41154 |
@@ -433,6 +456,7 @@ $border-color-manual-values > ()
 | .outline-disabled-dark        | gray-30        | #adadad |               |         |
 | .outline-emergency            | red-warm-60v   | #9c3d10 | cranberry-60v | #b60d43 |
 | .outline-emergency-dark       | red-warm-80    | #332d29 | cranberry-80  | #700824 |
+
 
   <details>
   <summary>developer notes*</summary>
