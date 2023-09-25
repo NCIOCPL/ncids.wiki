@@ -174,6 +174,11 @@
 | .bg-indigo               | indigo-50      | #676cc8 |               |         |
 | .bg-violet               | violet-50      | #8168b3 |               |         |
 | .bg-magenta              | magenta-50v    | #d72d79 |               |         |
+| .text-teal               |                |         | teal-40       | #3c989e |
+| .text-cerulean           |                |         | cerulean-50   | #007bbd |
+| .text-cranberry          |                |         | cranberry-60  | #bb0e3d |
+| .text-navy               |                |         | navy-50       | #5478ab |
+| .text-golden             |                |         | golden-20     | #face00 |
 
 ### Grayscale color tokens
 
@@ -361,17 +366,22 @@ $border-color-manual-values > ()
 
 | Class name               | USWDS default  |   hex   | NCIDS change  |   hex   |
 |:-------------------------|:---------------|:-------:|:--------------|:-------:|
-| .outline-red                  | red-50v        | #e52207 |               |         |
-| .outline-orange               | orange-40v     | #e66f0e |               |         |
-| .outline-gold                 | gold-20v       | #ffbe2e |               |         |
-| .outline-yellow               | yellow-10v     | #fee685 |               |         |
-| .outline-green                | green-50v      | #538200 |               |         |
-| .outline-mint                 | mint-30v       | #008659 |               |         |
-| .outline-cyan                 | cyan-40v       | #009ec1 |               |         |
-| .outline-blue                 | blue-50v       | #0076d6 |               |         |
-| .outline-indigo               | indigo-50      | #676cc8 |               |         |
-| .outline-violet               | violet-50      | #8168b3 |               |         |
-| .outline-magenta              | magenta-50v    | #d72d79 |               |         |
+| .outline-red             | red-50v        | #e52207 |               |         |
+| .outline-orange          | orange-40v     | #e66f0e |               |         |
+| .outline-gold            | gold-20v       | #ffbe2e |               |         |
+| .outline-yellow          | yellow-10v     | #fee685 |               |         |
+| .outline-green           | green-50v      | #538200 |               |         |
+| .outline-mint            | mint-30v       | #008659 |               |         |
+| .outline-cyan            | cyan-40v       | #009ec1 |               |         |
+| .outline-blue            | blue-50v       | #0076d6 |               |         |
+| .outline-indigo          | indigo-50      | #676cc8 |               |         |
+| .outline-violet          | violet-50      | #8168b3 |               |         |
+| .outline-magenta         | magenta-50v    | #d72d79 |               |         |
+| .text-teal               |                |         | teal-40       | #3c989e |
+| .text-cerulean           |                |         | cerulean-50   | #007bbd |
+| .text-cranberry          |                |         | cranberry-60  | #bb0e3d |
+| .text-navy               |                |         | navy-50       | #5478ab |
+| .text-golden             |                |         | golden-20     | #face00 |
 
 ### Grayscale color tokens
 
