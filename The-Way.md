@@ -1,5 +1,3 @@
-# The Way
-
 This page covers our naming conventions and processes. It is the central place to hold information that is vital to working on the NCI Design System.
 
 <details>
