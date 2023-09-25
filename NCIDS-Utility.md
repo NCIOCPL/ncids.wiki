@@ -145,6 +145,31 @@
 | .text-navy      |               |         | navy-50      | #5478ab |
 | .text-golden    |               |         | golden-20    | #face00 |
 
+<details>
+<summary>developer stuff *</summary>
+
+```scss
+$tokens-color-global: (
+  "transparent": transparent,
+  "black": black,
+  "white": white,
+);
+
+
+get-palettes($color-palettes) > ()
+
+get-palettes($global-color-palettes) > "palette-color-default":
+    map-collect(
+      $tokens-color-basic,
+      $tokens-color-grayscale,
+      $tokens-color-theme,
+      $tokens-color-state
+    )
+
+
+$color-manual-values > ()
+```
+</details>
 
 </details>
 
