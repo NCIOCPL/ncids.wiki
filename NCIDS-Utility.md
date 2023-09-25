@@ -293,6 +293,32 @@
 | .border-navy      |               |     | navy-50      | #5478ab |
 | .border-golden    |               |     | golden-20    | #face00 |
 
+
+<details>
+<summary>developer junk *</summary>
+
+```
+$tokens-color-global: (
+  "transparent": transparent,
+  "black": black,
+  "white": white,
+)
+
+get-palettes($border-color-palettes) > ()
+
+get-palettes($global-color-palettes) > "palette-color-default":
+    map-collect(
+      $tokens-color-basic,
+      $tokens-color-grayscale,
+      $tokens-color-theme,
+      $tokens-color-state
+    )
+
+$border-color-manual-values > ()
+```
+
+</details>
+
 </details>
 
 <details>
