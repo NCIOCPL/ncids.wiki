@@ -126,13 +126,25 @@
 
 #### Basic Palette
 
-| Class name      | USWDS default | hex | NCIDS change |   hex   |
-| :-------------- | :------------ | :-: | :----------- | :-----: |
-| .text-teal      |               |     | teal-40      | #3c989e |
-| .text-cerulean  |               |     | cerulean-50  | #007bbd |
-| .text-cranberry |               |     | cranberry-60 | #bb0e3d |
-| .text-navy      |               |     | navy-50      | #5478ab |
-| .text-golden    |               |     | golden-20    | #face00 |
+| Class name      | USWDS default |   hex   | NCIDS change |   hex   |
+| :-------------- | :------------ | :-----: | :----------- | :-----: |
+| .text-red       | red-50v       | #e52207 |              |         |
+| .text-orange    | orange-40     | #e66f0e |              |         |
+| .text-gold      | gold-20       | #ffbe2e |              |         |
+| .text-yellow    | yellow-10     | #fee685 |              |         |
+| .text-green     | green-50      | #538200 |              |         |
+| .text-mint      | mint-30       | #04c585 |              |         |
+| .text-cyan      | cyan-40       | #009ec1 |              |         |
+| .text-blue      | blue-50       | #0076d6 |              |         |
+| .text-indigo    | indigo-50     | #676cc8 |              |         |
+| .text-violet    | violet-50     | #8168b3 |              |         |
+| .text-magenta   | magenta-50    | #d72d79 |              |         |
+| .text-teal      |               |         | teal-40      | #3c989e |
+| .text-cerulean  |               |         | cerulean-50  | #007bbd |
+| .text-cranberry |               |         | cranberry-60 | #bb0e3d |
+| .text-navy      |               |         | navy-50      | #5478ab |
+| .text-golden    |               |         | golden-20    | #face00 |
+
 
 </details>
 
