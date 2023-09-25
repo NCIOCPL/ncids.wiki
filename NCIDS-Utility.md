@@ -1,11 +1,11 @@
 <details>
 <summary><h2>Theme Color</h2></summary>
 
-#### Theme Palette
-
+### Theme Palette
 
 | Color                             | USWDS         |         | NCIDS        |         |
 | :-------------------------------- | :------------ | :-----: | :----------- | :-----: |
+| $theme-color-primary-family       | blue          |         | cerulean     |         |
 | $theme-color-primary-lightest     | false         |         |              |         |
 | $theme-color-primary-lighter      | blue-10       | #d9e8f6 | cerulean-20  | #99cae4 |
 | $theme-color-primary-light        | blue-30       | #73b3e7 | cerulean-40  | #3395ca |
@@ -14,6 +14,7 @@
 | $theme-color-primary-dark         | blue-warm-70v | #1a4480 | cerulean-70  | #004e7a |
 | $theme-color-primary-darker       | blue-warm-80v | #162e51 | cerulean-80  | #003a57 |
 | $theme-color-primary-darkest      | false         |         |              |         |
+| $theme-color-secondary-family     | red           |         | teal         |         |
 | $theme-color-secondary-lightest   | false         |         |              |         |
 | $theme-color-secondary-lighter    | red-cool-10   | #f3e1e4 | teal-10      | #beebee |
 | $theme-color-secondary-light      | red-30        | #f2938c | teal-30      | #4bbfc6 |
@@ -22,6 +23,7 @@
 | $theme-color-secondary-dark       | red-60v       | #b50909 | teal-70      | #1e4c4f |
 | $theme-color-secondary-darker     | red-70v       | #8b0a03 | teal-80      | #17373a |
 | $theme-color-secondary-darkest    | false         |         |              |         |
+| $theme-color-accent-warm-family   | orange        |         | golden       |         |
 | $theme-color-accent-warm-lightest | false         |         |              |         |
 | $theme-color-accent-warm-lighter  | orange-10     | #f2e4d4 | golden-5     | #fdf2bf |
 | $theme-color-accent-warm-light    | orange-20v    | #ffbc78 | golden-10    | #fee685 |
@@ -29,6 +31,7 @@
 | $theme-color-accent-warm-dark     | orange-50v    | #c05600 | golden-30    | #ddaa01 |
 | $theme-color-accent-warm-darker   | orange-60     | #775540 | golden-40    | #b38c00 |
 | $theme-color-accent-warm-darkest  | false         |         |              |         |
+| $theme-color-accent-cool-family   | bool-cool     |         | navy         |         |
 | $theme-color-accent-cool-lightest | false         |         |              |         |
 | $theme-color-accent-cool-lighter  | blue-cool-5v  | #e1f3f8 | navy-10      | #d7e5f4 |
 | $theme-color-accent-cool-light    | blue-cool-20v | #97d4ea | navy-30      | #92a9c8 |
@@ -37,7 +40,7 @@
 | $theme-color-accent-cool-darker   | blue-cool-60v | #07648d | navy-90      | #06162d |
 | $theme-color-accent-cool-darkest  | false         |         |              |         |
 
-#### State/Info Palette
+### State/Info Palette
 
 | Class name                   | USWDS default  |   hex   | NCIDS change  |   hex   |
 | :--------------------------- | :------------- | :-----: | :------------ | :-----: |
