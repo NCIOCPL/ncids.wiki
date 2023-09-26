@@ -92,6 +92,19 @@
 | $theme-link-hover-color          | primary-dark   | #1a4480 | cerulean-70   | #004971 |
 | $theme-link-active-color         | primary-darker | #162e51 | cerulean-80   | #00314b |
 
+### Spacing settings
+
+| Sass variable                    | USWDS default  | NCIDS change   | 
+|:---------------------------------|:---------------|:---------------|
+| $theme-grid-container-max-width  | desktop        | widescreen     |
+
+### Typography settings
+
+| Sass variable                    | USWDS default   | NCIDS change   | 
+|:---------------------------------|:----------------|:---------------|
+| $theme-font-type-sans            | source-sans-pro | open-sans      |
+| $theme-font-type-serif           | merriweather    | poppins        |
+
 ## Text Color
 
 ### Global color tokens
