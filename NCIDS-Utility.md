@@ -72,7 +72,15 @@
 | $theme-color-disabled-dark       | gray-30        | #adadad |               |         |
 | $theme-color-emergency           | red-warm-60v   | #9c3d10 | cranberry-60v | #b60d43 |
 | $theme-color-emergency-dark      | red-warm-80    | #332d29 | cranberry-80  | #700824 |
+
+### Link color tokens
+
+| Sass variable                    | USWDS default  |   hex   | NCIDS change  |   hex   |
+|:---------------------------------|:---------------|:-------:|:--------------|:-------:|
 | $theme-link-color                | primary        | #007bbd | cerulean-60v  | #01679d |
+| $theme-link-visited-color        | violet-70v     | #54278f |               |         |
+| $theme-link-hover-color          | primary-dark   | #1a4480 | cerulean-70   | #004971 |
+| $theme-link-active-color         | primary-darker | #162e51 | cerulean-80   | #00314b |
 
 ## Text Color
 
