@@ -104,6 +104,15 @@
 |:---------------------------------|:----------------|:---------------|
 | $theme-font-type-sans            | source-sans-pro | open-sans      |
 | $theme-font-type-serif           | merriweather    | poppins        |
+| $theme-type-scale-3xs            | 2               |                |
+| $theme-type-scale-2xs            | 3               |                |
+| $theme-type-scale-xs             | 4               | 5              |
+| $theme-type-scale-sm             | 5               | 7              |
+| $theme-type-scale-md             | 6               |                |
+| $theme-type-scale-lg             | 9               |                |
+| $theme-type-scale-xl             | 12              | 10             |
+| $theme-type-scale-2xl            | 14              | 11             |
+| $theme-type-scale-3xl            | 15              | 12             |
 
 ## Text Color
 
