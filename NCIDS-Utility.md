@@ -114,6 +114,51 @@
 | $theme-type-scale-2xl            | 14              | 11             |
 | $theme-type-scale-3xl            | 15              | 12             |
 
+<details>
+<summary>developer junk *</summary>
+
+```
+$theme-body-font-sizes: (
+  "xs": $theme-type-scale-xs,
+  "sm": $theme-type-scale-sm,
+  "md": $theme-type-scale-md,
+  "lg": $theme-type-scale-lg,
+  "xl": $theme-type-scale-xl,
+  "2xl": $theme-type-scale-2xl,
+  "3xl": $theme-type-scale-3xl,
+);
+
+$type-scale: font-size($theme-icon-list-font-family, $theme-body-font-size);
+
+$this-system-token: if(
+  map.has-key($theme-body-font-sizes, $theme-body-font-size),
+  map.get($theme-body-font-sizes, $theme-body-font-size),
+  $theme-body-font-size
+);
+
+$this-icon-size-px: map.get($system-type-scale, $this-system-token);
+$icon-size: px-to-rem($this-icon-size-px);
+
+$project-type-scale: (
+  "3xs": system-type-scale(settings.$theme-type-scale-3xs),
+  "2xs": system-type-scale(settings.$theme-type-scale-2xs),
+  "xs": system-type-scale(settings.$theme-type-scale-xs),
+  "sm": system-type-scale(settings.$theme-type-scale-sm),
+  "md": system-type-scale(settings.$theme-type-scale-md),
+  "lg": system-type-scale(settings.$theme-type-scale-lg),
+  "xl": system-type-scale(settings.$theme-type-scale-xl),
+  "2xl": system-type-scale(settings.$theme-type-scale-2xl),
+  "3xl": system-type-scale(settings.$theme-type-scale-3xl),
+);
+
+$all-type-scale: general.map-collect($system-type-scale, $project-type-scale);
+```
+
+
+
+</details>
+
+
 ## Text Color
 
 ### Global color tokens
