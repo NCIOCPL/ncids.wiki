@@ -143,9 +143,7 @@ Theme font size values are not currently changed from USWDS. These are added wit
 `$theme-small-font-size: "2xs" !default;` exists in the settings file, but not currently attached to any code; therefore, is excluded in this list.
 
 ```
-
-
-
+</details>
 </details>
 
 
