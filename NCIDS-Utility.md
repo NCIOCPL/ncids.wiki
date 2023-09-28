@@ -151,13 +151,27 @@ Theme font size values are not currently changed from USWDS. These are added wit
 | $theme-body-font-size            | sm              | xs             |
 | $theme-body-line-height          | 5               |                |
 
-#### measure
+#### Lead text
+
+| Sass variable                    | USWDS default   | NCIDS change   | 
+|:---------------------------------|:----------------|:---------------|
+| $theme-lead-font-family          | heading         | body           |
+| $theme-lead-font-size            | lg              |                |
+| $theme-lead-line-height          | 6               | 4              |
+| $theme-lead-measure              | 6               |                |
+
+#### Measure
 
 | Sass variable                    | USWDS default   | NCIDS change   | 
 |:---------------------------------|:----------------|:---------------|
 | $theme-text-measure-narrow       | 1               |                |
 | $theme-text-measure              | 4               | 6              |
-| theme-text-measure-wide          | 5               | 6              |
+| $theme-text-measure-wide         | 6               |                |
+
+<details>
+<summary>Developer notes</summary>
+`$theme-text-measure` and `$theme-text-measure-wide` should not be the same. Consider changing this.
+</details
 
 #### Font weights
 
