@@ -121,7 +121,6 @@
 | $theme-type-scale-2xl            | 14              | 11             |
 | $theme-type-scale-3xl            | 15              | 12             |
 
-
 #### Heading sizes
 
 | Sass variable                    | USWDS default   | NCIDS change   | 
@@ -136,15 +135,23 @@
 | $theme-heading-line-height       | 2               |                |
 
 <details>
-<summary>**Developer notes**</summary>
+<summary>Developer notes</summary>
 
 Theme font size values are not currently changed from USWDS. These are added with the expectation they will change.
 
 `$theme-small-font-size: "2xs" !default;` exists in the settings file, but not currently attached to any code; therefore, is excluded in this list.
 
-```
 </details>
-</details>
+
+#### Font weights
+
+| Sass variable                    | USWDS default   | NCIDS change   | 
+|:---------------------------------|:----------------|:---------------|
+| $theme-font-weight-normal        | 400             |                |
+| $theme-font-weight-medium        | false           |                |
+| $theme-font-weight-semibold      | false           |                |
+| $theme-font-weight-bold          | 700             | 600            |
+| $theme-font-weight-heavy         | false           |                |
 
 
 ## Text Color
