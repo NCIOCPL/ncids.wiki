@@ -100,10 +100,17 @@
 
 ### Typography settings
 
+#### Font type families
+
 | Sass variable                    | USWDS default   | NCIDS change   | 
 |:---------------------------------|:----------------|:---------------|
 | $theme-font-type-sans            | source-sans-pro | open-sans      |
 | $theme-font-type-serif           | merriweather    | poppins        |
+
+#### Type scale tokens
+
+| Sass variable                    | USWDS default   | NCIDS change   | 
+|:---------------------------------|:----------------|:---------------|
 | $theme-type-scale-3xs            | 2               |                |
 | $theme-type-scale-2xs            | 3               |                |
 | $theme-type-scale-xs             | 4               | 5              |
@@ -114,44 +121,27 @@
 | $theme-type-scale-2xl            | 14              | 11             |
 | $theme-type-scale-3xl            | 15              | 12             |
 
+
+#### Heading sizes
+
+| Sass variable                    | USWDS default   | NCIDS change   | 
+|:---------------------------------|:----------------|:---------------|
+| $theme-display-font-size         | 3xl             |                |
+| $theme-h1-font-size              | 2xl             |                |
+| $theme-h2-font-size              | xl              |                |
+| $theme-h3-font-size              | lg              |                |
+| $theme-h4-font-size              | sm              |                |
+| $theme-h5-font-size              | xs              |                |
+| $theme-h6-font-size              | 3xs             |                |
+| $theme-heading-line-height       | 2               |                |
+
 <details>
-<summary>developer junk *</summary>
+<summary>**Developer notes**</summary>
 
-```
-$theme-body-font-sizes: (
-  "xs": $theme-type-scale-xs,
-  "sm": $theme-type-scale-sm,
-  "md": $theme-type-scale-md,
-  "lg": $theme-type-scale-lg,
-  "xl": $theme-type-scale-xl,
-  "2xl": $theme-type-scale-2xl,
-  "3xl": $theme-type-scale-3xl,
-);
+Theme font size values are not currently changed from USWDS. These are added with the expectation they will change.
 
-$type-scale: font-size($theme-icon-list-font-family, $theme-body-font-size);
+`$theme-small-font-size: "2xs" !default;` exists in the settings file, but not currently attached to any code; therefore, is excluded in this list.
 
-$this-system-token: if(
-  map.has-key($theme-body-font-sizes, $theme-body-font-size),
-  map.get($theme-body-font-sizes, $theme-body-font-size),
-  $theme-body-font-size
-);
-
-$this-icon-size-px: map.get($system-type-scale, $this-system-token);
-$icon-size: px-to-rem($this-icon-size-px);
-
-$project-type-scale: (
-  "3xs": system-type-scale(settings.$theme-type-scale-3xs),
-  "2xs": system-type-scale(settings.$theme-type-scale-2xs),
-  "xs": system-type-scale(settings.$theme-type-scale-xs),
-  "sm": system-type-scale(settings.$theme-type-scale-sm),
-  "md": system-type-scale(settings.$theme-type-scale-md),
-  "lg": system-type-scale(settings.$theme-type-scale-lg),
-  "xl": system-type-scale(settings.$theme-type-scale-xl),
-  "2xl": system-type-scale(settings.$theme-type-scale-2xl),
-  "3xl": system-type-scale(settings.$theme-type-scale-3xl),
-);
-
-$all-type-scale: general.map-collect($system-type-scale, $project-type-scale);
 ```
 
 
