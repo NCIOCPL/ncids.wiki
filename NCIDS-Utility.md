@@ -143,6 +143,22 @@ Theme font size values are not currently changed from USWDS. These are added wit
 
 </details>
 
+#### Body sizes
+
+| Sass variable                    | USWDS default   | NCIDS change   | 
+|:---------------------------------|:----------------|:---------------|
+| $theme-body-font-family          | body            |                |
+| $theme-body-font-size            | sm              | xs             |
+| $theme-body-line-height          | 5               |                |
+
+#### measure
+
+| Sass variable                    | USWDS default   | NCIDS change   | 
+|:---------------------------------|:----------------|:---------------|
+| $theme-text-measure-narrow       | 1               |                |
+| $theme-text-measure              | 4               | 6              |
+| theme-text-measure-wide          | 5               | 6              |
+
 #### Font weights
 
 | Sass variable                    | USWDS default   | NCIDS change   | 
