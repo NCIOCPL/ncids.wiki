@@ -198,22 +198,11 @@ Theme font size values are not currently changed from USWDS. These are added wit
 
 | Class name                    | USWDS default  |   hex   | NCIDS change  |   hex   |
 |:------------------------------|:---------------|:-------:|:--------------|:-------:|
-| .text-red                     | red-50v        | #e52207 |               |         |
-| .text-orange                  | orange-40v     | #e66f0e |               |         |
-| .text-gold                    | gold-20v       | #ffbe2e |               |         |
-| .text-yellow                  | yellow-10v     | #fee685 |               |         |
-| .text-green                   | green-50v      | #538200 |               |         |
-| .text-mint                    | mint-30v       | #008659 |               |         |
-| .text-cyan                    | cyan-40v       | #009ec1 |               |         |
-| .text-blue                    | blue-50v       | #0076d6 |               |         |
-| .text-indigo                  | indigo-50      | #676cc8 |               |         |
-| .text-violet                  | violet-50      | #8168b3 |               |         |
-| .text-magenta                 | magenta-50v    | #d72d79 |               |         |
-| .text-teal                    |                |         | teal-50v      | #338084 |
-| .text-cerulean                |                |         | cerulean-50v  | #067cbc |
-| .text-cranberry               |                |         | cranberry-50v | #e41154 |
-| .text-navy                    |                |         | navy-50v      | #4177c3 |
-| .text-golden                  |                |         | golden-50v    | #936f38 |
+| .text-teal                    |                |         | teal-50       | #298085 |
+| .text-cerulean                |                |         | cerulean-50   | #007bbd |
+| .text-cranberry               |                |         | cranberry-60  | #bb0e3d |
+| .text-navy                    |                |         | navy-80       | #14315c |
+| .text-golden                  |                |         | golden-50     | #936f38 |
 
 ### Grayscale color tokens
 
@@ -313,22 +302,11 @@ Theme font size values are not currently changed from USWDS. These are added wit
 
 | Class name                    | USWDS default  |   hex   | NCIDS change  |   hex   |
 |:------------------------------|:---------------|:-------:|:--------------|:-------:|
-| .bg-red                       | red-50v        | #e52207 |               |         |
-| .bg-orange                    | orange-40v     | #e66f0e |               |         |
-| .bg-gold                      | gold-20v       | #ffbe2e |               |         |
-| .bg-yellow                    | yellow-10v     | #fee685 |               |         |
-| .bg-green                     | green-50v      | #538200 |               |         |
-| .bg-mint                      | mint-30v       | #008659 |               |         |
-| .bg-cyan                      | cyan-40v       | #009ec1 |               |         |
-| .bg-blue                      | blue-50v       | #0076d6 |               |         |
-| .bg-indigo                    | indigo-50      | #676cc8 |               |         |
-| .bg-violet                    | violet-50      | #8168b3 |               |         |
-| .bg-magenta                   | magenta-50v    | #d72d79 |               |         |
-| .bg-teal                      |                |         | teal-50v      | #338084 |
-| .bg-cerulean                  |                |         | cerulean-50v  | #067cbc |
-| .bg-cranberry                 |                |         | cranberry-50v | #e41154 |
-| .bg-navy                      |                |         | navy-50v      | #4177c3 |
-| .bg-golden                    |                |         | golden-50v    | #936f38 |
+| .bg-teal                      |                |         | teal-50       | #298085 |
+| .bg-cerulean                  |                |         | cerulean-50   | #007bbd |
+| .bg-cranberry                 |                |         | cranberry-60  | #bb0e3d |
+| .bg-navy                      |                |         | navy-80       | #14315c |
+| .bg-golden                    |                |         | golden-50     | #936f38 |
 
 ### Grayscale color tokens
 
@@ -428,22 +406,11 @@ Theme font size values are not currently changed from USWDS. These are added wit
 
 | Class name                   | USWDS default  |   hex   | NCIDS change  |   hex   |
 |:-----------------------------|:---------------|:-------:|:--------------|:-------:|
-| .border-red                  | red-50v        | #e52207 |               |         |
-| .border-orange               | orange-40v     | #e66f0e |               |         |
-| .border-gold                 | gold-20v       | #ffbe2e |               |         |
-| .border-yellow               | yellow-10v     | #fee685 |               |         |
-| .border-green                | green-50v      | #538200 |               |         |
-| .border-mint                 | mint-30v       | #008659 |               |         |
-| .border-cyan                 | cyan-40v       | #009ec1 |               |         |
-| .border-blue                 | blue-50v       | #0076d6 |               |         |
-| .border-indigo               | indigo-50      | #676cc8 |               |         |
-| .border-violet               | violet-50      | #8168b3 |               |         |
-| .border-magenta              | magenta-50v    | #d72d79 |               |         |
-| .border-teal                 |                |         | teal-50v      | #338084 |
-| .border-cerulean             |                |         | cerulean-50v  | #067cbc |
-| .border-cranberry            |                |         | cranberry-50v | #e41154 |
-| .border-navy                 |                |         | navy-50v      | #4177c3 |
-| .border-golden               |                |         | golden-50v    | #936f38 |
+| .border-teal                 |                |         | teal-50       | #298085 |
+| .border-cerulean             |                |         | cerulean-50   | #007bbd |
+| .border-cranberry            |                |         | cranberry-60  | #bb0e3d |
+| .border-navy                 |                |         | navy-80       | #14315c |
+| .border-golden               |                |         | golden-50     | #936f38 |
 
 ### Grayscale color tokens
 
@@ -543,22 +510,11 @@ Theme font size values are not currently changed from USWDS. These are added wit
 
 | Class name                   | USWDS default  |   hex   | NCIDS change  |   hex   |
 |:-----------------------------|:---------------|:-------:|:--------------|:-------:|
-| .outline-red                 | red-50v        | #e52207 |               |         |
-| .outline-orange              | orange-40v     | #e66f0e |               |         |
-| .outline-gold                | gold-20v       | #ffbe2e |               |         |
-| .outline-yellow              | yellow-10v     | #fee685 |               |         |
-| .outline-green               | green-50v      | #538200 |               |         |
-| .outline-mint                | mint-30v       | #008659 |               |         |
-| .outline-cyan                | cyan-40v       | #009ec1 |               |         |
-| .outline-blue                | blue-50v       | #0076d6 |               |         |
-| .outline-indigo              | indigo-50      | #676cc8 |               |         |
-| .outline-violet              | violet-50      | #8168b3 |               |         |
-| .outline-magenta             | magenta-50v    | #d72d79 |               |         |
-| .outline-teal                |                |         | teal-50v      | #338084 |
-| .outline-cerulean            |                |         | cerulean-50v  | #067cbc |
-| .outline-cranberry           |                |         | cranberry-50v | #e41154 |
-| .outline-navy                |                |         | navy-50v      | #4177c3 |
-| .outline-golden              |                |         | golden-50v    | #936f38 |
+| .outline-teal                |                |         | teal-50       | #298085 |
+| .outline-cerulean            |                |         | cerulean-50   | #007bbd |
+| .outline-cranberry           |                |         | cranberry-60  | #bb0e3d |
+| .outline-navy                |                |         | navy-80       | #14315c |
+| .outline-golden              |                |         | golden-50     | #936f38 |
 
 ### Grayscale color tokens
 
