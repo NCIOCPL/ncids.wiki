@@ -202,7 +202,7 @@ Theme font size values are not currently changed from USWDS. These are added wit
 | .text-cerulean                |                |         | cerulean-50   | #007bbd |
 | .text-cranberry               |                |         | cranberry-60  | #bb0e3d |
 | .text-navy                    |                |         | navy-80       | #14315c |
-| .text-golden                  |                |         | golden-50     | #936f38 |
+| .text-golden                  |                |         | golden-50     | #947100 |
 
 ### Grayscale color tokens
 
@@ -306,7 +306,7 @@ Theme font size values are not currently changed from USWDS. These are added wit
 | .bg-cerulean                  |                |         | cerulean-50   | #007bbd |
 | .bg-cranberry                 |                |         | cranberry-60  | #bb0e3d |
 | .bg-navy                      |                |         | navy-80       | #14315c |
-| .bg-golden                    |                |         | golden-50     | #936f38 |
+| .bg-golden                    |                |         | golden-50     | #947100 |
 
 ### Grayscale color tokens
 
@@ -410,7 +410,7 @@ Theme font size values are not currently changed from USWDS. These are added wit
 | .border-cerulean             |                |         | cerulean-50   | #007bbd |
 | .border-cranberry            |                |         | cranberry-60  | #bb0e3d |
 | .border-navy                 |                |         | navy-80       | #14315c |
-| .border-golden               |                |         | golden-50     | #936f38 |
+| .border-golden               |                |         | golden-50     | #947100 |
 
 ### Grayscale color tokens
 
@@ -514,7 +514,7 @@ Theme font size values are not currently changed from USWDS. These are added wit
 | .outline-cerulean            |                |         | cerulean-50   | #007bbd |
 | .outline-cranberry           |                |         | cranberry-60  | #bb0e3d |
 | .outline-navy                |                |         | navy-80       | #14315c |
-| .outline-golden              |                |         | golden-50     | #936f38 |
+| .outline-golden              |                |         | golden-50     | #947100 |
 
 ### Grayscale color tokens
 
