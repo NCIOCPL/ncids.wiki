@@ -54,4 +54,6 @@
 
 ```npx lerna bootstrap -- --frozen-lockfile```
 
-Now you can start editing and doing work on NCIDS.
+Now you can start editing and doing work on NCIDS. 
+
+- ***Note*** your first push to a repo might ask you to visit a SSO page for NCIDS/CBIIT - copy the url from the terminal window and paste into a browser.
