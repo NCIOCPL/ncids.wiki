@@ -1,5 +1,3 @@
-# Getting Started for Developers
-
 ## Phase 1: Install
 
 ### Step 1: Install Brew 
