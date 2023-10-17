@@ -44,7 +44,7 @@
 
 ### Checkout NCIDS from github
 
-```https://github.com/NCIOCPL/ncids.git```
+```git clone https://github.com/NCIOCPL/ncids.git```
 
 ### Use current node version in repo
 
