@@ -14,8 +14,6 @@
 
 ### Step 4: Install Yarn
 
-Yarn is one of the main JavaScript package managers for the Node.jsruntime environment. Yarn constraints allow users to enforce rules for their dependencies or manifest fields across scoped workspaces.
-
 ```brew install yarn```
 
 ### Step 5: Install Lerna
