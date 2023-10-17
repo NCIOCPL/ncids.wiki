@@ -46,6 +46,10 @@
 
 ```git clone https://github.com/NCIOCPL/ncids.git```
 
+- now go into the directory
+
+```cd ncids/```
+
 ### Use current node version in repo
 
 ```nvm use```
