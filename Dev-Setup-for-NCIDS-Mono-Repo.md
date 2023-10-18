@@ -1,28 +1,24 @@
 ## Phase 1: Install
 
-### Step 1: Install Brew 
+### Step 1: Install NVM
 
-```/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"```
+```npm install nvm```
 
-### Step 2: Install NVM
-
-```brew install nvm```
-
-### Step 3: Install Node (proper version currently lts/hydrogen)
+### Step 2: Install Node (proper version currently lts/hydrogen)
 
 ```nvm install lts/hydrogen```
 
-### Step 4: Install Yarn
+### Step 3: Install Yarn
 
-```brew install yarn```
+```npm install yarn```
 
-### Step 5: Install Lerna
+### Step 4: Install Lerna
 
 ```npm install -g lerna@6.6.2```
 
-### Step 6: Install brew gh
+### Step 5: Install gh
 
-```brew install gh```
+```npm install gh```
 
 ## Phase 2: Authenticating to the NCIDS npm registry
 
