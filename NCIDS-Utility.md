@@ -129,9 +129,9 @@
 | $theme-h1-font-size              | 2xl             |                |
 | $theme-h2-font-size              | xl              |                |
 | $theme-h3-font-size              | lg              |                |
-| $theme-h4-font-size              | sm              |                |
-| $theme-h5-font-size              | xs              |                |
-| $theme-h6-font-size              | 3xs             |                |
+| $theme-h4-font-size              | sm              | md             |
+| $theme-h5-font-size              | xs              | sm             |
+| $theme-h6-font-size              | 3xs             | xs             |
 | $theme-heading-line-height       | 2               |                |
 
 <details>
