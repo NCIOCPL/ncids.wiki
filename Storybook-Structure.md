@@ -30,6 +30,23 @@
 </details>
 
 <details>
+  <summary><h3>Collections</h3></summary>
+
+* Default
+  * Example (no media or calendar)
+  * Example with media
+  * Example with calendar
+* Variants
+  * Condensed
+* ~Modifers~
+* Test Cases
+  * USWDS Default
+  * USWDS Fancy
+  * USWDS Media
+  * USWDS Only Headers
+</details>
+
+<details>
   <summary><h3>nci-cta-strip</h3></summary>
 
 * [Default](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-cta-strip--default)
