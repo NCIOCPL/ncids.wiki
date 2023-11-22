@@ -30,7 +30,7 @@
 </details>
 
 <details>
-  <summary><h3>Collections</h3></summary>
+  <summary><h3>Collection</h3></summary>
 
 * Default
   * Example (no media or calendar)
