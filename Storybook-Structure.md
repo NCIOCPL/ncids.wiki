@@ -173,38 +173,34 @@ We need to figure out what to do about this. It is not exactly a standalone comp
 <details>
   <summary><h3>Button</h3></summary>
 
-* [Default (Primary Color)](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--button)
-* ~Variants~
-* Modifers
-  * Color
-    * [Secondary](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--secondary)
-    * [Accent Cool](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--accent-cool)
-    * [Accent Warm](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--accent-warm)
-    * [Base](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--base)
-  * Size
-    * [Big](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--big)
-    * [NCI Small](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--nci-small)
-      * This needs to be updated to not make it green
+* Default (Filled)
+  * [Primary)](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--button)
+  * [Secondary](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--secondary)
+  * [Accent Cool](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--accent-cool)
+  * [Accent Warm](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--accent-warm)
+  * [Base](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--base)
+* Variants
   * Outline
     * [Outline (Primary Color)](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--outline)
     * [Outline, Secondary](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--outline-secondary)
     * [Outline, Inverse](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--outline-inverse)
       * This needs to be updated to have a black background
-  * [Unstyled modifier](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--unstyled)
+  * [Unstyled](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--unstyled)
+* Modifers
+  * Size
+    * [Big](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--big)
+    * [NCI Small](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--nci-small)
+      * This needs to be updated to not make it green
   * Full-width
   * Icon
-    * Icon left
-    * Icon right
+    * Icon, left
+    * Icon, right
     * Icon-only
 * Test Cases
   * Button element
   * Anchor element
-  * Color modifiers + other modifiers
-  * Size modifiers + other modifiers
-  * Outline modifiers + other modifiers
-  * Unstyled modifiers + other modifiers
-  * Full-width modifier + other modifiers
-  * Icon modifiers + other modifiers
+  * Outline + modifiers
+  * Unstyled + modifiers
 </details>
 
 <details>
