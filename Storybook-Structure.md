@@ -171,27 +171,40 @@ We need to figure out what to do about this. It is not exactly a standalone comp
 </details>
 
 <details>
-  <summary><h3>usa-button</h3></summary>
+  <summary><h3>Button</h3></summary>
 
 * [Default (Primary Color)](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--button)
-* Color modifiers
-  * [Secondary](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--secondary)
-  * [Accent Cool](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--accent-cool)
-  * [Accent Warm](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--accent-warm)
-  * [Base](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--base)
-  * [NCI Small](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--nci-small)
-    * Yep, this is this silly. Our small size forces a color. We should consider this a bug.
-* Sizes modifiers
-  * [Big](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--big)
-    * This can be combined with any color, outline, or unstyled modifier. Don't know if we want to show all here. (Or test all)
-* Outline modifiers - These are only applicable with a small set of other modifiers
-  * [Outline (Primary Color)](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--outline)
-  * [Outline, Secondary](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--outline-secondary)
-  * [Outline, Inverse](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--outline-inverse)
-    * This needs to be updated to have a black background
-* [Unstyled modifier](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--unstyled)
-* Test cases
-    * Add test cases for usa-button as a button and usa-button as an anchor
+* ~Variants~
+* Modifers
+  * Color
+    * [Secondary](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--secondary)
+    * [Accent Cool](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--accent-cool)
+    * [Accent Warm](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--accent-warm)
+    * [Base](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--base)
+  * Size
+    * [Big](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--big)
+    * [NCI Small](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--nci-small)
+      * This needs to be updated to not make it green
+  * Outline
+    * [Outline (Primary Color)](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--outline)
+    * [Outline, Secondary](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--outline-secondary)
+    * [Outline, Inverse](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--outline-inverse)
+      * This needs to be updated to have a black background
+  * [Unstyled modifier](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--unstyled)
+  * Full-width
+  * Icon
+    * Icon left
+    * Icon right
+    * Icon-only
+* Test Cases
+  * Button element
+  * Anchor element
+  * Color modifiers + other modifiers
+  * Size modifiers + other modifiers
+  * Outline modifiers + other modifiers
+  * Unstyled modifiers + other modifiers
+  * Full-width modifier + other modifiers
+  * Icon modifiers + other modifiers
 </details>
 
 <details>
