@@ -181,7 +181,7 @@ We need to figure out what to do about this. It is not exactly a standalone comp
   * [Base](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--base)
 * Variants
   * Outline
-    * [Outline (Primary Color)](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--outline)
+    * [Outline, Primary](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--outline)
     * [Outline, Secondary](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--outline-secondary)
     * [Outline, Inverse](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--outline-inverse)
       * This needs to be updated to have a black background
