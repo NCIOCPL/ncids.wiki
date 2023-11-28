@@ -174,7 +174,7 @@ We need to figure out what to do about this. It is not exactly a standalone comp
   <summary><h3>Button</h3></summary>
 
 * Default (Filled)
-  * [Primary)](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--button)
+  * [Primary](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--button)
   * [Secondary](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--secondary)
   * [Accent Cool](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--accent-cool)
   * [Accent Warm](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--accent-warm)
