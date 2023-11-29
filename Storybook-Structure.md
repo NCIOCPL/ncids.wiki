@@ -195,7 +195,6 @@ We need to figure out what to do about this. It is not exactly a standalone comp
   * Icon
     * Icon, left
     * Icon, right
-    * Icon-only
 * Test Cases
   * Button element
   * Anchor element
