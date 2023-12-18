@@ -69,11 +69,11 @@ From ncids root:
 
 3. Publish package
     ```console
-    lerna publish --force-publish --no-push --yes from-package
+    lerna publish --dist-tag beta --force-publish --no-push --yes from-package
     ```
     > NOTE: This will update the package.json files everywhere. Try not to commit those changes - we don't want a bunch of commits littering our history just for beta version bumps.
-
-4. When publishing is complete, updated packages will be available at https://github.com/orgs/NCIOCPL/packages?tab=packages&q=ncids
+4. Commit the files temporarily. DO NOT PUSH.
+3. When publishing is complete, updated packages will be available at https://github.com/orgs/NCIOCPL/packages?tab=packages&q=ncids
 
 ### Publishing for Prod Release
 #### Publishing Steps for Prod Release
