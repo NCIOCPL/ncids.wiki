@@ -64,8 +64,9 @@ A mega menu adapter is a class that implements the MegaMenuAdapter interface. Th
 ### Adapter Methods
 | Property | Description |
 | -------- | ----------- |
-| **useUrlForNavigationId** | This defines what should be passed to the adapter for fetching menus. If this is `true` then the HREF of the navigation link will be provided to the adapter. If this is `false` then the header will use the `data-menu-id` attribute of the navigation link instead. It is helpful to use an ID if you have some dynamic system which only allows you to fetch menu information by ID instead of a path. |
+| **useUrlForNavigationId** | **_DEPRECATED_** This defines what should be passed to the adapter for fetching menus. If this is `true` then the HREF of the navigation link will be provided to the adapter. If this is `false` then the header will use the `data-menu-id` attribute of the navigation link instead. It is helpful to use an ID if you have some dynamic system which only allows you to fetch menu information by ID instead of a path. |
 | **getMegaMenuContent** | This method gets the megamenu contents (as an HtmlElement) for the given id or URL. |
+
 
 ### Sequence of Events for a Mega Menu Adapter
 [[/Technical/JS/component-designs/diagrams/megamenu-sequence.svg|Sequence Diagram for Megamenu Fetching | width=250]]
