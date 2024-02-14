@@ -134,6 +134,11 @@ Example: (optional)
 * MDN the legend element: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/legend
 * USWDS on the legend component: undocumented component
 
+
+### Modifiers
+
+The large legend sets the text to the `xl` size token.
+
 ### Guidance
 
 * Fieldsets are not required to be used in forms. However, if a fieldset is used, a single legend must be present.
@@ -169,6 +174,10 @@ Example: (optional)
 * Not an HTML element
 * USWDS on the from group component: undocumented component
 
+### Modifiers
+
+The error form group adds a red border plus padding to the left of the form group to call attention to an input with errors. 
+
 ### Guidance
 
 * All form controls must be wrapped in this component for to ensure correct default and error styling.
@@ -188,6 +197,12 @@ Example: (optional)
 
 * MDN the label element: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/label
 * USWDS on the label component: undocumented component
+
+### Modifiers
+
+The error label bolds the label text to call attention to an input with errors. 
+
+The required label sets the label text to the error color token to call attention to a required field (for sighted users).
 
 ### Guidance
 
@@ -244,6 +259,10 @@ Example: (optional)
 * Not an HTML element
 * USWDS on the hint component: undocumented component
 
+### Modifiers
+
+The required hint sets the hint text to the error color token to call attention to a required field (for sighted users).
+
 ### Guidance
 
 * Use hint text to highlight input restrictions or to show users the expected format.
@@ -271,6 +290,10 @@ Example: (optional)
 
 * Not an HTML element
 * USWDS on the error message component: undocumented component
+
+### Modifiers
+
+The inverse error message allows the error message to pass contrast for forms used on dark backgrounds.
 
 ### Guidance
 
