@@ -388,6 +388,17 @@ They may be used as input or button elements as long as the attribute `type="sub
 * MDN on reset input: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/reset
 * USWDS on reset button: undocumented
 
+## Form note
+
+|           | Note          |
+|-----------|-------------------|
+| Element   |                     |
+| Class     | `usa-form__note` |
+| Modifiers |  |
+
+> [!NOTE]
+> We should consider removing this from our patch. It copies *some* of the styles from the password component, but none of the functionality. And is unused by USWDS.
+
 ## Validation 
 
 https://designsystem.digital.gov/components/validation/
@@ -407,13 +418,45 @@ https://designsystem.digital.gov/components/validation/
   * Form controls
     * Form
       * Default
-        * Default state
-        * Error state
-        * Disabled state
+        * **Default state**
+        * **Error state**
+        * **Disabled state**
       * Variants
       * Modifiers
+        * **2xs**
+        * **xs**
+        * **sm, small**
+        * **md, medium**
+        * **lg**
+        * **xl**
+        * **2xl**
 
 ## Textarea
+
+## Combo box
+
+## Input group (prefixes/suffixes)
+
+### Storybook
+
+* Forms
+  * Form elements
+      * Test cases
+  * Form controls
+    * Form
+      * Default
+        * **Default state**
+        * **Error state**
+        * **Disabled state**
+      * Variants
+      * Modifiers
+        * **2xs**
+        * **xs**
+        * **sm, small**
+        * **md, medium**
+        * **lg**
+        * **xl**
+        * **2xl**
 
 ## ..
 
