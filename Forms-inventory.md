@@ -67,7 +67,7 @@ Use text descriptions. Combine red asterisks (*) with a text description at the 
 * **Use the required attribute.** Add the required attribute to your form elements to indicate that a field must be filled out before submitting the form.
 * **Mark optional fields as "optional."** Label optional fields with the word “optional” placed in parentheses.
 Example: (optional)
-* **Let users know if there is an error.** Use a message or [alert](https://designsystem.digital.gov/components/alert) to notify the user if a field that is required was not completed, and indicate which field was not completed. Additionally, include an error notification in the page title (title element) for screen readers.
+* **Let users know if there is an error.** Use a message or alert to notify the user if a field that is required was not completed, and indicate which field was not completed. Additionally, include an error notification in the page title (title element) for screen readers.
 * **Note:** One-field forms are the exception and do not need to be marked with a required label or symbol.
 
 ### Storybook
