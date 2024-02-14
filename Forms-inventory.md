@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> All guidance has been yoinked straight from USWDS and MDN.
+
 # Form structure
 
 ```html
@@ -23,12 +26,12 @@
 ```
 
 * Form
-  * Fieldset
-    * Legend
-    * Form group
-      * Label
-      * Form control
-    * Submit button
+  * Fieldset (optional)
+    * Legend (required if fieldset used)
+    * Form group (required)
+      * Label (required)
+      * Form control (required)
+    * Submit button (required)
 
 # Form elements
 
@@ -42,6 +45,10 @@
 
 * MDN the form element: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form
 * USWDS on the form component: https://designsystem.digital.gov/components/form/
+
+### Modifiers
+
+The purpose of the large form is to constrain the form and its contents. Default sets the max-width of `units("mobile")` while large increases the max-width to `units("mobile-lg")` on the `mobile-lg` breakpoint. See spacing documentation for details on those units. 
 
 ### Guidance
 
@@ -67,15 +74,15 @@ Example: (optional)
   * Form elements
     * Form
       * Default
-        * **Default state**
+        * **Default state** (See note)
       * Variants
       * Modifiers
-        * **Large form**
+        * **Large form** (See note)
       * Test cases
   * Form controls
 
 > [!NOTE]
-> Form and large form do not have stories to copy from USWDS's storybook. We may consider testing the large modifier with form pattern stories.
+> Form and large form do not have stories to copy from USWDS's storybook. We may consider testing the form and its large modifier with form pattern stories.
 
 ## Fieldset
 
@@ -91,10 +98,28 @@ Example: (optional)
 
 ### Guidance
 
+* Fieldsets are not required to be used in forms. However, if a fieldset is used, a single legend must be present.
+
 #### Accessibility guidance
-  * **Use proper markup.** Group each set of thematically related controls in a fieldset element. Use the legend element to offer a label within each one. The fieldset and legend elements make it easier for those who use screen readers to navigate the form.
-  * **Use legends.** Use a single legend for fieldset (this is required). One common use of the fieldset and legend elements is a question with radio-button options for answers. The question text and radio buttons are wrapped in a fieldset, with the question itself being inside the legend tag.
-  * **Embed multiple fieldsets and legends for more complex forms.**
+* **Use proper markup.** Group each set of thematically related controls in a fieldset element. Use the legend element to offer a label within each one. The fieldset and legend elements make it easier for those who use screen readers to navigate the form.
+* **Use legends.** Use a single legend for fieldset (this is required). One common use of the fieldset and legend elements is a question with radio-button options for answers. The question text and radio buttons are wrapped in a fieldset, with the question itself being inside the legend tag.
+* **Embed multiple fieldsets and legends for more complex forms.**
+
+### Storybook
+
+* Forms
+  * Form elements
+    * Form
+      * Default
+        * **Default state** (See note)
+        * **Disabled state** (See note)
+      * Variants
+      * Modifiers
+      * Test cases
+  * Form controls
+
+> [!NOTE]
+> Fieldset does not have stories to copy from USWDS's storybook. We may consider testing fieldset with form pattern stories. This component imports font styles and overrides browser fieldset settings. See MDN linked above for default browser styles. The disabled state forces all descendant form controls of the fieldset to be disabled. The disabled states of these form controls will be shown in the appropriate story of that form control and this may be not be needed to test.  
 
 ## Legend
 
@@ -108,6 +133,8 @@ Example: (optional)
 * USWDS on the legend component: undocumented component
 
 ### Guidance
+
+* Fieldsets are not required to be used in forms. However, if a fieldset is used, a single legend must be present.
 
 #### Accessibility guidance
 
@@ -181,6 +208,12 @@ They may be used as input or button elements as long as the attribute `type="sub
 * MDN on the button element: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/button
 * USWDS on the button component: https://designsystem.digital.gov/components/button/
 
+## Guidance
+
+* **Always set the type attribute.** Define the purpose and behavior of a button with the type attribute. The type attribute can accept three values: `submit`, `button`, and `reset`. If no type attribute is defined, the button will behave as a submit button.
+* **Use the `disabled` or `aria-disabled` attributes to turn on disabled button styles.**
+* Avoid `reset`. This behavior tends to annoy users.
+
 ### Submit
 
 ```html
@@ -231,6 +264,12 @@ They may be used as input or button elements as long as the attribute `type="sub
 
 # Form templates
 
-## ...
+Each form template has important usability and accessibility guidance from USWD:
+
+* **Address form** - https://designsystem.digital.gov/templates/form-templates/address-form/
+* **Name form** - https://designsystem.digital.gov/templates/form-templates/name-form/
+* **Password reset form** - https://designsystem.digital.gov/templates/form-templates/password-reset-form/
+* **Sign-in form** - https://designsystem.digital.gov/templates/form-templates/sign-in-form/
+ 
 
 
