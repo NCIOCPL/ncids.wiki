@@ -53,9 +53,11 @@ The purpose of the large form is to constrain the form and its contents. Default
 ### Guidance
 
 #### Accessibility guidance
-  * **Don’t control element order with CSS.** Display form controls in the same order in the HTML as they appear on screen. Don’t use CSS to rearrange the form controls. Screen readers narrate form elements in the order they appear in the HTML.
-  * **Align validation with form controls.** Visually align validation messages with the form controls so people using screen magnifiers can read them quickly.
-  * **Use simple vertical layouts.** Keep your form blocks in a vertical pattern. This approach is ideal, from an accessibility standpoint, because of limited vision that makes it hard to scan from right to left.
+* **Don’t control element order with CSS.** Display form controls in the same order in the HTML as they appear on screen. Don’t use CSS to rearrange the form controls. Screen readers narrate form elements in the order they appear in the HTML.
+* **Align validation with form controls.** Visually align validation messages with the form controls so people using screen magnifiers can read them quickly.
+* **Use simple vertical layouts.** Keep your form blocks in a vertical pattern. This approach is ideal, from an accessibility standpoint, because of limited vision that makes it hard to scan from right to left.
+* **Avoid placeholder text.** Avoid using placeholder text that appears within a text field before a user starts typing. If placeholder text is no longer visible after a user clicks into the field, users will no longer have that text available when they need to review their entries. People who have cognitive or visual disabilities have additional problems with placeholder text. Most browsers’ default rendering of placeholder text does not provide a high enough contrast ratio.
+  * Use hint or label instead.
 
 #### Identifying required fields
 
@@ -242,6 +244,10 @@ Example: (optional)
 * Not an HTML element
 * USWDS on the hint component: undocumented component
 
+### Guidance
+
+* 
+
 ### Storybook
 
 * Forms
@@ -265,6 +271,10 @@ Example: (optional)
 
 * Not an HTML element
 * USWDS on the error message component: undocumented component
+
+### Guidance
+
+* **Use hint text to highlight input restrictions or to show users the expected format.**
 
 ### Storybook
 
@@ -314,18 +324,18 @@ Example: (optional)
 
 ## Form buttons
 
-Form buttons are not components but are an important part of forms.
+Form buttons are not components, but are an important part of forms.
 
 They may be used as input or button elements as long as the attribute `type="submit"` is correctly applied.
 
 * MDN on the button element: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/button
 * USWDS on the button component: https://designsystem.digital.gov/components/button/
 
-## Guidance
+### Guidance
 
 * **Always set the type attribute.** Define the purpose and behavior of a button with the type attribute. The type attribute can accept three values: `submit`, `button`, and `reset`. If no type attribute is defined, the button will behave as a submit button.
 * **Use the `disabled` or `aria-disabled` attributes to turn on disabled button styles.**
-* Avoid `reset`. This behavior tends to annoy users.
+* **Avoid `reset`.** This behavior tends to annoy users.
 
 ### Submit
 
@@ -384,5 +394,18 @@ Each form template has important usability and accessibility guidance from USWD:
 * **Password reset form** - https://designsystem.digital.gov/templates/form-templates/password-reset-form/
 * **Sign-in form** - https://designsystem.digital.gov/templates/form-templates/sign-in-form/
  
+# Form patterns
 
+All form patterns have additional guidance from USWDS:
 
+* Create a user profile - https://designsystem.digital.gov/patterns/create-a-user-profile/
+  * Address
+  * Contact preferences
+  * Date of birth
+  * Email address
+  * Gender identity and sex
+  * Name
+  * Phone number
+  * Pronouns
+  * Social Security Number
+* Complex form - https://designsystem.digital.gov/patterns/complete-a-complex-form/
