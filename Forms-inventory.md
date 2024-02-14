@@ -246,7 +246,7 @@ Example: (optional)
 
 ### Guidance
 
-* 
+* Use hint text to highlight input restrictions or to show users the expected format.
 
 ### Storybook
 
@@ -274,7 +274,9 @@ Example: (optional)
 
 ### Guidance
 
-* **Use hint text to highlight input restrictions or to show users the expected format.**
+* Let users know if there is an error. Use a message or alert to notify the user if a field that is required was not completed, and indicate which field was not completed. Additionally, include an error notification in the page title (title element) for screen readers.
+* **Long forms.** On long forms, always include in-line validation in addition to any error messages that appear at the top of the form.
+* **Align validation with inputs.** Visually align validation messages with the input fields so people using screen magnifiers can read them quickly.
 
 ### Storybook
 
@@ -362,6 +364,13 @@ They may be used as input or button elements as long as the attribute `type="sub
 
 * MDN on reset input: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/reset
 * USWDS on reset button: undocumented
+
+## Validation 
+
+https://designsystem.digital.gov/components/validation/
+
+> [!NOTE]
+> shrug
 
 # Form controls
 
