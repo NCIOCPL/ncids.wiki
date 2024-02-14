@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> All guidance has been yoinked straight from USWDS and MDN.
+> All guidance has been yoinked straight from USWDS and MDN or inferred from the two sources. Items up for discussion will be placed in notes.
 
 # Form structure
 
@@ -109,7 +109,7 @@ Example: (optional)
 
 * Forms
   * Form elements
-    * Form
+    * Fieldset
       * Default
         * **Default state** (See note)
         * **Disabled state** (See note)
@@ -119,7 +119,7 @@ Example: (optional)
   * Form controls
 
 > [!NOTE]
-> Fieldset does not have stories to copy from USWDS's storybook. We may consider testing fieldset with form pattern stories. This component imports font styles and overrides browser fieldset settings. See MDN linked above for default browser styles. The disabled state forces all descendant form controls of the fieldset to be disabled. The disabled states of these form controls will be shown in the appropriate story of that form control and this may be not be needed to test.  
+> Fieldset does not have stories to copy from USWDS's storybook. We may consider testing fieldset with form pattern stories. This component imports font styles and overrides browser fieldset settings. See MDN linked above for default browser styles. The disabled state forces all descendant form controls of the fieldset to be disabled. The disabled states of these form controls will be shown in the appropriate story of that form control and this may be not be needed to test additionally with this component.  
 
 ## Legend
 
@@ -142,6 +142,20 @@ Example: (optional)
 * **Use legends.** Use a single legend for fieldset (this is required). One common use of the fieldset and legend elements is a question with radio-button options for answers. The question text and radio buttons are wrapped in a fieldset, with the question itself being inside the legend tag.
 * **Embed multiple fieldsets and legends for more complex forms.**
 
+### Storybook
+
+* Forms
+  * Form elements
+    * Legend
+      * Default
+        * **Default state**
+      * Variants
+      * Modifiers
+        * **Large legend**
+      * Test cases
+  * Form controls
+
+
 ## Form group
 
 |           | Form group        |
@@ -153,16 +167,69 @@ Example: (optional)
 * Not an HTML element
 * USWDS on the from group component: undocumented component
 
+### Guidance
+
+* All form controls must be wrapped in this component for to ensure correct default and error styling.
+
+### Storybook
+
+> [!NOTE]
+> Form groups are used to wrap form controls for default styling and error styling. It doesn't make sense to show this on its own, and since we are requiring use of the form group component, can be shown in form control states and form templates.
+
 ## Label
 
 |           | Label             |
 |-----------|-------------------|
 | Element   | `<label>`          |
 | Class     | `usa-label`        |
-| Modifiers | `usa-label--large` |
+| Modifiers | `usa-label--error`<br> `usa-label--required` |
 
 * MDN the label element: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/label
 * USWDS on the label component: undocumented component
+
+### Guidance
+
+#### Accessibility guidance
+
+* **Do not** place interactive elements such as anchors or buttons inside a label.  Doing so makes it difficult for people to activate the form input associated with the label.
+* **Do not** place heading elements Placing heading elements within a label. Doing so interferes with many kinds of assistive technology, because headings are commonly used as a navigation aid.
+  * Use `nci-heading` classes instead if needed for styling.
+
+#### Defining an implicit label
+
+```html
+<div class="usa-form-group">
+  <label class="usa-label">
+    <input class="usa-input" />
+  </label>
+</div>
+```
+
+> [!NOTE]
+> Implicit labels are infrequently used by USWDS. Although allowed, we may consider suggesting against it for consistency.
+
+#### Defining an explicit label with the `for` attribute
+
+```html
+<div class="usa-form-group">
+  <label class="usa-label" for="input-type-text">Text input label</label>
+  <input class="usa-input" name="input-type-text" />
+</div>
+```
+
+### Storybook
+
+* Forms
+  * Form elements
+    * Label
+      * Default
+        * **Default state**
+      * Variants
+      * Modifiers
+        * **Error state**
+        * **Required state**
+      * Test cases
+  * Form controls
 
 ## Hint
 
@@ -175,6 +242,19 @@ Example: (optional)
 * Not an HTML element
 * USWDS on the hint component: undocumented component
 
+### Storybook
+
+* Forms
+  * Form elements
+    * Hint
+      * Default
+        * **Default state**
+      * Variants
+      * Modifiers
+        * **Required state**
+      * Test cases
+  * Form controls
+
 ## Error message
 
 |           | Error message     |
@@ -186,6 +266,19 @@ Example: (optional)
 * Not an HTML element
 * USWDS on the error message component: undocumented component
 
+### Storybook
+
+* Forms
+  * Form elements
+    * Error message
+      * Default
+        * **Default state**
+      * Variants
+      * Modifiers
+        * **Inverse (dark backgrounds)**
+      * Test cases
+  * Form controls
+
 ## Password
 
 |           | Password          |
@@ -193,11 +286,31 @@ Example: (optional)
 | Element   |                     |
 | Class     | `usa-show-password` |
 | Modifiers |  |
+| Javascript | :warning: Enabled |
 
 * Not an HTML element
 * USWDS on the password component: undocumented component
 
-Note: This is found in `_usa-password` but also in `usa-form`
+> [!NOTE]
+> This is found in `_usa-password` but also in `usa-form`
+>
+> This component uses javascript to be enabled.
+>
+> This component must import the form component to receive styles.
+
+### Storybook
+
+* Forms
+  * Form elements
+    * Error message
+      * Default
+        * **Default state**
+        * **Toggled state**
+      * Variants
+      * Modifiers
+      * Test cases
+  * Form controls
+
 
 ## Form buttons
 
