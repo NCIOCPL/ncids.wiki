@@ -314,7 +314,7 @@ The inverse error message allows the error message to pass contrast for forms us
       * Test cases
   * Form controls
 
-## Password
+## [Show] Password
 
 |           | Password          |
 |-----------|-------------------|
@@ -337,7 +337,7 @@ The inverse error message allows the error message to pass contrast for forms us
 
 * Forms
   * Form elements
-    * Error message
+    * Password
       * Default
         * **Default state**
         * **Toggled state**
@@ -414,12 +414,10 @@ https://designsystem.digital.gov/components/validation/
 
 * Forms
   * Form elements
-      * Test cases
   * Form controls
-    * Form
+    * Input
       * Default
         * **Default state**
-        * **Error state**
         * **Disabled state**
       * Variants
       * Modifiers
@@ -430,23 +428,24 @@ https://designsystem.digital.gov/components/validation/
         * **lg**
         * **xl**
         * **2xl**
+        * **Error state**
+        * **Success state**
+      * Test cases
 
 ## Textarea
 
 ## Combo box
 
-## Input group (prefixes/suffixes)
+## Input group (prefix/suffix)
 
 ### Storybook
 
 * Forms
   * Form elements
-      * Test cases
   * Form controls
-    * Form
+    * Input group (prefix/suffix)
       * Default
         * **Default state**
-        * **Error state**
         * **Disabled state**
       * Variants
       * Modifiers
@@ -457,6 +456,10 @@ https://designsystem.digital.gov/components/validation/
         * **lg**
         * **xl**
         * **2xl**
+        * **Error state**
+        * **Success state**
+      * Test cases
+
 
 ## ..
 
