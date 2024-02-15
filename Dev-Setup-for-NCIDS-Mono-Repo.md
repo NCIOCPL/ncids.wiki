@@ -6,19 +6,20 @@ Open a terminal window and check to see if node is installed (OSX comes with v16
 
 ### Step 1: Install NVM
 
-```npm install nvm```
+Follow instructions at https://github.com/nvm-sh/nvm?tab=readme-ov-file#installing-and-updating
 
 ### Step 2: Install Node (proper version currently lts/hydrogen)
+1. ```cd <repo_root>```
+2. ```nvm install```
+3. ```nvm use```
 
-```nvm install lts/hydrogen```
+### Step 3: Install PNPM
 
-### Step 3: Install Yarn
-
-```npm install yarn```
+```npm install -g pnpm```
 
 ### Step 4: Install Lerna
 
-```npm install -g lerna@6.6.2```
+```npm install -g lerna@~6.6.2```
 
 ### Step 5: Install gh
 
@@ -54,9 +55,9 @@ Open a terminal window and check to see if node is installed (OSX comes with v16
 
 ```nvm use```
 
-### Run Lerna
+### Install the node modules
 
-```npx lerna bootstrap -- --frozen-lockfile```
+```pnpm install```
 
 Now you can start editing and doing work on NCIDS. 
 
