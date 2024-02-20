@@ -22,13 +22,17 @@ So given the multitude of ordering of script tags and elements *actually* gettin
 2. [React] First Rendering
    1. [src/components/Code.jsx] String of HTML Code from markdown is turned into JSX
    2. [src/components/Code.jsx] JSX is added to preview custom element (`<ncids-code-preview/>`)
-   3. [src/components/ScriptWrapper.jsx] Empty `<div>` is added to virtual DOM
+   3. [src/components/NciDsScriptInit] Raw script for handling NCIDS initialization is pulled from markdown and configured
+   4. [src/components/NciDsScriptInit] ScriptWrapper is created with the raw script
+      1. [src/components/ScriptWrapper.jsx] Empty `<div>` is added to virtual DOM
 3. [React] virtual DOM is sent to real DOM
    1. [gatsby-browser.js] `<ncids-code-preview/>` constructor is called.
    2. [gatsby-browser.js] `<ncids-code-preview/>` connected callback is called
       1. [gatsby-browser.js] `NCIDS:ShouldBeReady` event listener is added to window.
 4. [React] Second Rendering
    1. (nothing changes with Code)
-   2. [src/components/ScriptWrapper.jsx]
+   2. [src/components/ScriptWrapper.js] Script tag with initialization from `<NciDsScriptInit>` is added to real DOM
+      * I think this bypasses the virtual DOM
+5.  
 
  
