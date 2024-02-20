@@ -19,7 +19,7 @@ Our NCIDS Component HTML is not actually a React component. We are actually "liv
 So given the multitude of ordering of script tags and elements *actually* getting added to the DOM we have something that seems to work right now.
 
 ```mermaid
-  flowchart
-    [code.jsx generates a `<ncids-code-preview>` element containing the preview HTML]
+flowchart
+   preview_code:[code.jsx generates a `<ncids-code-preview>` element containing the preview HTML]
 
 ```
