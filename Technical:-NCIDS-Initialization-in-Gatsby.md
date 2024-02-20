@@ -20,6 +20,6 @@ So given the multitude of ordering of script tags and elements *actually* gettin
 
 ```mermaid
 flowchart
-   preview_code:[code.jsx generates a `&lt;ncids-code-preview&gt;`` element containing the preview HTML]
+   preview_code:[code.jsx generates a `ncids-code-preview&gt;` element containing the preview HTML]
 
 ```
