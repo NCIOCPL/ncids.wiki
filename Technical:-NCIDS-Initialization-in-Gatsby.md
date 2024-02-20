@@ -18,8 +18,17 @@ Our NCIDS Component HTML is not actually a React component. We are actually "liv
 ## Solution
 So given the multitude of ordering of script tags and elements *actually* getting added to the DOM we have something that seems to work right now.
 
-```mermaid
-flowchart
-   preview_code:[code.jsx generates a `ncids-code-preview` element containing the preview HTML]
+1. [gatsby-browser.js] custom element `<ncids-code-preview/>` is registered
+2. [React] First Rendering
+   1. [src/components/Code.jsx] String of HTML Code from markdown is turned into JSX
+   2. [src/components/Code.jsx] JSX is added to preview custom element (`<ncids-code-preview/>`)
+   3. [src/components/ScriptWrapper.jsx] Empty `<div>` is added to virtual DOM
+3. [React] virtual DOM is sent to real DOM
+   1. [gatsby-browser.js] `<ncids-code-preview/>` constructor is called.
+   2. [gatsby-browser.js] `<ncids-code-preview/>` connected callback is called
+      1. [gatsby-browser.js] `NCIDS:ShouldBeReady` event listener is added to window.
+4. [React] Second Rendering
+   1. (nothing changes with Code)
+   2. [src/components/ScriptWrapper.jsx]
 
-```
+ 
