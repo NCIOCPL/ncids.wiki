@@ -18,6 +18,7 @@ Our NCIDS Component HTML is not actually a React component. We are actually "liv
 ## Solution
 So given the multitude of ordering of script tags and elements *actually* getting added to the DOM we have something that seems to work right now.
 
+### Rough Set of Events
 1. [gatsby-browser.js] custom element `<ncids-code-preview/>` is registered
 2. [React] First Rendering
    1. [src/components/Code.jsx] String of HTML Code from markdown is turned into JSX
@@ -26,13 +27,22 @@ So given the multitude of ordering of script tags and elements *actually* gettin
    4. [src/components/NciDsScriptInit] ScriptWrapper is created with the raw script
       1. [src/components/ScriptWrapper.jsx] Empty `<div>` is added to virtual DOM
 3. [React] virtual DOM is sent to real DOM
-   1. [gatsby-browser.js] `<ncids-code-preview/>` constructor is called.
+   1. [gatsby-browser.js] `<ncids-code-preview/>` constructor is called. (This occurs for each tag on the page)
    2. [gatsby-browser.js] `<ncids-code-preview/>` connected callback is called
       1. [gatsby-browser.js] `NCIDS:ShouldBeReady` event listener is added to window.
 4. [React] Second Rendering
    1. (nothing changes with Code)
    2. [src/components/ScriptWrapper.js] Script tag with initialization from `<NciDsScriptInit>` is added to real DOM
-      * I think this bypasses the virtual DOM
-5.  
+      * I think this bypasses the virtual DOM, but for the purposes of this document, let's assume not.
+5. [React] virtual DOM is sent to the real DOM
+   1. [src/components/ScriptWrapper.jsx] Script tag from 4.2 is evaluated by the browser
+   2. [src/components/NciDsScriptInit] Script registers a `NCIDS:Preview` listener on the window.
+   3. [src/components/NciDsScriptInit] Script dispatches a `NCIDS:ShouldBeReady` event to the window.
+   4. [gatsby-browser.js] `NCIDS:Preview` event is dispatched on the custom `<ncids-code-preview/>` element. (Remember, each tag on the page is separate, so each one would fire.) 
+   5. [src/components/NciDsScriptInit] `NCIDS:Preview` event listener is executed. (for each `<ncids-code-preview>` on the page.
+   6. [MDX File] The script contents of the `<NciDsScriptInit>` component on the MDX page is executed.
+
+
+   
 
  
