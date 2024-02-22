@@ -40,7 +40,13 @@ There is an open TODO to figure out how this all might work from an external rep
 ## Patching USWDS
 > [!CAUTION]
 > Patch files do not merge! So if you are rebasing from develop, and a recent commit modified the patch, you must throw away your patch and redo the patching steps.
-
+2. `pnpm patch @uswds/uswds`
+   * this gives you an ugly folder path like `/private/var/folders/50/y2s8mn4540g0sj58k355gp780000gn/T/caa7c17e9cbef727eaec7f67f8b67069` where you need to edit.
+3. Open the resulting folder in your editor and make changes
+   * You can't test the changes until you commit them.
+4. `pnpm patch-commit --patches-dir packages/ncids-css/patches '<horrible folder name>'`
+   * The root `package.json` file should not be modified.
+   * The pnpm-lock.yml should change, but only to reflect that the contents of the patch changed. (i.e. the hash changed)
 
 ## Publishing
 
