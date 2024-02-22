@@ -37,6 +37,10 @@ SPECIAL NOTE: the webpack sass-loader only knows how to pass .scss file to sass.
 
 There is an open TODO to figure out how this all might work from an external repo consuming our package.
 
+## Patching USWDS
+> **Warning:** Patch files do not merge! So if you are rebasing from develop, and a recent commit modified the patch, you must throw away your patch and redo the patching steps.
+
+
 ## Publishing
 
 Publishing of the ncids-css and ncids-react packages is done by running the command:
