@@ -3,6 +3,28 @@
 
 **Note: For components with Patterns, this will be discussed on the Wednesday 8/23/2023 Requirements meeting to determine the best approach for documenting these. Once a decision has been made, we will reflect it in this structure.**
 
+## Definitions
+
+* **Default**: The component without any variants or modifiers, e.g. `site alert`
+* **Variants**: The same component, but with enough structural HTML changes it becomes special. It's purpose does not change, so it does not warrant a new component. E.g., `slim site alert`
+* **Modifiers**: Modifications that can be applied to any of the variants. E.g. `emergency default site alert`, `info slim slit alert`
+
+## Example structure
+
+### NCIDS
+
+* Component 
+  * Default
+  * Variants
+  * Modifiers
+  * Test cases
+
+### USWDS Passthroughs
+
+* USWDS
+  * Component
+    * 100% duplication of USWDS component files
+
 ## NCI Components
 
 <details>
