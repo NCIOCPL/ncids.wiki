@@ -55,13 +55,11 @@
 <summary>Accordion</summary>
 
 * Default
-  * .
+  * Default
+  * Multiselectable
 * Variants
-  * .
-* Modifiers
-  * .
-* Test cases
-  * .
+  * Bordered
+  * Multiselectable bordered
 </details>
 
 <details>
