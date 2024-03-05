@@ -25,6 +25,29 @@
   * Component
     * 100% duplication of USWDS component files
 
+
+## Example component
+
+* Site alert
+  * Default
+    * Default
+    * Dismissible
+  * Variants
+    * Slim
+    * Dismissible
+  * Modifiers
+    * Emergency default
+    * Emergency slim
+    * Dismissible emergency default
+    * Dismissible emergency slim
+    * Info default
+    * Info slim
+    * Dismissible info default
+    * Dismissible emergency slim
+  * Test cases
+    * Emergency default with two column list
+    * Info default with two column list
+
 ## NCI Components
 
 <details>
