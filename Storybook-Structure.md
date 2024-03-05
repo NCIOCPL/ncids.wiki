@@ -54,12 +54,13 @@
 <details>
 <summary>Accordion</summary>
 
-* Default
+* 📁 Default
   * Default
   * Multiselectable
-* Variants
-  * Bordered
-  * Multiselectable bordered
+* 📁 Variants
+  * 📁 Bordered
+    * Bordered
+    * Multiselectable bordered
 </details>
 
 <details>
