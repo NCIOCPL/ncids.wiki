@@ -1,4 +1,5 @@
 # The following will be the structure for the Storybook. It will be reflected in the NCIDS for All Documentation Site and Figma files for consistency in the user experience.
+
 **For each component, there should be a Default, followed by its variants/modifiers. If necessary for the components, also group any examples together and group any test cases together. Use your best judgement as to what is most beneficial for the end user to interact with**
 
 ## Definitions
