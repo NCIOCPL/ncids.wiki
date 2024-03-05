@@ -28,23 +28,26 @@
 
 ## Example component
 
-* Site alert
-  * Default
+* 📁 Site alert
+  * 📁 Default
     * Default
     * Dismissible
-  * Variants
-    * Slim
-    * Dismissible
-  * Modifiers
-    * Emergency default
-    * Emergency slim
-    * Dismissible emergency default
-    * Dismissible emergency slim
-    * Info default
-    * Info slim
-    * Dismissible info default
-    * Dismissible emergency slim
-  * Test cases
+  * 📁 Variants
+    * 📁 Slim
+      * Slim
+      * Slim Dismissible
+  * 📁 Modifiers
+    * 📁 Emergency
+      * Emergency default
+      * Emergency slim
+      * Dismissible emergency default
+      * Dismissible emergency slim
+    * 📁 Info
+      * Info default
+      * Info slim
+      * Dismissible info default
+      * Dismissible info slim
+  * 📁 Test cases
     * Emergency default with two column list
     * Info default with two column list
 
