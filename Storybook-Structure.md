@@ -1,13 +1,12 @@
 # The following will be the structure for the Storybook. It will be reflected in the NCIDS for All Documentation Site and Figma files for consistency in the user experience.
 **For each component, there should be a Default, followed by its variants/modifiers. If necessary for the components, also group any examples together and group any test cases together. Use your best judgement as to what is most beneficial for the end user to interact with**
 
-**Note: For components with Patterns, this will be discussed on the Wednesday 8/23/2023 Requirements meeting to determine the best approach for documenting these. Once a decision has been made, we will reflect it in this structure.**
-
 ## Definitions
 
 * **Default**: The component without any variants or modifiers, e.g. `site alert`
 * **Variants**: The same component, but with enough structural HTML changes it becomes special. It's purpose does not change, so it does not warrant a new component. E.g., `slim site alert`
 * **Modifiers**: Modifications that can be applied to any of the variants. E.g. `emergency default site alert`, `info slim slit alert`
+* **Test Cases**: Any component variation with any modifiers that may be missing. Patterns will go here. E.g. `Dismissible emergency site default alert with two column links` 
 
 ## Example structure
 
@@ -52,14 +51,210 @@
 ## Components
 
 <details>
+<summary>Accordion</summary>
+
+* Default
+  * .
+* Variants
+  * .
+* Modifiers
+  * .
+* Test cases
+  * .
+</details>
+
+<details>
+<summary>Autocomplete</summary>
+
+* Default
+  * .
+* Variants
+  * .
+* Modifiers
+  * .
+* Test cases
+  * .
+</details>
+
+<details>
+<summary>Banner</summary>
+
+* Default
+  * .
+* Variants
+  * .
+* Modifiers
+  * .
+* Test cases
+  * .
+</details>
+
+<details>
+<summary>Breadcrumb</summary>
+
+* Default
+  * .
+* Variants
+  * .
+* Modifiers
+  * .
+* Test cases
+  * .
+</details>
+
+<details>
+<summary>Button</summary>
+
+* Default
+  * .
+* Variants
+  * .
+* Modifiers
+  * .
+* Test cases
+  * .
+</details>
+
+<details>
+<summary>Card</summary>
+
+* Default
+  * .
+* Variants
+  * .
+* Modifiers
+  * .
+* Test cases
+  * .
+</details>
+
+<details>
+<summary>Collection</summary>
+
+* Default
+  * .
+* Variants
+  * .
+* Modifiers
+  * .
+* Test cases
+  * .
+</details>
+
+<details>
+<summary>CTA Strip</summary>
+
+* Default
+  * .
+* Variants
+  * .
+* Modifiers
+  * .
+* Test cases
+  * .
+</details>
+
+<details>
+<summary>Footer</summary>
+
+* Default
+  * .
+* Variants
+  * .
+* Modifiers
+  * .
+* Test cases
+  * .
+</details>
+
+<details>
+<summary>Guide Card</summary>
+
+* Default
+  * .
+* Variants
+  * .
+* Modifiers
+  * .
+* Test cases
+  * .
+</details>
+
+<details>
+<summary>Header</summary>
+
+* Default
+  * .
+* Variants
+  * .
+* Modifiers
+  * .
+* Test cases
+  * .
+</details>
+
+<details>
+<summary>Hero</summary>
+
+* Default
+  * .
+* Variants
+  * .
+* Modifiers
+  * .
+* Test cases
+  * .
+</details>
+
+<details>
+<summary>List</summary>
+
+* Default
+  * .
+* Variants
+  * .
+* Modifiers
+  * .
+* Test cases
+  * .
+</details>
+
+<details>
+<summary>Promo Block</summary>
+
+* Default
+  * .
+* Variants
+  * .
+* Modifiers
+  * .
+* Test cases
+  * .
+</details>
+
+<details>
+<summary>Side Navigation</summary>
+
+* Default
+  * .
+* Variants
+  * .
+* Modifiers
+  * .
+* Test cases
+  * .
+</details>
+
+<details>
 <summary>Site Alert</summary>
+
 * Default
   * Default
   * Dismissible
 * Variants
   * Slim
   * Dismissible
-  * Modifiers
+* Modifiers
   * Emergency default
   * Emergency slim
   * Dismissible emergency default
@@ -71,7 +266,32 @@
 * Test cases
   * Emergency default with two column list
   * Info default with two column list
+</details>
 
+<details>
+<summary>Skipnav</summary>
+
+* Default
+  * .
+* Variants
+  * .
+* Modifiers
+  * .
+* Test cases
+  * .
+</details>
+
+<details>
+<summary>Summary Box</summary>
+
+* Default
+  * .
+* Variants
+  * .
+* Modifiers
+  * .
+* Test cases
+  * .
 </details>
 
 
