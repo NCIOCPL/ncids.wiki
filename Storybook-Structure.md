@@ -32,10 +32,6 @@
   * 📁 Default
     * Default
     * Dismissible
-  * 📁 Variants
-    * 📁 Slim
-      * Slim
-      * Slim Dismissible
   * 📁 Modifiers
     * 📁 Emergency
       * Emergency default
@@ -47,6 +43,10 @@
       * Info slim
       * Dismissible info default
       * Dismissible info slim
+  * 📁 Variants
+    * 📁 Slim
+      * Slim
+      * Slim Dismissible
   * 📁 Test cases
     * Emergency default with two column list
     * Info default with two column list
@@ -297,6 +297,7 @@
   * .
 </details>
 
+-----------------------------------------
 
 ## NCI Components (old)
 
