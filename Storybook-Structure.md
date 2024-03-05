@@ -71,9 +71,9 @@
 
 * Default
   * .
-* Variants
-  * .
 * Modifiers
+  * .
+* Variants
   * .
 * Test cases
   * .
@@ -84,9 +84,9 @@
 
 * Default
   * .
-* Variants
-  * .
 * Modifiers
+  * .
+* Variants
   * .
 * Test cases
   * .
@@ -97,9 +97,9 @@
 
 * Default
   * .
-* Variants
-  * .
 * Modifiers
+  * .
+* Variants
   * .
 * Test cases
   * .
@@ -110,9 +110,9 @@
 
 * Default
   * .
-* Variants
-  * .
 * Modifiers
+  * .
+* Variants
   * .
 * Test cases
   * .
@@ -123,9 +123,9 @@
 
 * Default
   * .
-* Variants
-  * .
 * Modifiers
+  * .
+* Variants
   * .
 * Test cases
   * .
@@ -136,9 +136,9 @@
 
 * Default
   * .
-* Variants
-  * .
 * Modifiers
+  * .
+* Variants
   * .
 * Test cases
   * .
@@ -149,9 +149,9 @@
 
 * Default
   * .
-* Variants
-  * .
 * Modifiers
+  * .
+* Variants
   * .
 * Test cases
   * .
@@ -162,9 +162,9 @@
 
 * Default
   * .
-* Variants
-  * .
 * Modifiers
+  * .
+* Variants
   * .
 * Test cases
   * .
@@ -175,9 +175,9 @@
 
 * Default
   * .
-* Variants
-  * .
 * Modifiers
+  * .
+* Variants
   * .
 * Test cases
   * .
@@ -188,9 +188,9 @@
 
 * Default
   * .
-* Variants
-  * .
 * Modifiers
+  * .
+* Variants
   * .
 * Test cases
   * .
@@ -201,9 +201,9 @@
 
 * Default
   * .
-* Variants
-  * .
 * Modifiers
+  * .
+* Variants
   * .
 * Test cases
   * .
@@ -214,9 +214,9 @@
 
 * Default
   * .
-* Variants
-  * .
 * Modifiers
+  * .
+* Variants
   * .
 * Test cases
   * .
@@ -227,9 +227,9 @@
 
 * Default
   * .
-* Variants
-  * .
 * Modifiers
+  * .
+* Variants
   * .
 * Test cases
   * .
@@ -240,9 +240,9 @@
 
 * Default
   * .
-* Variants
-  * .
 * Modifiers
+  * .
+* Variants
   * .
 * Test cases
   * .
@@ -254,9 +254,6 @@
 * Default
   * Default
   * Dismissible
-* Variants
-  * Slim
-  * Dismissible
 * Modifiers
   * Emergency default
   * Emergency slim
@@ -266,6 +263,9 @@
   * Info slim
   * Dismissible info default
   * Dismissible emergency slim
+* Variants
+  * Slim
+  * Dismissible
 * Test cases
   * Emergency default with two column list
   * Info default with two column list
@@ -276,9 +276,9 @@
 
 * Default
   * .
-* Variants
-  * .
 * Modifiers
+  * .
+* Variants
   * .
 * Test cases
   * .
@@ -289,9 +289,9 @@
 
 * Default
   * .
-* Variants
-  * .
 * Modifiers
+  * .
+* Variants
   * .
 * Test cases
   * .
