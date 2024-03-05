@@ -41,12 +41,13 @@
 |-----------|-------------------|
 | Element   | `<form>`          |
 | Class     | `usa-form`        |
-| Modifiers | `usa-form--large` |
+| Variants  | `usa-form--large` |
+| Modifiers |  |
 
 * MDN the form element: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form
 * USWDS on the form component: https://designsystem.digital.gov/components/form/
 
-### Modifiers
+### Variants
 
 The purpose of the large form is to constrain the form and its contents. Default sets the max-width of `units("mobile")` while large increases the max-width to `units("mobile-lg")` on the `mobile-lg` breakpoint. See spacing documentation for details on those units. 
 
@@ -78,8 +79,8 @@ Example: (optional)
       * Default
         * **Default state** (See note)
       * Variants
-      * Modifiers
         * **Large form** (See note)
+      * Modifiers
       * Test cases
   * Form controls
 
@@ -92,6 +93,7 @@ Example: (optional)
 |-----------|-------------------|
 | Element   | `<fieldset>`      |
 | Class     | `usa-fieldset`    |
+| Variants  |                   |
 | Modifiers |                   |
 
 * MDN the fieldset element: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/fieldset
@@ -129,13 +131,14 @@ Example: (optional)
 |-----------|-------------------|
 | Element   | `<legend>`          |
 | Class     | `usa-legend`        |
-| Modifiers | `usa-legend--large` |
+| Variants  | `usa-legend--large` |
+| Modifiers |  |
 
 * MDN the legend element: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/legend
 * USWDS on the legend component: undocumented component
 
 
-### Modifiers
+### Variants
 
 The large legend sets the text to the `xl` size token.
 
@@ -157,8 +160,8 @@ The large legend sets the text to the `xl` size token.
       * Default
         * **Default state**
       * Variants
-      * Modifiers
         * **Large legend**
+      * Modifiers
       * Test cases
   * Form controls
 
@@ -169,6 +172,7 @@ The large legend sets the text to the `xl` size token.
 |-----------|-------------------|
 | Element   |                   |
 | Class     | `usa-form-grop`   |
+| Variants  |  |
 | Modifiers | `usa-form-group--error` |
 
 * Not an HTML element
@@ -193,6 +197,7 @@ The error form group adds a red border plus padding to the left of the form grou
 |-----------|-------------------|
 | Element   | `<label>`          |
 | Class     | `usa-label`        |
+| Variants |  |
 | Modifiers | `usa-label--error`<br> `usa-label--required` |
 
 * MDN the label element: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/label
@@ -254,6 +259,7 @@ The required label sets the label text to the error color token to call attentio
 |-----------|-------------------|
 | Element   |                      |
 | Class     | `usa-hint`           |
+| Variants  | |
 | Modifiers | `usa-hint--required` |
 
 * Not an HTML element
@@ -286,6 +292,7 @@ The required hint sets the hint text to the error color token to call attention 
 |-----------|-------------------|
 | Element   |                                  |
 | Class     | `usa-error-message`              |
+| Variants  |  |
 | Modifiers | `usa-error-message--nci-inverse` |
 
 * Not an HTML element
@@ -320,6 +327,7 @@ The inverse error message allows the error message to pass contrast for forms us
 |-----------|-------------------|
 | Element   |                     |
 | Class     | `usa-show-password` |
+| Variants |  |
 | Modifiers |  |
 | Javascript | :warning: Enabled |
 
@@ -394,17 +402,35 @@ They may be used as input or button elements as long as the attribute `type="sub
 |-----------|-------------------|
 | Element   |                     |
 | Class     | `usa-form__note` |
+| Variants |  |
 | Modifiers |  |
 
 > [!NOTE]
 > We should consider removing this from our patch. It copies *some* of the styles from the password component, but none of the functionality. And is unused by USWDS.
 
+
+# Form component
+
 ## Validation 
 
-https://designsystem.digital.gov/components/validation/
+|           | Validation        |
+|-----------|-------------------|
+| Element   |                   |
+| Class     | `usa-alert--validation` |
+| Variants  |   |
+| Modifiers |  |
 
-> [!NOTE]
-> shrug
+* USWDS component: https://designsystem.digital.gov/components/validation/
+
+This appears to be a variant of usa-alert.
+
+### Storybook
+
+* Validation
+  * Default
+  * Test Cases
+    * Input validation
+    * Textarea validation
 
 # Form controls
 
@@ -420,7 +446,6 @@ https://designsystem.digital.gov/components/validation/
         * **Default state**
         * **Disabled state**
       * Variants
-      * Modifiers
         * **2xs**
         * **xs**
         * **sm, small**
@@ -428,6 +453,7 @@ https://designsystem.digital.gov/components/validation/
         * **lg**
         * **xl**
         * **2xl**
+      * Modifiers
         * **Error state**
         * **Success state**
       * Test cases
