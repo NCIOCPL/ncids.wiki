@@ -192,7 +192,7 @@
   * 📁 Guide Card with Image and Description
     * Have Guide Card with Image and Description as a single card w/o a heading
     * [Title Aligned Card Group](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-guide-card--guide-card-with-image-and-description&globals=backgrounds.value:!hex(F8F8F8))
-* Test cases
+* 📁 Test cases
   * Guide Card with Image and Description without Description
   * Guide Card with Image and Description without Image
   * Title Aligned Card Group without Description
@@ -200,16 +200,16 @@
 </details>
 
 <details>
-<summary>Header</summary>
+<summary>📁 Header</summary>
 
-* Default
-  * .
-* Modifiers
-  * .
-* Variants
-  * .
-* Test cases
-  * .
+* 📁 Default
+  * Default English
+  * Default Spanish
+* 📁 Variants
+  * Header with Mega Menu English
+  * Header with Mega Menu Spanish
+* 📁 Test cases
+  * 
 </details>
 
 <details>
