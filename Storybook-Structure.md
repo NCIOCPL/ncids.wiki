@@ -171,14 +171,14 @@
 </details>
 
 <details>
-<summary>Footer</summary>
+<summary>📁 Footer<sup>**</sup></summary>
 
 * Default
   * .
 * Modifiers
   * .
 * Variants
-  * .
+  * [NCI Big](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-footer--nci-big)
 * Test cases
   * .
 </details>
