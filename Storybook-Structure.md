@@ -134,21 +134,17 @@
 * 📁 Test cases
   * Button element
   * Anchor element
-  * Outline + modifiers
-  * Unstyled + modifiers
 </details>
 
 <details>
-<summary>📁 Card</summary>
+<summary>📁 Card<sup>**</sup></summary>
 
-* Default
-  * .
-* Modifiers
-  * .
-* Variants
-  * .
-* Test cases
-  * .
+* 📁 Default
+  * [Default](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-card--default)
+* 📁 Test cases
+  * [Card Row](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-card--card-row)
+  * [Card In Text Right](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-card--card-in-text-right)
+  * [Card in text left](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-card--card-in-text-left)
 </details>
 
 <details>
