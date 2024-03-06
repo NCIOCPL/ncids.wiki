@@ -145,8 +145,9 @@
 * 📁 Test Cases
   * [Card In Text Right](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-card--card-in-text-right)
   * [Card in Text Left](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-card--card-in-text-left)
-</details>
   * Card Group without Description
+</details>
+
 
 <details>
 <summary>📁 Collection<sup>**</sup></summary>
@@ -171,13 +172,13 @@
 </details>
 
 <details>
-<summary>📁 Footer<sup>**</sup></summary>
+<summary>📁 Footer</summary>
 
 * 📁 Variants
   * 📁 NCI Big
     * [English](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-footer--nci-big)
-    * Spanish (Note: need to make this)
-* 📁 Test cases
+    * Spanish
+* 📁 Test Cases
   * [NCI Big No JS](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-footer--nci-big-initial)
 </details>
 
