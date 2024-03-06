@@ -150,7 +150,7 @@
 
 
 <details>
-<summary>📁 Collection<sup>**</sup></summary>
+<summary>📁 Collection</summary>
 
 * Default
   * Example (no media or calendar)
