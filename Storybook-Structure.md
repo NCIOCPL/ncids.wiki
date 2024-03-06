@@ -55,7 +55,7 @@
 ## Components
 
 <details>
-<summary>Accordion</summary>
+<summary>Accordion<sup>**</sup></summary>
 
 * 📁 Default
   * Default
@@ -67,28 +67,25 @@
 </details>
 
 <details>
-<summary>📁 Autocomplete</summary>
+<summary>📁 Autocomplete<sup>**</sup></summary>
 
 * 📁 Default
   * [Example with Match Enabled](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-autocomplete--default)
   * [Example with Match Disabled](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-autocomplete--match-disabled)
+* 📁 Test Cases
+  * No JS
 
 </details>
 
 <details>
-<summary>📁 Banner<sup>**</sup></summary>
+<summary>📁 Banner</summary>
 
 * 📁 Default
-  * [Example without Language Toggle](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-banner--nci-banner)
-  * Need to make Spanish version without Language Toggle
-  * [English Example with Language Toggle](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-banner--nci-banner-with-language-toggle)
-  * [Spanish Example with Language Toggle](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-banner--spanish-nci-banner-with-language-toggle)
-* Modifiers
-  * .
-* Variants
-  * .
-* Test cases
-  * .
+  * [English without Language Toggle](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-banner--nci-banner)
+  * Spanish without Language Toggle
+  * [English with Language Toggle](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-banner--nci-banner-with-language-toggle)
+  * [Spanish with Language Toggle](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-banner--spanish-nci-banner-with-language-toggle)
+
 </details>
 
 <details>
@@ -108,11 +105,7 @@
 <summary>📁 Button<sup>**</sup></summary>
 
 * 📁 Default
-  * [Primary](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--button)
-  * [Secondary](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--secondary)
-  * [Accent Cool](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--accent-cool)
-  * [Accent Warm](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--accent-warm)
-  * [Base](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--base)
+  * Default 
 * 📁 Modifiers
   * 📁 Size
     * [Big](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--big)
@@ -120,7 +113,7 @@
   * 📁 Full-width
     * [Full-width](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--nci-full-width)
   * 📁 Icon
-    * [Icon, left](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--icon-button) This link goes to all Icon Buttons, need to separate them out per this structure
+    * [Icon, left](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--icon-button)
     * Icon, right
   * 📁 External
     * Needs to be added to storybook
@@ -173,14 +166,12 @@
 <details>
 <summary>📁 Footer<sup>**</sup></summary>
 
-* Default
-  * .
-* Modifiers
-  * .
-* Variants
-  * [NCI Big](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-footer--nci-big)
-* Test cases
-  * .
+* 📁 Variants
+  * 📁 NCI Big
+    * [English](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-footer--nci-big)
+    * Spanish (Note: need to make this)
+* 📁 Test cases
+  * [NCI Big No JS](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-footer--nci-big-initial)
 </details>
 
 <details>
