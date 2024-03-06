@@ -183,16 +183,20 @@
 </details>
 
 <details>
-<summary>Guide Card</summary>
+<summary>📁 Guide Card</summary>
 
-* Default
-  * .
-* Modifiers
-  * .
-* Variants
-  * .
+* 📁 Default
+  * Default
+  * Card Group
+* 📁 Variants
+  * 📁 Guide Card with Image and Description
+    * Have Guide Card with Image and Description as a single card w/o a heading
+    * [Title Aligned Card Group](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-guide-card--guide-card-with-image-and-description&globals=backgrounds.value:!hex(F8F8F8))
 * Test cases
-  * .
+  * Guide Card with Image and Description without Description
+  * Guide Card with Image and Description without Image
+  * Title Aligned Card Group without Description
+  * Title Aligned Card Group without Image
 </details>
 
 <details>
