@@ -148,7 +148,7 @@
 </details>
 
 <details>
-<summary>Collection</summary>
+<summary>📁 Collection<sup>**</sup></summary>
 
 * Default
   * .
@@ -161,16 +161,13 @@
 </details>
 
 <details>
-<summary>CTA Strip</summary>
+<summary>📁 CTA Strip</summary>
 
-* Default
-  * .
-* Modifiers
-  * .
-* Variants
-  * .
-* Test cases
-  * .
+* 📁 Default
+  * [Default](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-cta-strip--default)
+* 📁 Test cases
+  * [Default Long](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-cta-strip--default-long)
+  * [Default Spanish](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-cta-strip--default-spanish)
 </details>
 
 <details>
