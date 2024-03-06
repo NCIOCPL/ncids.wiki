@@ -105,7 +105,7 @@
 </details>
 
 <details>
-<summary>📁 Button</summary>
+<summary>📁 Button<sup>**</sup></summary>
 
 * 📁 Default
   * [Primary](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--button)
@@ -139,7 +139,7 @@
 </details>
 
 <details>
-<summary>Card</summary>
+<summary>📁 Card</summary>
 
 * Default
   * .
