@@ -200,7 +200,7 @@
 </details>
 
 <details>
-<summary>📁 Header<sup>**</sup></summary>
+<summary>📁 Header</summary>
 
 * 📁 Default
   * Default English
@@ -227,16 +227,21 @@
 </details>
 
 <details>
-<summary>Hero</summary>
+<summary>📁 Hero</summary>
 
-* Default
-  * .
-* Modifiers
-  * .
-* Variants
-  * .
-* Test cases
-  * .
+* 📁 Default
+  * [Example without button](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-hero--default)
+  * [Example with Button](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-hero--with-button)
+* 📁 Modifiers
+  * 📁 Dark 
+    * [Dark without button](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-hero--dark)
+    * [Dark with Button](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-hero--dark-with-button)
+* 📁 Variants
+  * [With CTA Strip](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-hero--with-cta)
+* 📁 Test Cases
+  * 📁 With CTA
+    * [With CTA Long](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-hero--with-cta-long)
+    * [With CTA Spanish](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-hero--with-cta-spanish)
 </details>
 
 <details>
