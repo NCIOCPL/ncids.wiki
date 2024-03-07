@@ -271,7 +271,8 @@
 * 📁 Variants
   * [With Image](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--light-with-image)
 * 📁 Test cases
-  * .
+  * Default No Description
+  * Default With Image No Description
 </details>
 
 <details>
