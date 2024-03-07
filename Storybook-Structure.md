@@ -245,28 +245,32 @@
 </details>
 
 <details>
-<summary>List</summary>
+<summary>📁 List</summary>
 
-* Default
-  * .
-* Modifiers
-  * .
-* Variants
-  * .
-* Test cases
-  * .
+* 📁 Default
+  * Example with Ordered List
+  * Example with Unordered List
+* 📁 Modifiers
+  * Two-Column List (Note: This needs to be created)
+  * Unstyled List
+
 </details>
 
 <details>
-<summary>Promo Block</summary>
+<summary>📁 Promo Block</summary>
 
-* Default
-  * .
-* Modifiers
-  * .
-* Variants
-  * .
-* Test cases
+* 📁 Default
+  * [Default](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--light)
+* 📁 Modifiers
+  * 📁 Dark Theme
+    * Default
+    * With Image
+  * 📁 Alternating Image Right
+    * With Image
+    * Dark Theme With Image
+* 📁 Variants
+  * [With Image](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--light-with-image)
+* 📁 Test cases
   * .
 </details>
 
