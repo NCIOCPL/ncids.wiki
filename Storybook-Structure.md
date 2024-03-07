@@ -276,16 +276,16 @@
 </details>
 
 <details>
-<summary>Side Navigation</summary>
+<summary>📁 Side Navigation</summary>
 
-* Default
-  * .
-* Modifiers
-  * .
-* Variants
-  * .
+* 📁 Default
+  * [Default](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-sidenav--nci-sidenav)
 * Test cases
-  * .
+  * [NCI Sidenav Level 1](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-sidenav--nci-sidenav-level-1)
+  * [NCI Sidenav Level 2](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-sidenav--nci-sidenav-level-2)
+  * [NCI Sidenav Level 3](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-sidenav--nci-sidenav-level-3)IDK what this test is really for that the others do not cover.
+  * [NCI Sidenav Long Titles](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-sidenav--nci-sidenav-long-titles)
+  * [NCI Sidenav Full](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-sidenav--nci-sidenav-full)
 </details>
 
 <details>
