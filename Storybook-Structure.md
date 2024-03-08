@@ -26,32 +26,6 @@
     * 100% duplication of USWDS component files
 
 
-## Example component
-
-* 📁 Site alert
-  * 📁 Default
-    * Default
-    * Dismissible
-  * 📁 Modifiers
-    * 📁 Emergency
-      * Emergency default
-      * Emergency slim
-      * Dismissible emergency default
-      * Dismissible emergency slim
-    * 📁 Info
-      * Info default
-      * Info slim
-      * Dismissible info default
-      * Dismissible info slim
-  * 📁 Variants
-    * 📁 Slim
-      * Slim
-      * Slim Dismissible
-  * 📁 Test cases
-    * Emergency default with two column list
-    * Info default with two column list
-
-
 ## Components
 
 <details>
