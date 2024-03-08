@@ -280,33 +280,32 @@
 
 * 📁 Default
   * [Default](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-sidenav--nci-sidenav)
-* Test cases
-  * [NCI Sidenav Level 1](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-sidenav--nci-sidenav-level-1)
-  * [NCI Sidenav Level 2](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-sidenav--nci-sidenav-level-2)
-  * [NCI Sidenav Level 3](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-sidenav--nci-sidenav-level-3)IDK what this test is really for that the others do not cover.
-  * [NCI Sidenav Long Titles](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-sidenav--nci-sidenav-long-titles)
-  * [NCI Sidenav Full](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-sidenav--nci-sidenav-full)
+* 📁 Test Cases
+  * [L1 Long Titles](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-sidenav--nci-sidenav-long-titles)
+  * [Cancergov Full](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-sidenav--nci-sidenav-full)
 </details>
 
 <details>
-<summary>Site Alert</summary>
+<summary>📁 Site Alert</summary>
 
-* Default
+* 📁 Default
   * Default
   * Dismissible
-* Modifiers
-  * Emergency default
-  * Emergency slim
-  * Dismissible emergency default
-  * Dismissible emergency slim
-  * Info default
-  * Info slim
-  * Dismissible info default
-  * Dismissible emergency slim
-* Variants
+* 📁 Modifiers
+  * 📁 Emergency
+    * Emergency default
+    * Emergency slim
+    * Dismissible emergency default
+    * Dismissible emergency slim
+  * 📁 Info
+    * Info default
+    * Info slim
+    * Dismissible info default
+    * Dismissible emergency slim
+* 📁 Variants
   * Slim
   * Dismissible
-* Test cases
+* 📁 Test cases
   * Emergency default with two column list
   * Info default with two column list
 </details>
