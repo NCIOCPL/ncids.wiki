@@ -285,29 +285,21 @@
 </details>
 
 <details>
-<summary>Skipnav</summary>
+<summary>📁 Skipnav</summary>
 
-* Default
-  * .
-* Modifiers
-  * .
-* Variants
-  * .
-* Test cases
-  * .
+* 📁 Default
+  * [Default English](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-skipnav--default)
+  * Default Spanish
+
 </details>
 
 <details>
 <summary>Summary Box</summary>
 
-* Default
-  * .
-* Modifiers
-  * .
-* Variants
-  * .
-* Test cases
-  * .
+* 📁 Default
+  * Default
+* 📁 Test cases
+  * Summary Box Row
 </details>
 
 -----------------------------------------
