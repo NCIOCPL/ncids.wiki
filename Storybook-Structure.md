@@ -294,7 +294,7 @@
 </details>
 
 <details>
-<summary>Summary Box</summary>
+<summary>📁 Summary Box</summary>
 
 * 📁 Default
   * Default
