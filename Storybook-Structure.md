@@ -29,15 +29,25 @@
 ## Components
 
 <details>
-<summary>Accordion<sup>**</sup></summary>
+<summary>📁 Accordion<sup>**</sup></summary>
 
 * 📁 Default
   * Default
-  * Multiselectable
+  * Default - Multiselectable
 * 📁 Variants
   * 📁 Bordered
     * Bordered
-    * Multiselectable bordered
+    * Bordered - Multiselectable
+* 📁 Test Cases
+  * 📁 Basic HTML
+    * Nested Example
+    * No JS
+  * 📁 Cancer.gov HTML
+    * Sample Article
+    * Nested
+    * No JS
+  * 📁 USWDS
+    * 
 </details>
 
 <details>
