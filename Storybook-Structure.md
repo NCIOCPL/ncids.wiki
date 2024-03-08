@@ -51,7 +51,7 @@
 </details>
 
 <details>
-<summary>📁 Autocomplete<sup>**</sup></summary>
+<summary>📁 Autocomplete</summary>
 
 * 📁 Default
   * [Example with Match Enabled](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-autocomplete--default)
