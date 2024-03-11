@@ -22,7 +22,10 @@ There are 2 use cases for this lerna package:
 
 >**_NOTE:_** We are currently discussing if this should be a sub-lerna and each individual component should be its own lerna/npm package. This way you only `npm install` those packages you need. If this occurs, we would still keep this package for those without build systems they could still download the entire JS collection.
 
-### ncids-react
+### ~~ncids-react~~
+> [!NOTE]
+> For the foreseeable future there will not be a ncids-react package.
+
 This is the implementation for React components. The npm package will be published to the NCIOCPL organization's GitHub registry. Any site/application built using these components must also include ncids-css. The storybook output will be published to a subdirectly under the designsystem.cancer.gov site.
 
 >**_NOTE:_** We are currently discussing if this should be a sub-lerna and each individual component should be its own lerna/npm package. This way you only `npm install` those packages you need. If this occurs, we would most likely remove this package. (Although we may keep it to easily publish out the Storybook files from all of the sub-packages)
