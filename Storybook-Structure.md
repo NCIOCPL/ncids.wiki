@@ -54,8 +54,8 @@
 <summary>📁 Autocomplete</summary>
 
 * 📁 Default
-  * [Example with Match Enabled](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-autocomplete--default)
-  * [Example with Match Disabled](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-autocomplete--match-disabled)
+  * [Match Enabled](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-autocomplete--default)
+  * [Match Disabled](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-autocomplete--match-disabled)
 * 📁 Test Cases
   * No JS
 
@@ -136,11 +136,11 @@
 <details>
 <summary>📁 Collection</summary>
 
-* Default
-  * Example (no media or calendar)
-  * Example with media
-  * Example with calendar
-* Variants
+* 📁 Default
+  * Default
+  * Media
+  * Calendar
+* 📁 Variants
   * Condensed
 
 </details>
@@ -214,8 +214,8 @@
 <summary>📁 Hero</summary>
 
 * 📁 Default
-  * [Example without button](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-hero--default)
-  * [Example with Button](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-hero--with-button)
+  * [Without button](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-hero--default)
+  * [With Button](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-hero--with-button)
 * 📁 Modifiers
   * 📁 Dark 
     * [Dark without button](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-hero--dark)
@@ -232,8 +232,8 @@
 <summary>📁 List</summary>
 
 * 📁 Default
-  * Example with Ordered List
-  * Example with Unordered List
+  * Ordered List
+  * Unordered List
 * 📁 Modifiers
   * Two-Column List (Note: This needs to be created)
   * Unstyled List
@@ -320,8 +320,8 @@
   <summary><h3>nci-autocomplete</h3></summary>
 
 * Default
-  * [Example with Match Enabled](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-autocomplete--default)<sup>†</sup>
-  * [Example with Match Disabled](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-autocomplete--match-disabled)<sup>†</sup>
+  * [Match Enabled](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-autocomplete--default)<sup>†</sup>
+  * [Match Disabled](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-autocomplete--match-disabled)<sup>†</sup>
 * Test Cases
     * [Below Min](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-autocomplete--below-min)<sup>††</sup>
     * [Min Msg](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-autocomplete--min-msg)<sup>††</sup>
