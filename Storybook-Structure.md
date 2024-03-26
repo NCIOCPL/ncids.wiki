@@ -113,8 +113,6 @@
   * 📁 Outline
     * Outline Button
     * Outline Anchor
-  * 📁 Unstyled
-    * Unstyled
 * 📁 Test cases
   * Unsupported Outline Colors
 
