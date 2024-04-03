@@ -17,7 +17,7 @@
   * Default
   * Variants
   * Modifiers
-  * Test cases
+  * Test Cases
     * Cgov - when there is a strong need to test Cgov HTML with NCIDS JS
     * USWDS - when there is a need to test USWDS HTML with NCIDS JS
 
@@ -82,7 +82,7 @@
 * 📁 Variants
   * 📁 Wrap
     * [Wrap](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-breadcrumb--wrap)
-* 📁 Test cases
+* 📁 Test Cases
   * Default with Very Long Content
   * Wrap with Very Long Content
 </details>
@@ -117,7 +117,7 @@
     * Outline Anchor (Outline Primary, Outline Secondary, Outline Inverse)
   * :file_folder: Unstyled
     * Unstyled (Default; Big; Small; Full Width; Icon, Left; Icon, Right)
-* :file_folder: Test cases
+* :file_folder: Test Cases
   * Unsupported Outline Colors (Primary, Secondary, Accent Cool, Accent Warm, Base)
 </details>
 
@@ -151,7 +151,7 @@
 
 * 📁 Default
   * [Default](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-cta-strip--default)
-* 📁 Test cases
+* 📁 Test Cases
   * [Default Long](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-cta-strip--default-long)
   * [Default Spanish](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-cta-strip--default-spanish)
 </details>
@@ -177,7 +177,7 @@
   * 📁 Guide Card with Image and Description
     * Have Guide Card with Image and Description as a single card w/o a heading
     * [Title Aligned Card Group](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-guide-card--guide-card-with-image-and-description&globals=backgrounds.value:!hex(F8F8F8))
-* 📁 Test cases
+* 📁 Test Cases
   * Guide Card with Image and Description without Description
   * Guide Card with Image and Description without Image
   * Title Aligned Card Group without Description
@@ -193,7 +193,7 @@
 * 📁 Variants
   * Header with Mega Menu English
   * Header with Mega Menu Spanish
-* 📁 Test cases
+* 📁 Test Cases
   * 📁 Default
     * No JS
     * 📁 Logos
@@ -255,7 +255,7 @@
     * Dark Theme With Image
 * 📁 Variants
   * [With Image](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-nci-promo-block--light-with-image)
-* 📁 Test cases
+* 📁 Test Cases
   * Default No Description
   * Default With Image No Description
 </details>
@@ -290,7 +290,7 @@
 * 📁 Variants
   * Slim
   * Dismissible
-* 📁 Test cases
+* 📁 Test Cases
   * Emergency default with two column list
   * Info default with two column list
 </details>
@@ -309,7 +309,7 @@
 
 * 📁 Default
   * Default
-* 📁 Test cases
+* 📁 Test Cases
   * Summary Box Row
 </details>
 
