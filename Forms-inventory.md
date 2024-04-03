@@ -409,7 +409,7 @@ They may be used as input or button elements as long as the attribute `type="sub
 > We should consider removing this from our patch. It copies *some* of the styles from the password component, but none of the functionality. And is unused by USWDS.
 
 
-# Form component
+# Form components
 
 ## Validation 
 
