@@ -18,12 +18,14 @@
   * Variants
   * Modifiers
   * Test cases
+    * Cgov - when there is a strong need to test Cgov HTML with NCIDS JS
+    * USWDS - when there is a need to test USWDS HTML with NCIDS JS
 
 ### USWDS Passthroughs
 
 * USWDS
-  * Component
-    * 100% duplication of USWDS component files
+  * Components
+    * ??? - Duplication of USWDS stories
 
 
 ## Components
