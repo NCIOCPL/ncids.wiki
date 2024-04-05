@@ -101,9 +101,9 @@
     * :file_folder: Small
       * [Small Button](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--nci-small) (Primary, Secondary, Accent Cool, Accent Warm, Base, Outline Primary, Outline Secondary, Outline Inverse)
       * Small Anchor (Primary, Secondary, Accent Cool, Accent Warm, Base, Outline Primary, Outline Secondary, Outline Inverse)
-  * :file_folder: Full-width
-    * [Full-width Button](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--nci-full-width)  (Primary, Secondary, Accent Cool, Accent Warm, Base, Outline Primary, Outline Secondary, Outline Inverse)
-    * Full-width Anchor  (Primary, Secondary, Accent Cool, Accent Warm, Base, Outline Primary, Outline Secondary, Outline Inverse)
+  * :file_folder: Full Width
+    * [Full Width Button](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--nci-full-width)  (Primary, Secondary, Accent Cool, Accent Warm, Base, Outline Primary, Outline Secondary, Outline Inverse)
+    * Full Width Anchor  (Primary, Secondary, Accent Cool, Accent Warm, Base, Outline Primary, Outline Secondary, Outline Inverse)
   * :file_folder: Icon
     * :file_folder: Icon, left
       * [Icon, left Button](https://designsystem-dev.cancer.gov/develop/storybook/?path=/story/components-usa-button--icon-button)  (Primary, Secondary, Accent Cool, Accent Warm, Base, Outline Primary, Outline Secondary, Outline Inverse)
