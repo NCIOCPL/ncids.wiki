@@ -102,14 +102,17 @@ From ncids root:
    4. Update `version` element in the root package.json to reflect the new number
       * Lerna version will not bump it. 
    5. Review the changes to the package.json and lerna.json files to make sure it is only version bumping.
-   6. `git commit -m "Bumping package for vX.Y.Z"`
+      * So this looks like it will change `workspace: *` to `workspace:X.Y.Z`. This should be changed back to `workspace: *` and a `pnpm install` must be run to update the lockfile (which then should end up showing 0 changes)
+   6. `git commit -am "Bumping package for vX.Y.Z"`
    6. `git push -u origin release/vX.Y.Z`
 2. Build and Test a Beta Package.
    1. Clone the repo to a new location.
    2. `git checkout release/vX.Y.Z`
-   3. `lerna bootstrap -- --frozen-lockfile`
+   3. `pnpm install`
    4. `lerna version --no-git-tag-version X.Y.Z-beta.N` where X.Y.Z are the version number in the lerna.json and N is the next beta for the release, starting with 1. E.g., `1.2.3-beta.1`
-   5. `lerna publish --force-publish --no-push --yes from-package`
+   4. `git commit -am "trash commit"`
+      * DO NOT PUSH THIS COMMIT! However, `lerna publish` won't publish with outstanding commits.
+   5. `lerna publish --dist-tag beta --force-publish --no-push --yes from-package`
       * The package should show in github after a few minutes.
    6. Delete your clone.
    7. Test. Apply bug fixes to release branch. Repeat.
