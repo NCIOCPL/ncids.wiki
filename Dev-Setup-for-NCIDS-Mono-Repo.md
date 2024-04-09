@@ -19,7 +19,7 @@ Follow instructions at https://github.com/nvm-sh/nvm?tab=readme-ov-file#installi
 
 ### Step 4: Install Lerna
 
-```npm install -g lerna@~6.6.2```
+```npm install -g lerna@~8.1.2```
 
 ### Step 5: Install gh
 
