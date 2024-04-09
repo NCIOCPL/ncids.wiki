@@ -1,5 +1,3 @@
-**System M1 Mac Book Pro 2021**
-
 ## Phase 1: Install the basic packages and tools
 
 Open a terminal window and check to see if node is installed (OSX comes with v16.xx.x as of this edit)
