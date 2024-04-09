@@ -23,7 +23,7 @@ Follow instructions at https://github.com/nvm-sh/nvm?tab=readme-ov-file#installi
 
 ### Step 5: Install gh
 
-```npm install gh```
+```brew install gh```
 
 ## Phase 2: Authenticating to the NCIDS npm registry
 
