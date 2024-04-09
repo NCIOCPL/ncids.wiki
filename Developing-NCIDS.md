@@ -51,7 +51,7 @@ There is an open TODO to figure out how this all might work from an external rep
 
 ## Publishing 
 
-### Publishing a Beta Version
+### Publishing a Pre-release Version
 You must be added to the [NCIOCPL](https://github.com/NCIOCPL) organization and be logged in in order to publish a new package.
 
 `npm login`:
