@@ -1,7 +1,5 @@
 ## Phase 1: Install the basic packages and tools
 
-Open a terminal window and check to see if node is installed (OSX comes with v16.xx.x as of this edit)
-
 ### Step 1: Install NVM
 
 Follow instructions at https://github.com/nvm-sh/nvm?tab=readme-ov-file#installing-and-updating
@@ -60,3 +58,12 @@ Follow instructions at https://github.com/nvm-sh/nvm?tab=readme-ov-file#installi
 Now you can start editing and doing work on NCIDS. 
 
 - ***Note*** your first push to a repo might ask you to visit a SSO page for NCI/CBIIT - copy the url from the terminal window and paste into a browser.
+
+## Phase 4: Admins
+
+### Preparing for a release
+
+1. Download [hub](https://github.com/mislav/hub/tree/master)
+2. Follow the steps for [publishing](https://github.com/NCIOCPL/ncids/wiki/Developing-NCIDS#publishing)
+
+If you experience a bad credentials warning trying to do a release, update your token at `~/.config/hub`
