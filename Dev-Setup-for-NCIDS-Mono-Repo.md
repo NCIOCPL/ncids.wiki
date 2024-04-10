@@ -5,6 +5,9 @@
 Follow instructions at https://github.com/nvm-sh/nvm?tab=readme-ov-file#installing-and-updating
 
 ### Step 2: Install Node (proper version currently lts/hydrogen)
+
+If the repository has a `.nvmrc` file, you may:
+
 1. ```cd <repo_root>```
 2. ```nvm install```
 3. ```nvm use```
@@ -17,7 +20,9 @@ Follow instructions at https://github.com/nvm-sh/nvm?tab=readme-ov-file#installi
 
 ```npm install -g lerna@~8.1.2```
 
-### Step 5: Install gh
+### Step 5: Install [brew](https://brew.sh/)
+
+### Step 6: Install gh
 
 ```brew install gh```
 
@@ -59,11 +64,19 @@ Now you can start editing and doing work on NCIDS.
 
 - ***Note*** your first push to a repo might ask you to visit a SSO page for NCI/CBIIT - copy the url from the terminal window and paste into a browser.
 
+### "It's not working"
+
+1. `pnpm clean:node_modules`
+2. `pnpm install`
+3. Try again, then phone a friend.
+
 ## Phase 4: Admins
 
 ### Preparing for a release
 
 1. Download [hub](https://github.com/mislav/hub/tree/master)
+   ```brew install hub```
+
 2. Follow the steps for [publishing](https://github.com/NCIOCPL/ncids/wiki/Developing-NCIDS#publishing)
 
 If you experience a bad credentials warning trying to do a release, update your token at `~/.config/hub`
