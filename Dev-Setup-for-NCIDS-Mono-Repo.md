@@ -3,6 +3,7 @@
 ### Step 1: Install NVM
 
 Follow instructions at https://github.com/nvm-sh/nvm?tab=readme-ov-file#installing-and-updating
+* **Do not** install nvm or node any other way.
 
 ### Step 2: Install Node (proper version currently lts/hydrogen)
 
@@ -12,17 +13,19 @@ If the repository has a `.nvmrc` file, you may:
 2. ```nvm install```
 3. ```nvm use```
 
-### Step 3: Install PNPM
+### Step 3: Install [pnpm](https://pnpm.io/)
 
 ```npm install -g pnpm```
 
-### Step 4: Install Lerna
+### Step 4: Install [Lerna](https://lerna.js.org/)
 
 ```npm install -g lerna@~8.1.2```
 
-### Step 5: Install [brew](https://brew.sh/)
+### Step 5: Install [Brew](ttps://brew.sh/)
 
-### Step 6: Install gh
+Follow the instructions at https://brew.sh/
+
+### Step 6: Install [gh](https://cli.github.com/)
 
 ```brew install gh```
 
