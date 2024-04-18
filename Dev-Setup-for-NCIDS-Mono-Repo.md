@@ -3,7 +3,7 @@
 ### Step 1: Install NVM
 
 Follow instructions at https://github.com/nvm-sh/nvm?tab=readme-ov-file#installing-and-updating
-* **Do not** install nvm or node any other way.
+* **Do not** install nvm or node any other way. **DO NOT** install with Brew.
 
 ### Step 2: Install Node (proper version currently lts/hydrogen)
 
