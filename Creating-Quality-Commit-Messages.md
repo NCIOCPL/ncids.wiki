@@ -16,16 +16,16 @@ Closes #TICKET-NUMBER
 ## Guidelines for quality commit messages
 
 1. **Include ticket number:** Start your commit message with the ticket number in parentheses to link it to the corresponding ticket.
-2. **Use imperative mood:** Write the title in the imperative mood, indicating what action the commit will preform if merged to the repository.
+2. **Use action words:** Write the subject of your commit indicating what action the commit will preform if merged to the repository (update, add, fix, remove).
    > A properly formed Git commit subject line should always be able to complete the following sentence: If applied, this commit will your [subject line here]
    > For example:
-   > * If applied, this commit will [refactor subsystem X for readability]
-   > * If applied, this commit will [update getting started documentation]
-   > * If applied, this commit will [remove deprecated methods]
-   > * If applied, this commit will [release version 1.0.0]
-   > * If applied, this commit will [merge pull request #123 from user/branch]
+   > * If applied, this commit will **[refactor subsystem X for readability]**
+   > * If applied, this commit will **[update getting started documentation]**
+   > * If applied, this commit will **[remove deprecated methods]**
+   > * If applied, this commit will **[release version 1.0.0]**
+   > * If applied, this commit will **[merge pull request #123 from user/branch]**
 
-3. **Provide details:** Use bullet points to list any additional work required to complete the ticket and any relevant information or context about the changes made.
+3. **Provide details:** Use bullet points in the description to list any additional work required to complete the ticket and any relevant information or context about the changes made.
 4. **Closing the ticket:** End the commit message with `Closes #TICKET-NUMBER` to mark the ticket as completed on merge.
 
 ## Example
