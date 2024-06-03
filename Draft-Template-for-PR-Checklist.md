@@ -4,7 +4,7 @@
 Items that the author of the PR is responsible for checking before submitted the PR.
 
 ### General:
-- [ ] I have reviewed the accepted criteria defined in the ticket and ensured the work has been completed.
+- [ ] II have reviewed the acceptance criteria defined in the ticket and ensured the work has been completed.
 - [ ] The commit message passes [all quality commit message standards](https://github.com/NCIOCPL/ncids/wiki/Creating-Quality-Commit-Messages).
 - [ ] Unit tests have been updated or created to reflect any javascript changes.
 - [ ] Storybook scenarios have been updated or created to reflect any html/css/js changes.
@@ -22,6 +22,8 @@ Items the product team is responsible for reviewing.
 
 ### General:
 - [ ] There are no unexpected or unapproved regression image changes. 
+- [ ] Functionality of interactive elements meet the acceptance criteria.
+- [ ] The product is visually and functionally the same across the different browsers.
 
 ### Accessibility: 
 - [ ] AxeDev Tools: there are no new or outstanding accessibility issues introduced in this PR.
