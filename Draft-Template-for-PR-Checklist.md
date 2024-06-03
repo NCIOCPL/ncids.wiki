@@ -4,10 +4,10 @@
 Items that the author of the PR is responsible for checking before submitted the PR.
 
 ### General:
+- [ ] I have reviewed the accepted criteria defined in the ticket and ensured the work has been completed.
 - [ ] The commit message passes [all quality commit message standards](https://github.com/NCIOCPL/ncids/wiki/Creating-Quality-Commit-Messages).
 - [ ] Each single commit closes exactly one ticket.
-- [ ] I have reviewed the accepted criteria defined in the ticket and ensured the work has been completed.
-- [ ] There are no unexpected regressed images.
+- [ ] There are no unexpected regression image changes. 
 
 ### Accessibility: 
 - [ ] WCAG 2.1 Level AA requirements have been met.
@@ -15,13 +15,14 @@ Items that the author of the PR is responsible for checking before submitted the
 ### Development:
 - [ ] Any new or updated javascript code has appropriate unit test coverage.
 - [ ] New or updated breakpoints have regression images.
-- [ ] Breaking changes have been thoroughly documented
+- [ ] Breaking changes have been thoroughly documented.
 
 ## Product Reviewer PR Checklist
 Items the product team is responsible for reviewing.
 
 ### General:
 - [ ] There are no unexpected or unapproved regression image changes. 
+
 ### Accessibility: 
 - [ ] AxeDev Tools: there are no new or outstanding accessibility issues introduced in this PR. (Specify)
 - [ ] Lighthouse: scores have not noticeably decreased during this PR. (Specify)
