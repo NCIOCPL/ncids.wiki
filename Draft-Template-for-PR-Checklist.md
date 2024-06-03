@@ -34,7 +34,7 @@ Items the product team is responsible for reviewing.
 Items the design team is responsible for reviewing.  
 
 ### General:
-- [ ] New or updated features introduced in this PR are mobile-first.
+- [ ] New or updated features introduced in this PR are developed mobile-first.
 - [ ] Breakpoint changes and regression images match those breakpoints.
 - [ ] This PR has been tested in all supported browsers at all breakpoints.
 
