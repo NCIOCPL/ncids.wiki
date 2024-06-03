@@ -7,7 +7,7 @@ Items that the author of the PR is responsible for checking before submitted the
 - [ ] The commit message passes [all quality commit message standards](https://github.com/NCIOCPL/ncids/wiki/Creating-Quality-Commit-Messages).
 - [ ] Each single commit closes exactly one ticket.
 - [ ] I have reviewed the accepted criteria defined in the ticket and ensured the work has been completed.
-- [ ] Things have not regressed on non new features.
+- [ ] There are no unexpected regressed images.
 
 ### Accessibility: 
 - [ ] WCAG 2.1 Level AA requirements have been met.
