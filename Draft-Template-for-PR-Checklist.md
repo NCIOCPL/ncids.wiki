@@ -14,9 +14,8 @@ Items that the author of the PR is responsible for checking before submitted the
 
 ### Development:
 - [ ] Any new or updated javascript code has appropriate unit test coverage.
-- [ ] New or updated breakpoints regressions added
-- [ ] Stories + regressions
-- [ ] Breaking changes have been thoroughly documented.
+- [ ] New or updated breakpoints have regression images.
+- [ ] Breaking changes have been thoroughly documented
 
 ## Product Reviewer PR Checklist
 Items the product team is responsible for reviewing.
