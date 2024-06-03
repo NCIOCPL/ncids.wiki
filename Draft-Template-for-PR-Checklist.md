@@ -7,7 +7,8 @@ Items that the author of the PR is responsible for checking before submitted the
 - [ ] I have reviewed the accepted criteria defined in the ticket and ensured the work has been completed.
 - [ ] The commit message passes [all quality commit message standards](https://github.com/NCIOCPL/ncids/wiki/Creating-Quality-Commit-Messages).
 - [ ] Each single commit closes exactly one ticket.
-- [ ] There are no unexpected regression image changes. 
+- [ ] Unit tests have been updated or created to reflect any javascript changes.
+- [ ] Storybook scenarios have been updated or created to reflect any html/css/js changes.
 
 ### Accessibility: 
 - [ ] WCAG 2.1 Level AA requirements have been met.
@@ -24,25 +25,25 @@ Items the product team is responsible for reviewing.
 - [ ] There are no unexpected or unapproved regression image changes. 
 
 ### Accessibility: 
-- [ ] AxeDev Tools: there are no new or outstanding accessibility issues introduced in this PR. (Specify)
-- [ ] Lighthouse: scores have not noticeably decreased during this PR. (Specify)
-- [ ] Wave: there are no new errors or contrast errors introduced in this PR. (Specify)
+- [ ] AxeDev Tools: there are no new or outstanding accessibility issues introduced in this PR.
+- [ ] Lighthouse: scores have not noticeably decreased during this PR.
+- [ ] Wave: there are no new errors or contrast errors introduced in this PR.
 
 ## Design Reviewer PR Checklist
 Items the design team is responsible for reviewing.  
 
 ### General:
 - [ ] New or updated features introduced in this PR are mobile-first.
-- [ ] Breakpoint changes and regression images match those breakpoints ;D
+- [ ] Breakpoint changes and regression images match those breakpoints.
 - [ ] This PR has been tested in all supported browsers at all breakpoints.
 
 ## Developer Reviewer PR Checklist
 Items the developer team is responsible for reviewing. 
 
 ### General:
-- [ ] Code TODO
-- [ ] Stories TODO
-- [ ] Tests TODO
+- [ ] New code passes code quality standards.
+- [ ] The expected Storybook stories have been added or updated for the new or updated feature.
+- [ ] The expected unit tests have been added or updated for the new or updated feature.
 
 ### Accessibility: 
 - [ ] VoiceOver: Described content matches with what was expected. 
