@@ -37,7 +37,7 @@ Items the design team is responsible for reviewing.  
 - [ ] This PR has been tested in all supported browsers at all breakpoints.
 
 ## Developer Reviewer PR Checklist
-Items the developer team is responsible for reviewing. 
+Items the development team is responsible for reviewing. 
 
 ### General:
 - [ ] New code passes code quality standards.
