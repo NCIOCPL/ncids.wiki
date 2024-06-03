@@ -4,7 +4,7 @@
 Items that the author of the PR is responsible for checking before submitted the PR.
 
 ### General:
-- [ ] II have reviewed the acceptance criteria defined in the ticket and ensured the work has been completed.
+- [ ] I have reviewed the acceptance criteria defined in the ticket and ensured the work has been completed.
 - [ ] The commit message passes [all quality commit message standards](https://github.com/NCIOCPL/ncids/wiki/Creating-Quality-Commit-Messages).
 - [ ] Unit tests have been updated or created to reflect any javascript changes.
 - [ ] Storybook scenarios have been updated or created to reflect any html/css/js changes.
