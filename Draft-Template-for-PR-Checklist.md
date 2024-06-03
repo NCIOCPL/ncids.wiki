@@ -13,9 +13,9 @@ Items that the author of the PR is responsible for checking before submitted the
 - [ ] WCAG 2.1 Level AA requirements have been met.
 
 ### Development:
-- [ ] Any new or updated javascript code has appropriate unit test coverage.
+- [ ] Any new or updated javascript code has 100% unit test coverage.
 - [ ] New or updated breakpoints have regression images.
-- [ ] Breaking changes have been thoroughly documented.
+- [ ] Breaking changes have been thoroughly documented in the PR.
 
 ## Product Reviewer PR Checklist
 Items the product team is responsible for reviewing.
@@ -42,7 +42,7 @@ Items the design team is responsible for reviewing.  
 Items the development team is responsible for reviewing. 
 
 ### General:
-- [ ] New code passes code quality standards.
+- [ ] New code passes code quality standards set by industry standards.
 - [ ] The expected Storybook stories have been added or updated for the new or updated feature.
 - [ ] The expected unit tests have been added or updated for the new or updated feature.
 
