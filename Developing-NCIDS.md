@@ -95,6 +95,7 @@ From ncids root:
 #### Publishing Steps for Prod Release
 1. Prep the release branch (**NOTE:** You must have push access for release branches)
    1. Checkout develop
+   3. `pnpm install`
    2. `git checkout -b release/vX.Y.Z`
       * Where vX.Y.Z is an actual version number, e.g., v1.2.3. (This should be greater than whatever the current version is)
    3. `lerna version --no-git-tag-version X.Y.Z` 
