@@ -147,7 +147,7 @@ From ncids root:
     1. Navigate to the [Releases](https://github.com/NCIOCPL/ncids/releases) page
     2. Click on 'Edit' icon
     3. Click 'Generate Release Notes' Button and Save
-8. Publish the documentation site (You need access to Akamai for this)
+8. Publish the documentation site (You need access to Akamai for this) - In this section you should *really* refer to the version in package.json as the vX.Y.Z format below. (e.g., if you are automating these steps, look there)
    1. `git checkout main`
    2. Build the current-release.zip package for https://designsystem.cancer.gov/
       1. `pnpm install`
