@@ -117,33 +117,31 @@ From ncids root:
       * The package should show in github after a few minutes.
    6. Delete your clone.
    7. Test. Apply bug fixes to release branch. Repeat.
-3.  (NEED TO BE ADMIN) Merge the release to main
-         1. Verify your LOCAL release branch is up to date
-            1. `git checkout release/vX.Y.Z`
-            2. `git pull`
-            3. `git log` and verify the HEAD commit hash matches what you see for that branch in github.
-	 1. Checkout main
-	    * `git checkout main`
-	 2. Make sure you are up to date
-	    * `git pull`
-	 3. Merge the release branch
-            * `git merge --no-ff release/vX.Y.Z -m "Merging release vX.Y.Z"`
-	 4. Push the main branch
-	    * `git push`
-	 5. Create the release
-	    * `hub release create -t release/vX.Y.Z -m "vX.Y.Z Release" vX.Y.Z`
+3. (NEED TO BE ADMIN) Merge the release to main
+   1. Make a fresh clone of the repo to a temporary location
+   2. `git log release/vX.Y.Z` and verify the HEAD commit hash matches what you see for that branch in github.
+   3. Checkout main
+      * `git checkout main`
+   4. Make sure you are up to date
+      * `git pull`
+   3. Merge the release branch
+      * `git merge --no-ff release/vX.Y.Z -m "Merging release vX.Y.Z"`
+   4. Push the main branch
+      * `git push`
+   5. Create the release
+      * `hub release create -t release/vX.Y.Z -m "vX.Y.Z Release" vX.Y.Z`
 4. (NEED TO BE ADMIN) Publish the packages. This uses the version from all the package.json files and avoids running lerna version, as well as skip pushing a commit. I.E. It just publishes. (This will be done on your main branch)
    * `pnpm install`
    * `lerna publish --force-publish --no-push --yes from-package`
 5. (NEED TO BE ADMIN) Merge to develop
-	 1. Checkout develop
-	    * `git checkout develop`
-	 2. Make sure you are up to date
-	    * `git pull`
-	 3. Merge the release branch
+   1. Checkout develop
+      * `git checkout develop`
+   2. Make sure you are up to date
+      * `git pull`
+   3. Merge the release branch
       * `git merge --no-ff release/vX.Y.Z -m "Merging release vX.Y.Z"`
-	 4. Push the main branch
-	    * `git push`
+   4. Push the main branch
+      * `git push`
 6. Remove the release branch.
 7. Generate release notes
     1. Navigate to the [Releases](https://github.com/NCIOCPL/ncids/releases) page
@@ -154,5 +152,6 @@ From ncids root:
    2. Build the current-release.zip package
       1. `pnpm install`
       2. `pnpm run docs-artifact`
+         * This will take a number of minutes (over 6min when I ran it) and look like it is hanging.
       3. Verify there were no errors in the build.
       4.  
