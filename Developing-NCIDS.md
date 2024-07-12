@@ -142,16 +142,21 @@ From ncids root:
       * `git merge --no-ff release/vX.Y.Z -m "Merging release vX.Y.Z"`
    4. Push the main branch
       * `git push`
-6. Remove the release branch.
+6. (NEED TO BE ADMIN) Remove the release branch.
 7. Generate release notes
     1. Navigate to the [Releases](https://github.com/NCIOCPL/ncids/releases) page
     2. Click on 'Edit' icon
     3. Click 'Generate Release Notes' Button and Save
 8. Publish the documentation site
    1. `git checkout main`
-   2. Build the current-release.zip package
+   2. Build the current-release.zip package for https://designsystem.cancer.gov/
       1. `pnpm install`
       2. `pnpm run docs-artifact`
          * This will take a number of minutes (over 6min when I ran it) and look like it is hanging.
       3. Verify there were no errors in the build.
-      4.  
+      4. `cd dist/documentation-site`
+      5. `zip -r ../../current-release.zip .`
+         * This will put the file in the repo root. We want this because dist is deleted before a doc-site build starts.
+   3. Build an archive for https://designsystem.cancer.gov/past-releases/vX.Y.Z
+      1. `cd ../..` - go back to the root of the repo.
+      2. 
