@@ -117,21 +117,25 @@ From ncids root:
       * The package should show in github after a few minutes.
    6. Delete your clone.
    7. Test. Apply bug fixes to release branch. Repeat.
-3. Merge the release to main
+3.  (NEED TO BE ADMIN) Merge the release to main
+         1. Verify your LOCAL release branch is up to date
+            1. `git checkout release/vX.Y.Z`
+            2. `git pull`
+            3. `git log` and verify the HEAD commit hash matches what you see for that branch in github.
 	 1. Checkout main
 	    * `git checkout main`
 	 2. Make sure you are up to date
 	    * `git pull`
 	 3. Merge the release branch
-      * `git merge --no-ff release/vX.Y.Z -m "Merging release vX.Y.Z"`
+            * `git merge --no-ff release/vX.Y.Z -m "Merging release vX.Y.Z"`
 	 4. Push the main branch
 	    * `git push`
 	 5. Create the release
 	    * `hub release create -t release/vX.Y.Z -m "vX.Y.Z Release" vX.Y.Z`
-4. Publish the packages. This uses the version from all the package.json files and avoids running lerna version, as well as skip pushing a commit. I.E. It just publishes.
-   * `lerna bootstrap -- --frozen-lockfile`
+4. (NEED TO BE ADMIN) Publish the packages. This uses the version from all the package.json files and avoids running lerna version, as well as skip pushing a commit. I.E. It just publishes. (This will be done on your main branch)
+   * `pnpm install`
    * `lerna publish --force-publish --no-push --yes from-package`
-5. Merge to develop (NEED TO BE ADMIN)
+5. (NEED TO BE ADMIN) Merge to develop
 	 1. Checkout develop
 	    * `git checkout develop`
 	 2. Make sure you are up to date
@@ -145,3 +149,10 @@ From ncids root:
     1. Navigate to the [Releases](https://github.com/NCIOCPL/ncids/releases) page
     2. Click on 'Edit' icon
     3. Click 'Generate Release Notes' Button and Save
+8. Publish the documentation site
+   1. `git checkout main`
+   2. Build the current-release.zip package
+      1. `pnpm install`
+      2. `pnpm run docs-artifact`
+      3. Verify there were no errors in the build.
+      4.  
