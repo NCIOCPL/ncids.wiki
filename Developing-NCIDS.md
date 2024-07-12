@@ -147,7 +147,7 @@ From ncids root:
     1. Navigate to the [Releases](https://github.com/NCIOCPL/ncids/releases) page
     2. Click on 'Edit' icon
     3. Click 'Generate Release Notes' Button and Save
-8. Publish the documentation site
+8. Publish the documentation site (You need access to Akamai for this)
    1. `git checkout main`
    2. Build the current-release.zip package for https://designsystem.cancer.gov/
       1. `pnpm install`
@@ -160,4 +160,41 @@ From ncids root:
    3. Build an archive for https://designsystem.cancer.gov/past-releases/vX.Y.Z
       1. `cd ../..` - go back to the root of the repo.
       2. `CI=true DOCS_PREFIX_PATH=/past-releases/vX.Y.Z STORYBOOK_BASE_HREF=/past-releases/vX.Y.Z/storybook EXAMPLE_SITE_PUBLIC_PATH=/past-releases/vX.Y.Z/example-site pnpm run docs-artifact`
-      3. 
+      3. Verify there were no errors in the build.
+      4. `cd dist/documentation-site`
+      5. `zip -r ../../vX.Y.Z.zip .`
+         * This will put the file in the repo root. We want this because dist is deleted before a doc-site build starts.
+   4. Push the zips to test.
+      1. `cd ../..` -- go back to the root of the repo
+      2. `scp current-release.zip ${NS_HOST}:/${CP_CODE}/current-release.zip`
+         * ${NS_HOST} should be the host name of the netstorage host.
+         * ${CP_CODE} should be the CP Code for the storage group.
+      3. `scp vX.Y.Z.zip ${NS_HOST}:/${CP_CODE}/past-releases/vX.Y.Z.zip`
+         * ${NS_HOST} should be the host name of the netstorage host.
+         * ${CP_CODE} should be the CP Code for the storage group.
+      4. `ssh ${NS_HOST} cms` to connect to the host.
+      5. `az2z /${CP_CODE}/current-release.zip`
+         * You know the deal with `${CP_CODE}`.
+         * The command should return `az2z: successfully indexed: /${CP_CODE}/current-release.zip`
+      6. `az2z /${CP_CODE}/past-releases/vX.Y.Z.zip`
+         * You know the deal with `${CP_CODE}` and `vX.Y.Z`.
+         * The command should return `az2z: successfully indexed: /${CP_CODE}/past-releases/vX.Y.Z.zip`
+      7. Clear the Akamai caches for https://designsystem-test.cancer.gov
+      7. Test that https://designsystem-test.cancer.gov looks like you expect.
+   4. Push the zips to prod.
+      1. Go to the repo root.
+      2. `scp current-release.zip ${NS_HOST}:/${CP_CODE}/current-release.zip`
+         * ${NS_HOST} should be the host name of the netstorage host.
+         * ${CP_CODE} should be the CP Code for the storage group.
+      3. `scp vX.Y.Z.zip ${NS_HOST}:/${CP_CODE}/past-releases/vX.Y.Z.zip`
+         * ${NS_HOST} should be the host name of the netstorage host.
+         * ${CP_CODE} should be the CP Code for the storage group.
+      4. `ssh ${NS_HOST} cms` to connect to the host.
+      5. `az2z /${CP_CODE}/current-release.zip`
+         * You know the deal with `${CP_CODE}`.
+         * The command should return `az2z: successfully indexed: /${CP_CODE}/current-release.zip`
+      6. `az2z /${CP_CODE}/past-releases/vX.Y.Z.zip`
+         * You know the deal with `${CP_CODE}` and `vX.Y.Z`.
+         * The command should return `az2z: successfully indexed: /${CP_CODE}/past-releases/vX.Y.Z.zip`
+      7. Clear the Akamai caches for https://designsystem.cancer.gov
+      7. Test that https://designsystem.cancer.gov looks like you expect.
