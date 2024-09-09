@@ -40,7 +40,7 @@ There is an open TODO to figure out how this all might work from an external rep
 ## Patching USWDS
 > [!CAUTION]
 > Patch files do not merge! So if you are rebasing from develop, and a recent commit modified the patch, you must throw away your patch and redo the patching steps.
-1. `pnpm patch @uswds/uswds@3.7.1` ***Note*** this should be whatever current version NCIDS is using. (check package.json)
+1. `pnpm patch @uswds/uswds@3.7.1` ***Note*** this should be whatever current version NCIDS is using in package.json
    * this gives you an long folder path like `'/Users/username/ncids/node_modules/.pnpm_patches/@uswds/uswds@3.7.1'` where you need to edit.
 2. Open the resulting folder in your editor and make changes
    * You can't test the changes until you commit them.
