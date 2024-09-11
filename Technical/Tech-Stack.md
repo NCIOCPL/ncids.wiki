@@ -15,30 +15,30 @@ These are the packages that are used in the various sub-packages. Not all of the
 The build toolchains are specific to each package, there are even differences between the versions. Below is the list of all the ones in use with descriptions, but check the package.json in each package to see what is in use. We are not going to include the webpack loaders or babel plugins here.
 |   Name   |    NPM    |   Description   |
 | -------- | --------- | --------------- |
-| Sass | sass | Pure JS based SASS processor. (node-sass is no longer supported) |
+| Sass | `sass` | Pure JS based SASS processor. (node-sass is no longer supported) |
 | PostCSS | `postcss` | CSS Transformers. This handles auto-prefixing of classes through the `autoprefixer` package. |
 | Typescript | `typescript` | The typescript transpiler |
-| Babel | babel | JS Transpiler |
-| Rollup | rollup | A newer Javascript packager |
-| Webpack | webpack | An older Javascript packager, but used by Gatsby and Storybook |
+| Babel | `babel` | JS Transpiler |
+| Rollup | `rollup` | A newer Javascript packager |
+| Webpack | `webpack` | An older Javascript packager, but used by Gatsby and Storybook |
 
 ### Testing
 The following are the testing tools used across many of the packages.
 
 |   Name   |    NPM    |   Description   |
 | -------- | --------- | --------------- |
-| Jest | jest | Unit Test Framework |
-| React Testing Library | @testing-library/react| React Component Testing |
-| ~~Cypress~~ | cypress / cypress-cucumber-preprocessor | Behavioral testing framework with Gherkin/Cucumber features. ** This has been put on hold for now ** |
-| Istanbul | nyc / istanbul-lib-coverage | Code coverage tool | 
-| Pa11y | pa11y-ci | Accessibility Testing. (This is only running against the example site for now until we setup storybook-pa11y) |
+| Jest | `jest` | Unit Test Framework |
+| React Testing Library | `@testing-library/react` | React Component Testing |
+| ~~Cypress~~ | `cypress` / `cypress-cucumber-preprocessor` | Behavioral testing framework with Gherkin/Cucumber features. ** This has been put on hold for now ** |
+| Istanbul | `nyc` / `istanbul-lib-coverage` | Code coverage tool | 
+| Pa11y | `pa11y-ci` | Accessibility Testing. (This is only running against the example site for now until we setup storybook-pa11y) |
 
 ### Storybook
 Storybook([storybook.js.org](https://storybook.js.org/)) is being used as a demonstration tool for components and other UI pieces for the design system.  We will be using Storybook v6(allowing composition of stories from various repos) and a few add-ons.
 
 |   Name   |    NPM    |   Description   |
 | -------- | --------- | --------------- |
-| Storybook React | @storybook/react | React version of Storybook for testing React components |  
+| Storybook React | `@storybook/react` | React version of Storybook for testing React components |  
 
 ### Other
 
