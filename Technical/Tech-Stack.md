@@ -30,6 +30,7 @@ The following are the testing tools used across many of the packages.
 | -------- | --------- | --------------- |
 | [Jest](https://jestjs.io/) | `jest` | Unit Test Framework with Code Coverage tool |
 | [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/) | `@testing-library/react` | React Component Testing |
+| [BackstopJS](https://garris.github.io/BackstopJS/) | `backstopjs` | Visual regression testing for components |
 | ~~Cypress~~ | `cypress` / `cypress-cucumber-preprocessor` | Behavioral testing framework with Gherkin/Cucumber features. ** This has been put on hold for now ** |
 | [Pa11y](https://pa11y.org/) | `pa11y-ci` | Accessibility Testing. (This is only running against the example site for now until we setup storybook-pa11y) |
 
