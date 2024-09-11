@@ -40,7 +40,11 @@ Storybook([storybook.js.org](https://storybook.js.org/)) is being used as a demo
 | -------- | --------- | --------------- |
 | Storybook React | @storybook/react | React version of Storybook for testing React components |  
 
+### Other
 
+|   Name   |    NPM    |   Description   |
+| -------- | --------- | --------------- |
+| Twig | `twig` | Twig template parser used by storybook and Gatsby that is used to generate component HTML in order to keep HTML in sync. |
 
 ## Documentation Site (docs)
 The static site generation uses Gatsby (version 5 as of 9/11/2024). However, Gatsby is made up of many different packages.
@@ -52,8 +56,6 @@ The static site generation uses Gatsby (version 5 as of 9/11/2024). However, Gat
 | Gatsby MDX plugin | `gatsby-plugin-mdx` | This allows us to write our documentation using MDX, which is Markdown with React |
 | Gatsby Image Remark Plugin | `gatsby-remark-images` | This is a Remark plugin for gatsby-plugin-mdx to handle images in our markdown content |
 | Gatsby Sass plugin | `gatsby-plugin-sass` | You know – for Sass! |
-| PrismJS | `prismjs` | Code syntax highlighting for code examples |
+| PrismJS | `prismjs` and `prism-react-renderer` | Code syntax highlighting for code examples |
 | Github Slugger | `github-slugger` | Allows for unique ids for `<h*>` headings using the text of the headings. |
 | Remark Github Flavored Markdown (GFM) plugin | `remark-gfm` | It does what it says, it allows us to use GFM (which means table support) in our markdown files. |
-
-
