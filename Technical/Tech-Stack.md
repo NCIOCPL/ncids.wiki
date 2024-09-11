@@ -52,7 +52,7 @@ The static site generation uses Gatsby (version 5 as of 9/11/2024). However, Gat
 | -------- | --------- | --------------- |
 | Gatsby | `gatsby` | The main Gatsby package for static site publishing |
 | Gatsby Image Processing | `gatsby-plugin-sharp` `gatsby-transformer-sharp` | This uses the Sharp library to transform image files and make them usable within content | 
-| Gatsby Filesystem Source Plugin | gatsby-source-filesystem | This finds files on the file system and ingests the content (usually using another plugin) |
+| Gatsby Filesystem Source Plugin | `gatsby-source-filesystem` | This finds files on the file system and ingests the content (usually using another plugin) |
 | Gatsby MDX plugin | `gatsby-plugin-mdx` | This allows us to write our documentation using MDX, which is Markdown with React |
 | Gatsby Image Remark Plugin | `gatsby-remark-images` | This is a Remark plugin for gatsby-plugin-mdx to handle images in our markdown content |
 | Gatsby Sass plugin | `gatsby-plugin-sass` | You know – for Sass! |
