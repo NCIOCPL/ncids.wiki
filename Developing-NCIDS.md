@@ -49,6 +49,20 @@ There is an open TODO to figure out how this all might work from an external rep
    * The pnpm-lock.yml should change, but only to reflect that the contents of the patch changed. (i.e. the hash changed)
      * Technically, when the lock is being updated, bug fix versions can be bumped. So the admin reviewing should determine if it is ok.
 
+## Backstop Images
+> [!IMPORTANT]
+> On newer Macs (m1 and above) images created for visual regression by ***github actions*** must completely replace the existing `/reference` folder.
+
+#### Steps to Create Reference Images
+
+1. Go to `https://github.com/NCIOCPL/ncids/actions/workflows/generate-bs-images.yml`
+   * Select the branch you wish to use under the ‘run workflow’ drop-down.
+   * Wait for the process to complete, usually takes about 15/20 minutes.
+2. Click on the `Generate Backstop Reference Images #xxx` that matches the branch you selected.
+   * Scroll to the bottom of the page to download the `backstopjs-reference` zip file.
+3. Rename the new file to `reference.zip` and extract to your local directory.
+4. Fully delete the existing folder and replace your newly unzipped reference folder into its place `ncids/testing/ncids-css-testing/.backstop/`
+
 ## Publishing 
 
 ### Publishing a Pre-release Version
