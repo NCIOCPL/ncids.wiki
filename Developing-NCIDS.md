@@ -48,7 +48,7 @@ There is an open TODO to figure out how this all might work from an external rep
    * The root `package.json` file should not be modified.
    * The pnpm-lock.yml should change, but only to reflect that the contents of the patch changed. (i.e. the hash changed)
      * Technically, when the lock is being updated, bug fix versions can be bumped. So the admin reviewing should determine if it is ok.
-4. Clean up your repo by deleting the folder `./node_modules/.pnpm_patches`
+4. Clean up your repo by deleting the temp folder `./node_modules/.pnpm_patches`
 
 ## Backstop Images
 > [!IMPORTANT]
