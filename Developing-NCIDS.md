@@ -213,3 +213,8 @@ From ncids root:
          * The command should return `az2z: successfully indexed: /${CP_CODE}/past-releases/vX.Y.Z.zip`
       7. Clear the Akamai caches for https://designsystem.cancer.gov
       7. Test that https://designsystem.cancer.gov looks like you expect.
+
+#### Documenting Prod Release Issues
+
+If a release to Production encounters an issue such that a redeployment, hotfix, patch, or significant investigative resources are required, log an item in the [Production Deployment Issue Tracker](https://nih.sharepoint.com/:x:/r/sites/NCI-OCPLPlatformSupport/_layouts/15/Doc.aspx?sourcedoc=%7B5C6BD829-CDB2-4A6A-B13A-07729615C9BC%7D&file=NCI_Digital_Platform_Prod_Issue_Tracker.xlsx&action=default&mobileredirect=true). This log will be reviewed quarterly, per KEM standards, to analyze and review the frequency and types of Production release issues we encounter in an effort to lessen their frequency and impact over time.
+
