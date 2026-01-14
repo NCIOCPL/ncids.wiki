@@ -169,34 +169,34 @@ From ncids root:
       2. `CI=true EXAMPLE_SITE_CDN_BASE_PATH=/cdn/vX.Y.Z DOCS_PREFIX_PATH=/ STORYBOOK_BASE_HREF=/storybook EXAMPLE_SITE_PUBLIC_PATH=/example-site pnpm run docs-artifact`
          * This will take a number of minutes (over 6min when I ran it) and look like it is hanging.
       3. Verify there were no errors in the build.
-      4. `cd dist/documentation-site`
-      5. `zip -r ../../current-release.zip .`
-         * This will put the file in the repo root. We want this because dist is deleted before a doc-site build starts.
-      6. `cp dist/documentation-site/downloads/ncids-vX.Y.Z.zip`
+      4. `cp ./dist/documentation-site/downloads/ncids-vX.Y.Z.zip ./cdn-vX.Y.Z.zip`
          * This is the CDN archive for later use.
-   3. Build an archive for https://designsystem.cancer.gov/past-releases/vX.Y.Z
-      1. `cd ../..` - go back to the root of the repo.
-      2. `CI=true EXAMPLE_SITE_CDN_BASE_PATH=/cdn/vX.Y.Z DOCS_PREFIX_PATH=/past-releases/vX.Y.Z STORYBOOK_BASE_HREF=/past-releases/vX.Y.Z/storybook EXAMPLE_SITE_PUBLIC_PATH=/past-releases/vX.Y.Z/example-site pnpm run docs-artifact`
-      3. Verify there were no errors in the build.
-      4. `cd dist/documentation-site`
-      5. `zip -r ../../vX.Y.Z.zip .`
+      5. `cd dist/documentation-site`
+      6. `zip -r ../../current-release.zip .`
          * This will put the file in the repo root. We want this because dist is deleted before a doc-site build starts.
+      7. `cd ../..` - go back to the root of the repo.
+   3. Build an archive for https://designsystem.cancer.gov/past-releases/vX.Y.Z
+      1. `CI=true EXAMPLE_SITE_CDN_BASE_PATH=/cdn/vX.Y.Z DOCS_PREFIX_PATH=/past-releases/vX.Y.Z STORYBOOK_BASE_HREF=/past-releases/vX.Y.Z/storybook EXAMPLE_SITE_PUBLIC_PATH=/past-releases/vX.Y.Z/example-site pnpm run docs-artifact`
+      2. Verify there were no errors in the build.
+      3. `cd dist/documentation-site`
+      4. `zip -r ../../vX.Y.Z.zip .`
+         * This will put the file in the repo root. We want this because dist is deleted before a doc-site build starts.
+      5. `cd ../..` -- go back to the root of the repo
    4. Push the zips to test.
-      1. `cd ../..` -- go back to the root of the repo
-      2. `scp current-release.zip ${NS_HOST}:/${CP_CODE}/current-release.zip`
+      1. `scp current-release.zip ${NS_HOST}:/${CP_CODE}/current-release.zip`
          * ${NS_HOST} should be the host name of the netstorage host.
          * ${CP_CODE} should be the CP Code for the storage group.
-      3. `scp vX.Y.Z.zip ${NS_HOST}:/${CP_CODE}/past-releases/vX.Y.Z.zip`
+      2. `scp vX.Y.Z.zip ${NS_HOST}:/${CP_CODE}/past-releases/vX.Y.Z.zip`
          * ${NS_HOST} should be the host name of the netstorage host.
          * ${CP_CODE} should be the CP Code for the storage group.
-      4. `ssh ${NS_HOST} cms` to connect to the host.
-      5. `az2z /${CP_CODE}/current-release.zip`
+      3. `ssh ${NS_HOST} cms` to connect to the host.
+      4. `az2z /${CP_CODE}/current-release.zip`
          * You know the deal with `${CP_CODE}`.
          * The command should return `az2z: successfully indexed: /${CP_CODE}/current-release.zip`
-      6. `az2z /${CP_CODE}/past-releases/vX.Y.Z.zip`
+      5. `az2z /${CP_CODE}/past-releases/vX.Y.Z.zip`
          * You know the deal with `${CP_CODE}` and `vX.Y.Z`.
          * The command should return `az2z: successfully indexed: /${CP_CODE}/past-releases/vX.Y.Z.zip`
-      7. Clear the Akamai caches for https://designsystem-test.cancer.gov
+      6. Clear the Akamai caches for https://designsystem-test.cancer.gov
       7. Test that https://designsystem-test.cancer.gov looks like you expect.
    4. Push the zips to prod.
       1. Go to the repo root.
