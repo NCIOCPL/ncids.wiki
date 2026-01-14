@@ -183,6 +183,8 @@ From ncids root:
          * This will put the file in the repo root. We want this because dist is deleted before a doc-site build starts.
       5. `cd ../..` -- go back to the root of the repo
    4. Push the zips to test.
+      >[!NOTE]
+      > The CDN uses a different CP_CODE value. This is referred to as CDN_CP_CODE.
       1. `scp current-release.zip ${NS_HOST}:/${CP_CODE}/current-release.zip`
          * ${NS_HOST} should be the host name of the netstorage host.
          * ${CP_CODE} should be the CP Code for the storage group.
@@ -190,6 +192,12 @@ From ncids root:
          * ${NS_HOST} should be the host name of the netstorage host.
          * ${CP_CODE} should be the CP Code for the storage group.
       3. `ssh ${NS_HOST} cms` to connect to the host.
+      4. `az2z /${CP_CODE}/current-release.zip`
+         * You know the deal with `${CP_CODE}`.
+         * The command should return `az2z: successfully indexed: /${CP_CODE}/current-release.zip`
+      5. `az2z /${CP_CODE}/past-releases/vX.Y.Z.zip`
+         * You know the deal with `${CP_CODE}` and `vX.Y.Z`.
+         * The command should return `az2z: successfully indexed: /${CP_CODE}/past-releases/vX.Y.Z.zip`
       4. `az2z /${CP_CODE}/current-release.zip`
          * You know the deal with `${CP_CODE}`.
          * The command should return `az2z: successfully indexed: /${CP_CODE}/current-release.zip`
