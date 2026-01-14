@@ -166,7 +166,7 @@ From ncids root:
    1. `git checkout main`
    2. Build the current-release.zip package for https://designsystem.cancer.gov/
       1. `pnpm install`
-      2. `CI=true DOCS_PREFIX_PATH=/ STORYBOOK_BASE_HREF=/storybook EXAMPLE_SITE_PUBLIC_PATH=/example-site pnpm run docs-artifact`
+      2. `CI=true EXAMPLE_SITE_CDN_BASE_PATH=/cdn DOCS_PREFIX_PATH=/ STORYBOOK_BASE_HREF=/storybook EXAMPLE_SITE_PUBLIC_PATH=/example-site pnpm run docs-artifact`
          * This will take a number of minutes (over 6min when I ran it) and look like it is hanging.
       3. Verify there were no errors in the build.
       4. `cd dist/documentation-site`
