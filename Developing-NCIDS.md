@@ -172,7 +172,7 @@ From ncids root:
       4. `cd dist/documentation-site`
       5. `zip -r ../../current-release.zip .`
          * This will put the file in the repo root. We want this because dist is deleted before a doc-site build starts.
-      6. `cp dist/documentation-site/downloads/ncids-v3.5.0.zip`
+      6. `cp dist/documentation-site/downloads/ncids-vX.Y.Z.zip`
          * This is the CDN archive for later use.
    3. Build an archive for https://designsystem.cancer.gov/past-releases/vX.Y.Z
       1. `cd ../..` - go back to the root of the repo.
