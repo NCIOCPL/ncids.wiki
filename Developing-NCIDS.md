@@ -166,7 +166,7 @@ From ncids root:
    1. `git checkout main`
    2. Build the current-release.zip package for https://designsystem.cancer.gov/
       1. `pnpm install`
-      2. `CI=true EXAMPLE_SITE_CDN_BASE_PATH=/cdn DOCS_PREFIX_PATH=/ STORYBOOK_BASE_HREF=/storybook EXAMPLE_SITE_PUBLIC_PATH=/example-site pnpm run docs-artifact`
+      2. `CI=true EXAMPLE_SITE_CDN_BASE_PATH=/cdn/vX.Y.Z DOCS_PREFIX_PATH=/ STORYBOOK_BASE_HREF=/storybook EXAMPLE_SITE_PUBLIC_PATH=/example-site pnpm run docs-artifact`
          * This will take a number of minutes (over 6min when I ran it) and look like it is hanging.
       3. Verify there were no errors in the build.
       4. `cd dist/documentation-site`
@@ -174,7 +174,7 @@ From ncids root:
          * This will put the file in the repo root. We want this because dist is deleted before a doc-site build starts.
    3. Build an archive for https://designsystem.cancer.gov/past-releases/vX.Y.Z
       1. `cd ../..` - go back to the root of the repo.
-      2. `CI=true DOCS_PREFIX_PATH=/past-releases/vX.Y.Z STORYBOOK_BASE_HREF=/past-releases/vX.Y.Z/storybook EXAMPLE_SITE_PUBLIC_PATH=/past-releases/vX.Y.Z/example-site pnpm run docs-artifact`
+      2. `CI=true EXAMPLE_SITE_CDN_BASE_PATH=/cdn/vX.Y.Z DOCS_PREFIX_PATH=/past-releases/vX.Y.Z STORYBOOK_BASE_HREF=/past-releases/vX.Y.Z/storybook EXAMPLE_SITE_PUBLIC_PATH=/past-releases/vX.Y.Z/example-site pnpm run docs-artifact`
       3. Verify there were no errors in the build.
       4. `cd dist/documentation-site`
       5. `zip -r ../../vX.Y.Z.zip .`
