@@ -183,14 +183,16 @@ From ncids root:
          * This will put the file in the repo root. We want this because dist is deleted before a doc-site build starts.
       5. `cd ../..` -- go back to the root of the repo
    4. Push the zips to test.
-      >[!NOTE]
-      > The CDN uses a different CP_CODE value. This is referred to as CDN_CP_CODE.
+      **NOTE:** The CDN uses a different CP_CODE value. This is referred to as CDN_CP_CODE.
       1. `scp current-release.zip ${NS_HOST}:/${CP_CODE}/current-release.zip`
          * ${NS_HOST} should be the host name of the netstorage host.
          * ${CP_CODE} should be the CP Code for the storage group.
       2. `scp vX.Y.Z.zip ${NS_HOST}:/${CP_CODE}/past-releases/vX.Y.Z.zip`
          * ${NS_HOST} should be the host name of the netstorage host.
          * ${CP_CODE} should be the CP Code for the storage group.
+      2. `scp cdn-vX.Y.Z.zip ${NS_HOST}:/${CDN_CP_CODE}/vX.Y.Z.zip`
+         * ${NS_HOST} should be the host name of the netstorage host.
+         * ${CDN_CP_CODE} should be the CP Code for the storage group **for CDN**.
       3. `ssh ${NS_HOST} cms` to connect to the host.
       4. `az2z /${CP_CODE}/current-release.zip`
          * You know the deal with `${CP_CODE}`.
@@ -198,12 +200,9 @@ From ncids root:
       5. `az2z /${CP_CODE}/past-releases/vX.Y.Z.zip`
          * You know the deal with `${CP_CODE}` and `vX.Y.Z`.
          * The command should return `az2z: successfully indexed: /${CP_CODE}/past-releases/vX.Y.Z.zip`
-      4. `az2z /${CP_CODE}/current-release.zip`
-         * You know the deal with `${CP_CODE}`.
-         * The command should return `az2z: successfully indexed: /${CP_CODE}/current-release.zip`
-      5. `az2z /${CP_CODE}/past-releases/vX.Y.Z.zip`
-         * You know the deal with `${CP_CODE}` and `vX.Y.Z`.
-         * The command should return `az2z: successfully indexed: /${CP_CODE}/past-releases/vX.Y.Z.zip`
+      4. `az2z /${CDN_CP_CODE}/vX.Y.Z.zip`
+         * **This is the CDN CP CODE!**
+         * The command should return `az2z: successfully indexed: /${CDN_CP_CODE}/vX.Y.Z.zip`
       6. Clear the Akamai caches for https://designsystem-test.cancer.gov
       7. Test that https://designsystem-test.cancer.gov looks like you expect.
    4. Push the zips to prod.
@@ -214,6 +213,9 @@ From ncids root:
       3. `scp vX.Y.Z.zip ${NS_HOST}:/${CP_CODE}/past-releases/vX.Y.Z.zip`
          * ${NS_HOST} should be the host name of the netstorage host.
          * ${CP_CODE} should be the CP Code for the storage group.
+      2. `scp cdn-vX.Y.Z.zip ${NS_HOST}:/${CDN_CP_CODE}/vX.Y.Z.zip`
+         * ${NS_HOST} should be the host name of the netstorage host.
+         * ${CDN_CP_CODE} should be the CP Code for the storage group **for CDN**.
       4. `ssh ${NS_HOST} cms` to connect to the host.
       5. `az2z /${CP_CODE}/current-release.zip`
          * You know the deal with `${CP_CODE}`.
@@ -221,6 +223,9 @@ From ncids root:
       6. `az2z /${CP_CODE}/past-releases/vX.Y.Z.zip`
          * You know the deal with `${CP_CODE}` and `vX.Y.Z`.
          * The command should return `az2z: successfully indexed: /${CP_CODE}/past-releases/vX.Y.Z.zip`
+      4. `az2z /${CDN_CP_CODE}/vX.Y.Z.zip`
+         * **This is the CDN CP CODE!**
+         * The command should return `az2z: successfully indexed: /${CDN_CP_CODE}/vX.Y.Z.zip`
       7. Clear the Akamai caches for https://designsystem.cancer.gov
       7. Test that https://designsystem.cancer.gov looks like you expect.
 
