@@ -172,6 +172,8 @@ From ncids root:
       4. `cd dist/documentation-site`
       5. `zip -r ../../current-release.zip .`
          * This will put the file in the repo root. We want this because dist is deleted before a doc-site build starts.
+      6. `cp dist/documentation-site/downloads/ncids-v3.5.0.zip`
+         * This is the CDN archive for later use.
    3. Build an archive for https://designsystem.cancer.gov/past-releases/vX.Y.Z
       1. `cd ../..` - go back to the root of the repo.
       2. `CI=true EXAMPLE_SITE_CDN_BASE_PATH=/cdn/vX.Y.Z DOCS_PREFIX_PATH=/past-releases/vX.Y.Z STORYBOOK_BASE_HREF=/past-releases/vX.Y.Z/storybook EXAMPLE_SITE_PUBLIC_PATH=/past-releases/vX.Y.Z/example-site pnpm run docs-artifact`
