@@ -79,35 +79,20 @@ There is an open TODO to figure out how this all might work from an external rep
 >    npm whoami --scope=@NCIOCPL --registry=https://npm.pkg.github.com
 >    ```
 
-### Publishing a Pre-release Version
+### Publishing a Pre-release Version (alpha build)
+Alpha builds are used for ticket branches where you are trying something out. Beta's are for release branches when you are testing a release. Beta building is documented in the production release steps below.
 
-**TODO:** Update these to add in Cloning, and follow the prod instructions more closely.
-
-Creating a new version
-
-From ncids root:
-
-1. Make sure branch is up to date with remote 
-    ```console
-    git pull --rebase
-    ```
-
-2. Version release,  where X, Y, Z and DD are numbers. Whatever this is, it must be unique.
-    ```console
-    lerna version --no-git-tag-version X.Y.Z-alpha.DD
-    ```
-
-    - Select Custom Version
-    - Type the new version, bump current version via semantic versioning
-    
-
-3. Publish package
-    ```console
-    lerna publish --dist-tag alpha --force-publish --no-push --yes from-package
-    ```
-    > NOTE: This will update the package.json files everywhere. Try not to commit those changes - we don't want a bunch of commits littering our history just for beta version bumps.
-4. Commit the files temporarily. DO NOT PUSH.
-3. When publishing is complete, updated packages will be available at https://github.com/orgs/NCIOCPL/packages?tab=packages&q=ncids
+1. Clone the repo to a new location.
+2. `git checkout <your_ticket_branch>`
+3. `pnpm install`
+4. `lerna version --no-git-tag-version X.Y.Z-alpha.N` where X.Y.Z are the next version number in the lerna.json and N is the next alpha for the release, starting with 1. E.g., `1.2.3-alpha.1`
+5. `git commit -am "trash commit"`
+   * DO NOT PUSH THIS COMMIT! However, `lerna publish` won't publish with outstanding commits.
+6. `lerna publish --dist-tag alpha --force-publish --no-push --yes from-package`
+   * The package should show in github after a few minutes.
+   * When publishing is complete, updated packages will be available at https://github.com/orgs/NCIOCPL/packages?tab=packages&q=ncids
+7. Delete your clone.
+8. Test. Apply bug fixes to ticket branch. Repeat.
 
 ### Publishing for Prod Release
 #### Publishing Steps for Prod Release
