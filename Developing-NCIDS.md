@@ -80,6 +80,8 @@ You must be added to the [NCIOCPL](https://github.com/NCIOCPL) organization and 
     npm whoami --scope=@NCIOCPL --registry=https://npm.pkg.github.com
     ``` 
 
+**TODO:** Update these to add in Cloning, and follow the prod instructions more closely.
+
 Creating a new version
 
 From ncids root:
