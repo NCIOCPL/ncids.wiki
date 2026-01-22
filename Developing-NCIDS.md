@@ -65,20 +65,21 @@ There is an open TODO to figure out how this all might work from an external rep
 4. Fully delete the existing folder and replace your newly unzipped reference folder into its place `ncids/testing/ncids-css-testing/.backstop/`
 
 ## Publishing 
+> [!IMPORTANT]
+> You must be added to the [NCIOCPL](https://github.com/NCIOCPL) organization and be logged in in order to publish a new package.
+>
+> `npm login`:
+>
+> - Log in with
+>    ```console
+>    npm login --scope=@NCIOCPL --registry=https://npm.pkg.github.com
+>    ``` 
+> - You can test if you are already logged in with
+>    ```console
+>    npm whoami --scope=@NCIOCPL --registry=https://npm.pkg.github.com
+>    ```
 
 ### Publishing a Pre-release Version
-You must be added to the [NCIOCPL](https://github.com/NCIOCPL) organization and be logged in in order to publish a new package.
-
-`npm login`:
-
-- Log in with
-    ```console
-    npm login --scope=@NCIOCPL --registry=https://npm.pkg.github.com
-    ``` 
-- You can test if you are already logged in with
-    ```console
-    npm whoami --scope=@NCIOCPL --registry=https://npm.pkg.github.com
-    ``` 
 
 **TODO:** Update these to add in Cloning, and follow the prod instructions more closely.
 
