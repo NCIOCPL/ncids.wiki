@@ -96,7 +96,7 @@ Alpha builds are used for ticket branches where you are trying something out. Be
 
 ### Publishing for Prod Release
 #### Publishing Steps for Prod Release
-1. Prep the release branch (**NOTE:** You must have push access for release branches)
+1. Prep the release branch (**NOTE:** You must have admin access for release branches)
    1. Checkout develop
    3. `pnpm install`
    2. `git checkout -b release/vX.Y.Z`
@@ -109,6 +109,7 @@ Alpha builds are used for ticket branches where you are trying something out. Be
       * So this looks like it will change `workspace: *` to `workspace:X.Y.Z`. This should be changed back to `workspace: *` and a `pnpm install` must be run to update the lockfile (which then should end up showing 0 changes)
    6. `git commit -am "Bumping package for vX.Y.Z"`
    6. `git push -u origin release/vX.Y.Z`
+      * If this fails without admin perms, push with a different branch and then ping an admin to continue on
 2. Build and Test a Beta Package.
    1. Clone the repo to a new location.
    2. `git checkout release/vX.Y.Z`
@@ -133,6 +134,7 @@ Alpha builds are used for ticket branches where you are trying something out. Be
       * `git push`
    5. Create the release
       * `hub release create -t release/vX.Y.Z -m "vX.Y.Z Release" vX.Y.Z`
+         * `hub` may return bad creds -- update your expired token `vim ~/.config/hub`
 4. (NEED TO BE ADMIN) Publish the packages. This uses the version from all the package.json files and avoids running lerna version, as well as skip pushing a commit. I.E. It just publishes. (This will be done on your main branch)
    * `pnpm install`
    * `lerna publish --force-publish --no-push --yes from-package`
